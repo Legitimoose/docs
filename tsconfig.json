@@ -5,7 +5,7 @@
 		"moduleResolution": "Bundler",
 		"strict": true
 	},
-	"include": ["docs/**/*.md", "docs/.vitepress/**/*"],
+	"include": ["*.md", "docs/**/*.md", "docs/.vitepress/**/*"],
 	"vueCompilerOptions": {
 		"vitePressExtensions": [".md"]
 	}
