@@ -1,0 +1,12 @@
+{
+	"compilerOptions": {
+		"types": ["vitepress/client"],
+		"module": "ESNext",
+		"moduleResolution": "Bundler",
+		"strict": true
+	},
+	"include": ["docs/**/*.md", "docs/.vitepress/**/*"],
+	"vueCompilerOptions": {
+		"vitePressExtensions": [".md"]
+	}
+}
