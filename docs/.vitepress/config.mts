@@ -5,6 +5,9 @@ export default defineConfig({
   title: "legitimoose.com",
   description: "A Legit VitePress Site",
   appearance: "force-dark",
+
+  srcExclude: ["**/README.md"],
+
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
 
