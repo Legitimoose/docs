@@ -9,19 +9,20 @@
 .VPNav {
   .VPNavBar {
     /* without sidebar */
-    &:not(.has-sidebar) .title, 
-    &:not(.has-sidebar) .search { display: none; }
+    &:not(.has-sidebar) .title, .search { display: none; }
+    @media (min-width: 48rem) {
 
-    &:not(.has-sidebar) .wrapper { padding-inline: 6rem; }
+      &:not(.has-sidebar) .wrapper { padding-inline: 6rem; }
 
-    &:not(.has-sidebar) .content-body {
-      justify-content: space-between;
+      &:not(.has-sidebar) .content-body {
+        justify-content: space-between;
+      }
     }
 
     /* with sidebar */
     .has-sidebar .title {
       font-size: 1.3rem;
-      background-image: url("https://cdn.tebex.io/store/1360632/templates/245953/assets/02fed6dc539145ff2c749a33ee6027092f2a4bca.png?updated=127464f44ee94a51fd6c698d37959bac94dc46c1ec5233867a002bc22f31121d");
+      background-image: url("/assets/images/sky.png");
       color: transparent;
       background-size: cover;
       background-position: top;
@@ -36,7 +37,6 @@
     /* with or without sidebar */
     .VPNavBarMenu {
       flex-grow: 0;
-      view-transition-name: navbar-items;
 
       > ul {
         justify-content: flex-start;
