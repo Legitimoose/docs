@@ -1,5 +1,5 @@
 <script setup>
-  import Widget from '../components/Widget.vue'
+  import Widget from '#components/Widget.vue'
   
   import { ref } from 'vue';
   import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome';
@@ -31,19 +31,17 @@
       A Minecraft server for building and sharing minigames, with a browser-based code editor.
     </p>
     <div class="server-status-container">
-      <div class="widget-container">
-        <Widget class="player-count-widget">
-          <FontAwesomeIcon :icon="faUsers"/>
-          <p class="player-count">{{ player_count }} Players</p>
-        </Widget>
-        <Widget class="is-button server-ip-widget" @click="serverIpWidget.handleClick">
-          <p class="ip-text">IP:</p>
-          <p class="server-ip-text">{{ server_ip }}</p>
-          <FontAwesomeIcon :icon="serverIpWidget.isCopyIcon.value ? faCopy : faCheck"/>
-        </Widget>
-      </div>
-      <p class="server-version">Minecraft Java Edition ({{version}})</p>
+      <Widget class="player-count-widget">
+        <FontAwesomeIcon :icon="faUsers"/>
+        <p class="player-count">{{ player_count }} Players</p>
+      </Widget>
+      <Widget class="is-button server-ip-widget" @click="serverIpWidget.handleClick">
+        <p class="ip-text">IP:</p>
+        <p class="server-ip-text">{{ server_ip }}</p>
+        <FontAwesomeIcon :icon="serverIpWidget.isCopyIcon.value ? faCopy : faCheck"/>
+      </Widget>
     </div>
+    <p class="server-version">Minecraft Java Edition ({{version}})</p>
   </div>
 </template>
 
@@ -84,19 +82,13 @@
 
     .server-status-container {
       display: flex;
-      flex-direction: column;
+      flex-direction: row;
       width: 50%;
+      gap: 10px;
 
-      > .widget-container {
-        display: flex;
-        flex-direction: row;
-        gap: 10px;
-      }
-
-      > .server-version {
-        font-size: 0.9rem;
-        font-weight: 500;
-        line-height: normal;
+      @media (max-width: 48rem) { 
+        flex-direction: column;
+        width: 100%;
       }
 
       .player-count-widget {
@@ -111,6 +103,12 @@
         p.ip-text { opacity: 0.8; }
         p.server-ip-text { font-size: 1rem; font-weight: 700; }
       }
+    }
+
+    .server-version {
+      font-size: 0.9rem;
+      font-weight: 500;
+      line-height: normal;
     }
   }
 </style>

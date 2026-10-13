@@ -11,16 +11,16 @@
 
     display: flex;
     flex-direction: row;
+    min-width: min-content;
     flex: 1;
 
     justify-content: center;
     align-items: center;
     gap: 10px;
 
-    height: 48px;
-    border-radius: 8px;
-
+    padding: 0.7rem;
     background-color: var(--widget-bg);
+    border-radius: 8px;
 
     transition: 0.2s background-color;
 
@@ -31,10 +31,10 @@
   }
 
   .widget :slotted(p) {
-    line-height: normal;
     margin: 0;
 
     font-size: 0.9em;
     font-weight: 700;
+    white-space: nowrap;
   }
 </style>
