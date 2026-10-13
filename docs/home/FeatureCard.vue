@@ -36,5 +36,33 @@
 
       border-radius: 16px;
     }
+
+    .feature-text {
+      display: flex;
+      flex-direction: column;
+      padding-left: 2rem;
+
+      :slotted(*) {
+        max-width: 500px;
+      }
+
+      :slotted(h2) {
+        margin-top: 0;
+        margin-bottom: 1rem;
+        padding-top: 0;
+        border: none;
+        
+        color: var(--lgtm-c-text-light);
+        font-size: 2.5rem;
+        font-weight: 700;
+
+        letter-spacing: normal;
+      }
+
+      :slotted(p) {
+        margin: 0;
+        font-size: 1.125rem;
+      }
+    }
   }
 </style>

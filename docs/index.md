@@ -22,11 +22,11 @@ sidebar: false
   .main-container {
     display: grid;
     place-items: center;
-    gap: 2rem;
+    gap: 3rem;
     margin-inline: auto;
 
     max-width: 1200px;
-    margin-top: 2rem;
+    margin-top: 3rem;
     padding-inline: 2rem;
 
     color: var(--lgtm-c-text);
