@@ -21,8 +21,10 @@
     align-items: center;
     gap: 3rem;
 
-    &.align-left { flex-direction: row-reverse; }
-    &.align-right { flex-direction: row; }
+    @media (min-width: 48rem) {
+      &.align-left { flex-direction: row-reverse; }
+      &.align-right { flex-direction: row; }
+    }
 
     > * {
       flex: 1;
@@ -62,6 +64,23 @@
       :slotted(p) {
         margin: 0;
         font-size: 1.125rem;
+      }
+    }
+
+    @media (max-width: 48rem) {
+      flex-direction: column;
+      gap: 1rem;
+      
+      .feature-text {
+        padding-left: 0;
+
+        :slotted(*) {
+          max-width: 100%;
+        }
+
+        :slotted(h2) {
+          font-size: 2rem;
+        }
       }
     }
   }
