@@ -1,6 +1,9 @@
 <script setup>
   import { FontAwesomeIcon } from "@fortawesome/vue-fontawesome";
   import { faYoutube, faDiscord } from "@fortawesome/free-brands-svg-icons";
+  import { useData } from "vitepress";
+
+  const { theme: { value: config } } = useData();
 </script>
 
 <template>
@@ -14,10 +17,10 @@
     <div class="bottom-container">
       <p class="disclaimer">Not an official Minecraft product. Not approved by or associated with Mojang.</p>
       <div class="links-container">
-        <a href="https://www.youtube.com/@legitimoose">
+        <a :href="config.lgtm.links.youtube">
           <FontAwesomeIcon :icon="faYoutube" class="icon" />
         </a>
-        <a href="https://discord.com/invite/n7z4sVG">
+        <a :href="config.lgtm.links.discord">
           <FontAwesomeIcon :icon="faDiscord" class="icon" />
         </a>
       </div>

@@ -1,7 +1,8 @@
 import { defineConfig } from 'vitepress'
+import { LegitimooseThemeConfig } from './theme'
 
 // https://vitepress.dev/reference/site-config
-export default defineConfig({
+export default defineConfig<LegitimooseThemeConfig>({
   title: "legitimoose.com",
   description: "A Legit VitePress Site",
   appearance: "force-dark",
@@ -11,20 +12,26 @@ export default defineConfig({
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
 
+    lgtm: {
+      server_ip: "legitimoose.com",
+      minecraft_version: "26.3",
+      links: {
+        discord: "https://discord.gg/n7z4sVG",
+        youtube: "https://youtube.com/@legitimoose"
+      }
+    },
+
     nav: [
       { text: 'Home', link: '/' },
       { text: 'FAQ', link: '/faq' },
       { text: 'Commands', link: '/docs/commands' },
       { text: 'Rules', link: '/rules' },
     ],
-
     sidebar: [
       {
         text: 'Documentation',
-        items: [
-          { text: 'Commands', link: '/docs/commands' },
-        ]
-      },
+        items: [{ text: 'Commands', link: '/docs/commands' }]
+      }, 
       {
         text: 'Meta',
         items: [
@@ -33,14 +40,8 @@ export default defineConfig({
         ]
       }
     ],
-
-    socialLinks: [
-      { icon: 'github', link: 'https://github.com/Legitimoose/docs' }
-    ],
-
-    footer: {
-      copyright: "© 2025 Legitimoose Server. All Rights Reserved."
-    }
+    socialLinks: [{ icon: 'github', link: 'https://github.com/Legitimoose/docs' }],
+    footer: { copyright: "© 2025 Legitimoose Server. All Rights Reserved." }
   },
   transformHead({ assets }) {
     const poppinsFont = assets.find(file => /Poppins(-[\w]+)?\.ttf/.test(file))

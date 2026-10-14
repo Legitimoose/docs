@@ -1,10 +1,25 @@
 <script setup lang="ts">
-  import { ref } from "vue";
+  import { onMounted, ref } from "vue";
   import { FontAwesomeIcon } from "@fortawesome/vue-fontawesome";
   import { faDiscord } from "@fortawesome/free-brands-svg-icons";
+  import { useData } from "vitepress";
   import Widget from "#components/Widget.vue";
 
-  const member_count = ref(0); 
+  const { theme: { value: config } } = useData();
+
+  const member_count = ref<string | number>("...");
+  const INVITE_CODE = config.lgtm.links.discord.split("discord.gg/")[1];
+
+  onMounted(async () => {
+    try {
+      const res = await fetch(`https://discord.com/api/v9/invites/${INVITE_CODE}?with_counts=true`);
+      
+      if (!res.ok) return
+
+      const guildData = await res.json();
+      member_count.value = guildData["approximate_member_count"] 
+    } catch {}
+  })
 </script>
 
 <template>
@@ -15,7 +30,7 @@
       <p class="member-count">{{ member_count }} Members</p>
     </div>
     <Widget class="discord-link-widget">
-      <a href="https://discord.com/invite/n7z4sVG">
+      <a :href="config.lgtm.links.discord">
         <p>Join us on Discord</p>
         <FontAwesomeIcon :icon="faDiscord" class="discord-icon" />
       </a>

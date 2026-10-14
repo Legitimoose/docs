@@ -2,18 +2,30 @@
   import Widget from '#components/Widget.vue'
   import ServerIpWidget from './ServerIpWidget.vue'
   
-  import { ref } from 'vue';
+  import { onMounted, ref } from 'vue';
+  import { useData } from 'vitepress';
   import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome';
   import { faUsers } from '@fortawesome/free-solid-svg-icons'
 
-  // idk where u guys are pulling these values from - @trplnr
+  const { theme: { value: config } } = useData();
+
   const player_count = ref(0);
-  const version = ref("<version>");
+
+  onMounted(async () => {
+    try {
+      const res = await fetch(`https://api.mcsrvstat.us/3/${config.lgtm.server_ip}`);
+      const serverData = await res.json();
+
+      if (!res.ok || !serverData.players) return ;
+
+      player_count.value = serverData.players.online;
+    } catch {}
+  })
 </script>
 
 <template>
   <div class="hero-container">
-    <p role="heading" class="hero-title" >legitimoose.com</p>
+    <p role="heading" class="hero-title" >{{ config.lgtm.server_ip }}</p>
     <p class="hero-subtitle">
       A Minecraft server for building and sharing minigames, with a browser-based code editor.
     </p>
@@ -24,7 +36,7 @@
       </Widget>
       <ServerIpWidget />
     </div>
-    <p class="server-version">Minecraft Java Edition ({{version}})</p>
+    <p class="server-version">Minecraft Java Edition ({{ config.lgtm.minecraft_version }})</p>
   </div>
 </template>
 
