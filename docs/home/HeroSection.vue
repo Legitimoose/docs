@@ -1,32 +1,19 @@
 <script setup>
   import Widget from '#components/Widget.vue'
+  import ServerIpWidget from './ServerIpWidget.vue'
   
   import { ref } from 'vue';
   import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome';
-  import { faUsers, faCheck } from '@fortawesome/free-solid-svg-icons'
-  import { faCopy } from '@fortawesome/free-regular-svg-icons'
+  import { faUsers } from '@fortawesome/free-solid-svg-icons'
 
   // idk where u guys are pulling these values from - @trplnr
   const player_count = ref(0);
   const version = ref("<version>");
-  const server_ip = ref("legitimoose.com");
-
-  const serverIpWidget = {
-    isCopyIcon: ref(true),
-    timeoutId: null,
-    handleClick: async () => {
-      await navigator.clipboard.writeText(server_ip.value)
-
-      clearTimeout(serverIpWidget.timeoutId);
-      serverIpWidget.isCopyIcon.value = false;
-      serverIpWidget.timeoutId = setTimeout(() =>  { serverIpWidget.isCopyIcon.value = true }, 2000)
-    }
-  }
 </script>
 
 <template>
   <div class="hero-container">
-    <p role="heading" class="hero-title" >{{ server_ip }}</p>
+    <p role="heading" class="hero-title" >legitimoose.com</p>
     <p class="hero-subtitle">
       A Minecraft server for building and sharing minigames, with a browser-based code editor.
     </p>
@@ -35,11 +22,7 @@
         <FontAwesomeIcon :icon="faUsers"/>
         <p class="player-count">{{ player_count }} Players</p>
       </Widget>
-      <Widget class="is-button server-ip-widget" @click="serverIpWidget.handleClick">
-        <p class="ip-text">IP:</p>
-        <p class="server-ip-text">{{ server_ip }}</p>
-        <FontAwesomeIcon :icon="serverIpWidget.isCopyIcon.value ? faCopy : faCheck"/>
-      </Widget>
+      <ServerIpWidget />
     </div>
     <p class="server-version">Minecraft Java Edition ({{version}})</p>
   </div>
@@ -93,15 +76,6 @@
 
       .player-count-widget {
         color: var(--lgtm-c-primary-light);
-      }
-
-      .server-ip-widget {
-        --widget-bg: var(--lgtm-c-primary);
-        --widget-bg-hover: var(--lgtm-c-primary-light);
-        color: var(--lgtm-c-text-light);
-
-        p.ip-text { opacity: 0.8; }
-        p.server-ip-text { font-size: 1rem; font-weight: 700; }
       }
     }
 

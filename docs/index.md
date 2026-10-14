@@ -1,5 +1,4 @@
 ---
-# https://vitepress.dev/reference/default-theme-home-page
 layout: page
 title: "legitimoose.com"
 
@@ -9,13 +8,36 @@ sidebar: false
 <script setup>
   import HeroSection from './home/HeroSection.vue'
   import FeatureSection from './home/FeatureSection.vue'
+  import CallToActionSection from './home/CallToActionSection.vue'
+  import DiscordWidget from './home/DiscordWidget.vue'
 
-  // note: dont forget mobile responsiveness - @trplnr
+  /*
+    Note to editors:
+      Just add a <div> if you just want to add some text to this page.
+      Otherwise, create a Vue component in `./home/`.
+
+      Please don't format / nest the code since markdown will mess
+      with it. Thanks.
+
+    - @trplnr
+  */
 </script>
 
 <div class="vp-doc main-container">
 <HeroSection />
 <FeatureSection />
+<CallToActionSection />
+
+<div style="padding-inline: 10%">
+
+The Legitimoose server is a Minecraft server where anyone can **make and share minigames made with datapacks!**
+
+You can log in, create a personal world, and use a fully configured code editor from your browser. You can also browse other peoples' worlds and see what the community is making!
+
+</div>
+
+<DiscordWidget />
+
 </div>
 
 <style scoped>
