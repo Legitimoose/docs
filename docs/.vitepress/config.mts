@@ -1,5 +1,5 @@
 import { defineConfig } from 'vitepress'
-import { LegitimooseThemeConfig } from './theme'
+import { LegitimooseThemeConfig } from './theme/index.js'
 
 /*
   References:
