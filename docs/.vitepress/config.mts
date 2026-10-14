@@ -45,6 +45,14 @@ export default defineConfig<LegitimooseThemeConfig>({
       }
     ],
     socialLinks: [{ icon: 'github', link: 'https://github.com/Legitimoose/docs' }],
+
+    search: { 
+      provider: "local",
+      options: {
+        detailedView: true
+      }
+    },
+
     footer: { copyright: "© 2025 Legitimoose Server. All Rights Reserved." }
   },
   transformHead({ assets }) {
