@@ -3,6 +3,7 @@ layout: page
 title: "legitimoose.com"
 
 sidebar: false
+footer: true
 ---
 
 <script setup>
@@ -10,6 +11,7 @@ sidebar: false
   import FeatureSection from './home/FeatureSection.vue'
   import CallToActionSection from './home/CallToActionSection.vue'
   import DiscordWidget from './home/DiscordWidget.vue'
+  import Footer from './home/Footer.vue'
 
   /*
     Note to editors:
@@ -37,6 +39,8 @@ You can log in, create a personal world, and use a fully configured code editor 
 </div>
 
 <DiscordWidget />
+
+<Footer />
 
 </div>
 

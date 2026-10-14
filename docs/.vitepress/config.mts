@@ -36,7 +36,11 @@ export default defineConfig({
 
     socialLinks: [
       { icon: 'github', link: 'https://github.com/Legitimoose/docs' }
-    ]
+    ],
+
+    footer: {
+      copyright: "© 2025 Legitimoose Server. All Rights Reserved."
+    }
   },
   transformHead({ assets }) {
     const poppinsFont = assets.find(file => /Poppins(-[\w]+)?\.ttf/.test(file))
