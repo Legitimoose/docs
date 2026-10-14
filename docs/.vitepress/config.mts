@@ -1,7 +1,12 @@
 import { defineConfig } from 'vitepress'
 import { LegitimooseThemeConfig } from './theme'
 
-// https://vitepress.dev/reference/site-config
+/*
+  References:
+    https://vitepress.dev/reference/site-config
+    https://vitepress.dev/reference/default-theme-config
+*/
+
 export default defineConfig<LegitimooseThemeConfig>({
   title: "legitimoose.com",
   description: "A Legit VitePress Site",
@@ -10,8 +15,6 @@ export default defineConfig<LegitimooseThemeConfig>({
   srcExclude: ["**/README.md"],
 
   themeConfig: {
-    // https://vitepress.dev/reference/default-theme-config
-
     lgtm: {
       server_ip: "legitimoose.com",
       minecraft_version: "26.3",
@@ -46,18 +49,14 @@ export default defineConfig<LegitimooseThemeConfig>({
   transformHead({ assets }) {
     const poppinsFont = assets.find(file => /Poppins(-[\w]+)?\.ttf/.test(file))
     if (poppinsFont) {
-      return [
-        [
-          'link',
-          {
-            rel: 'preload',
-            href: poppinsFont,
-            as: 'font',
-            type: 'font/ttf',
-            crossorigin: ''
-          }
-        ]
-      ]
+      return [['link', {
+          rel: 'preload',
+          href: poppinsFont,
+          as: 'font',
+          type: 'font/ttf',
+          crossorigin: ''
+        }
+      ]]
     }
   }
 })

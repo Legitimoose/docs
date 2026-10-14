@@ -83,7 +83,6 @@
       p.member-count {
         background-color: var(--discord-accent-color);
         max-width: max-content;
-        /* padding-block: 0.2rem; */
         padding-inline: 0.5rem;
         border-radius: 8px;
 
