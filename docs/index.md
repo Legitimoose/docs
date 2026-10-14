@@ -1,6 +1,5 @@
 ---
 layout: page
-title: "legitimoose.com"
 
 sidebar: false
 footer: true

@@ -8,8 +8,8 @@ import { LegitimooseThemeConfig } from './theme'
 */
 
 export default defineConfig<LegitimooseThemeConfig>({
-  title: "legitimoose.com",
-  description: "A Legit VitePress Site",
+  title: "Legitimoose Server",
+  description: "A Minecraft server for building and sharing minigames, with a browser-based code editor.",
   appearance: "force-dark",
 
   srcExclude: ["**/README.md"],
@@ -24,6 +24,7 @@ export default defineConfig<LegitimooseThemeConfig>({
       }
     },
 
+    siteTitle: "legitimoose.com",
     nav: [
       { text: 'Home', link: '/' },
       { text: 'FAQ', link: '/faq' },

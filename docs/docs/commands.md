@@ -17,7 +17,7 @@ __Underline__
 
 ***__All of those__***
 
-# Anchored {#my-anchor}
+## Anchored {#my-anchor}
 
 `code line`
 
