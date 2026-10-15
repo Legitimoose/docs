@@ -8,7 +8,7 @@
 
 <template>
   <footer class="footer-container">
-    <img src="https://dunb17ur4ymx4.cloudfront.net/webstore/logos/9b02b5a2b3db2512b54e7638a04015b8eed9fe70.webp" alt="Legitimoose Logo and Wordmark">
+    <img src="/home/images/legitimoose_logo_wordmark.webp" alt="Legitimoose Logo and Wordmark">
     <div class="info-container">
       <p class="title">Legitimoose Server Store</p>
       <p>We <i>love</i> working on this server, but hosting is <i>expensive</i>!</p>

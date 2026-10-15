@@ -24,7 +24,7 @@
 
 <template>
   <div class="widget-container">
-    <img src="https://cdn.tebex.io/store/1360632/templates/245953/assets/21cab9ef868e4beabb6e959f47e88efa3ba4768e.png?updated=2b949cec7dc4fdac9e692fec684a9b42a65f2441ff8f4dce857dcff9eb553470" alt="Minecraft Styled Discord Wumpus">
+    <img src="/home/images/minecraft_discord_render.png" alt="Minecraft Styled Discord Wumpus">
     <div class="info-container">
       <p class="title">Join our Discord Community</p>
       <p class="member-count">{{ member_count }} Members</p>
