@@ -55,6 +55,9 @@ export default defineConfig<LegitimooseThemeConfig>({
 
     footer: { copyright: "© 2026 Legitimoose Server. All Rights Reserved." }
   },
+  head: [
+    ['link', { rel: 'icon', href: '/assets/favicon.png' }]
+  ],
   transformHead({ assets }) {
     const poppinsFont = assets.find(file => /Poppins(-[\w]+)?\.ttf/.test(file))
     if (poppinsFont) {
