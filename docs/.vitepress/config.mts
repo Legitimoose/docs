@@ -53,7 +53,7 @@ export default defineConfig<LegitimooseThemeConfig>({
       }
     },
 
-    footer: { copyright: "© 2025 Legitimoose Server. All Rights Reserved." }
+    footer: { copyright: "© 2026 Legitimoose Server. All Rights Reserved." }
   },
   transformHead({ assets }) {
     const poppinsFont = assets.find(file => /Poppins(-[\w]+)?\.ttf/.test(file))
