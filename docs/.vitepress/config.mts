@@ -27,6 +27,8 @@ export default defineConfig<LegitimooseThemeConfig>({
     siteTitle: "legitimoose.com",
     nav: [
       { text: 'Home', link: '/' },
+      { text: 'Ranks', link: 'https://store.legitimoose.com/category/ranks', target: "_self" },
+      { text: 'World Slots', link: 'https://store.legitimoose.com/category/2545298', target: "_self" },
       { text: 'FAQ', link: '/faq' },
       { text: 'Commands', link: '/docs/commands' },
       { text: 'Rules', link: '/rules' },

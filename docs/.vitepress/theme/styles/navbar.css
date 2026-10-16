@@ -23,6 +23,7 @@
       .content-body { justify-content: flex-start; }
     }
 
+    /* left aligned hamburger */
     .VPNavBarHamburger .container {
       .top { transform: translateX(0); }
       .middle { transform: translateX(-0.5rem); }
@@ -69,6 +70,8 @@
         font-size: 1.15rem;
 
         &:hover { color: var(--lgtm-c-primary-light); }
+
+        &.vp-external-link-icon::after { all: unset; }
       }
     }
   }
