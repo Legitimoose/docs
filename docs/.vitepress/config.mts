@@ -44,7 +44,6 @@ export default defineConfig<LegitimooseThemeConfig>({
         ]
       }
     ],
-    socialLinks: [{ icon: 'github', link: 'https://github.com/Legitimoose/docs' }],
 
     search: { 
       provider: "local",
