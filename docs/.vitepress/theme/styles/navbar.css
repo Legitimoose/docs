@@ -2,6 +2,7 @@
   --vp-nav-height: 5rem;
   --vp-nav-bg-color: #000000;
   --vp-nav-screen-bg-color: #000000;
+  --vp-c-text-1: #FFFFFF;
 }
 
 /* note: dont forget mobile responsiveness in no sidebar pages - @trplnr */
