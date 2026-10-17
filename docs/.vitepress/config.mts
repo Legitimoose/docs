@@ -41,6 +41,8 @@ export default defineConfig<LegitimooseThemeConfig>({
       text: "Edit this page on GitHub"
     },
 
+    socialLinks: [{ icon: "github", link: "https://github.com/Legitimoose/docs" }],
+
     footer: { copyright: "© 2026 Legitimoose Server. All Rights Reserved." }
   },
   head: [
