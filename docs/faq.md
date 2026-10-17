@@ -1,6 +1,7 @@
 ---
 title: FAQs
 aside: false
+editLink: false
 ---
 
 <script setup>

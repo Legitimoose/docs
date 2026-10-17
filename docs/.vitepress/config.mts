@@ -1,6 +1,8 @@
 import { defineConfig } from 'vitepress'
 //noinspection ALL
 import { LegitimooseThemeConfig } from './theme/index.js'
+import NavBar from './navbar.js'
+import Sidebar from './sidebar.js'
 
 /*
   References:
@@ -26,44 +28,17 @@ export default defineConfig<LegitimooseThemeConfig>({
     },
 
     siteTitle: "legitimoose.com",
-    nav: [
-      { text: 'Home', link: '/' },
-      { text: 'Ranks', link: 'https://store.legitimoose.com/category/ranks', target: "_self" },
-      { text: 'World Slots', link: 'https://store.legitimoose.com/category/2545298', target: "_self" },
-      { text: 'FAQ', link: '/faq' },
-      { text: 'Rules', link: '/rules' },
-      { text: 'Docs', link: '/docs/about', activeMatch: '/docs/.*' },
-    ],
-    sidebar: [
-      { text: 'Rules', link: '/rules' },
-      { text: 'Frequently Asked Questions', link: '/faq' },
-      { text: 'About this documentation', link: '/docs/about' },
-      {
-        text: 'Navigating the server',
-        items: [
-
-        ]
-      },
-      {
-        text: 'Managing your world',
-        items: [
-
-        ]
-      },
-      {
-        text: 'Making your world',
-        items: [
-
-        ]
-      },
-
-    ],
+    nav: NavBar, // see ./navbar.ts
+    sidebar: Sidebar, // see ./sidebar.ts
 
     search: { 
       provider: "local",
-      options: {
-        detailedView: true
-      }
+      options: { detailedView: true }
+    },
+
+    editLink: { 
+      pattern: "https://github.com/Legitimoose/docs/edit/main/docs/:path",
+      text: "Edit this page on GitHub"
     },
 
     footer: { copyright: "© 2026 Legitimoose Server. All Rights Reserved." }
@@ -76,6 +51,6 @@ export default defineConfig<LegitimooseThemeConfig>({
   ],
   cleanUrls: true,
   ignoreDeadLinks: [
-      "/docs/TODO"
+    "/docs/TODO"
   ],
 })
