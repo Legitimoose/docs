@@ -11,7 +11,7 @@
     &:not(.has-sidebar) .title, &:not(.has-sidebar) .search { display: none; }
     @media (min-width: 48rem) {
 
-      &:not(.has-sidebar) .wrapper > .container { --vp-layout-max-width: 1200px; }
+      &:not(.has-sidebar) .wrapper > .container { --vp-layout-max-width: calc(1200px + 1.5rem); }
 
       &:not(.has-sidebar) .content-body {
         justify-content: space-between;
