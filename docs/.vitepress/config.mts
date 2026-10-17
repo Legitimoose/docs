@@ -30,21 +30,32 @@ export default defineConfig<LegitimooseThemeConfig>({
       { text: 'Ranks', link: 'https://store.legitimoose.com/category/ranks', target: "_self" },
       { text: 'World Slots', link: 'https://store.legitimoose.com/category/2545298', target: "_self" },
       { text: 'FAQ', link: '/faq' },
-      { text: 'Commands', link: '/docs/commands' },
       { text: 'Rules', link: '/rules' },
+      { text: 'Docs', link: '/docs/about' },
     ],
     sidebar: [
+      { text: 'Rules', link: '/rules' },
+      { text: 'Frequently Asked Questions', link: '/faq' },
+      { text: 'About this documentation', link: '/docs/about' },
       {
-        text: 'Documentation',
-        items: [{ text: 'Commands', link: '/docs/commands' }]
-      }, 
-      {
-        text: 'Meta',
+        text: 'Navigating the server',
         items: [
-          { text: 'Frequently Asked Questions', link: '/faq' },
-          { text: 'Rules', link: '/rules' },
+
         ]
-      }
+      },
+      {
+        text: 'Managing your world',
+        items: [
+
+        ]
+      },
+      {
+        text: 'Making your world',
+        items: [
+
+        ]
+      },
+
     ],
 
     search: { 
