@@ -28,7 +28,19 @@ export const Sidebar: DefaultTheme.Sidebar = [
     text: 'Commands',
     base: '/docs/commands/',
     items: [
-      { text: '/playerlist', link: 'playerlist' }
+      {
+        text: 'Server Navigation',
+        items: [
+          { text: '/lobby', link: 'lobby' }
+        ]
+      },
+      {
+        text: 'Datapack Features',
+        items: [
+          { text: '/playerlist', link: 'playerlist' },
+          { text: '/inventory <AM />', link: 'inventory' },
+        ]
+      }
     ]
   },
 ]

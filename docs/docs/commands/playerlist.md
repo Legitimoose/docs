@@ -3,9 +3,10 @@ title: /playerlist
 ---
 
 # `/playerlist`
-Sets the text of the playerlist header and/or footer. 
+Sets the text of the playerlist header and/or footer per player. 
 ::: tip
-This supports [MiniMessage formatting](https://docs.papermc.io/adventure/minimessage/format/).
+- This supports [MiniMessage formatting](https://docs.papermc.io/adventure/minimessage/format/).
+- This can be used inside a datapack.
 :::
 
 ## Syntax
@@ -13,8 +14,12 @@ This supports [MiniMessage formatting](https://docs.papermc.io/adventure/minimes
 playerlist <players> (header|footer) (set|clear) <value>
 ```
 ### Arguments
-- `<players>` - An [entity selector, player name, or UUID](https://minecraft.wiki/w/Argument_types#entity).
-- `<value>` - A [message](https://minecraft.wiki/w/Argument_types#message).
+#### `<players>` 
+- The players who will see the updated playerlist text.
+- An [entity selector](https://minecraft.wiki/w/Argument_types#entity).
+#### `<value>` 
+- The text to set.
+- A [message](https://minecraft.wiki/w/Argument_types#message).
 
 ## Examples
 

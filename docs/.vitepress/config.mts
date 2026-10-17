@@ -32,6 +32,10 @@ export default defineConfig<LegitimooseThemeConfig>({
     nav: NavBar, // see ./navbar.ts
     sidebar: Sidebar, // see ./sidebar.ts
 
+    outline: {
+      level: 'deep'
+    },
+
     search: { 
       provider: "local",
       options: { detailedView: true }
