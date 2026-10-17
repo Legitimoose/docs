@@ -1,4 +1,5 @@
 import { defineConfig } from 'vitepress'
+//noinspection ALL
 import { LegitimooseThemeConfig } from './theme/index.js'
 
 /*
@@ -31,7 +32,7 @@ export default defineConfig<LegitimooseThemeConfig>({
       { text: 'World Slots', link: 'https://store.legitimoose.com/category/2545298', target: "_self" },
       { text: 'FAQ', link: '/faq' },
       { text: 'Rules', link: '/rules' },
-      { text: 'Docs', link: '/docs/about' },
+      { text: 'Docs', link: '/docs/about', activeMatch: '/docs/.*' },
     ],
     sidebar: [
       { text: 'Rules', link: '/rules' },
