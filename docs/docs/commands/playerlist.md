@@ -1,0 +1,39 @@
+---
+title: /playerlist
+---
+
+# `/playerlist`
+Sets the text of the playerlist header and/or footer. 
+::: tip
+This supports [MiniMessage formatting](https://docs.papermc.io/adventure/minimessage/format/).
+:::
+
+## Syntax
+```mcfunction
+playerlist <players> (header|footer) (set|clear) <value>
+```
+### Arguments
+- `<players>` - An [entity selector, player name, or UUID](https://minecraft.wiki/w/Argument_types#entity).
+- `<value>` - A [message](https://minecraft.wiki/w/Argument_types#message).
+
+## Examples
+
+- Setting the header text of the playerlist to "Welcome to my world."
+```mcfunction
+playerlist @a header set Welcome to my world
+```
+
+- Do note that **this is a greedy string** meaning the text will also **include the quotation marks**.
+```mcfunction
+playerlist @a footer set "This will include the quotes!"
+```
+
+- Setting the header text with MiniMessage formatting.
+```mcfunction
+playerlist @a header set <aqua><b>Aqua bold text</b></aqua>
+```
+
+- Clearing the header text of the playerlist.
+```mcfunction
+playerlist @a header clear
+```

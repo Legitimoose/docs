@@ -24,7 +24,13 @@ export const Sidebar: DefaultTheme.Sidebar = [
 
     ]
   },
-
+  {
+    text: 'Commands',
+    base: '/docs/commands/',
+    items: [
+      { text: '/playerlist', link: 'playerlist' }
+    ]
+  },
 ]
 
 export default Sidebar
