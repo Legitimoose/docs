@@ -4,7 +4,7 @@ title: /playerlist
 
 # `/playerlist`
 Sets the text of the playerlist header and/or footer per player. 
-::: tip
+::: info
 - This supports [MiniMessage formatting](https://docs.papermc.io/adventure/minimessage/format/).
 - This can be used inside a datapack.
 :::

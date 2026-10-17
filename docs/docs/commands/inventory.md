@@ -10,8 +10,10 @@ title: /inventory
 Makes a player open any inventory.
 
 This can be used to open block inventories, entity inventories, and a player's ender chest.
-::: tip
+
+::: info
 - This can be used inside a datapack.
+- For <FM /> and above only.
 :::
 
 ## Syntax

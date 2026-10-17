@@ -25,4 +25,8 @@
       text-decoration: underline;
     }
   }
+
+  :global(:not(h1, h2, h3, h4) > a.lgtm-rank) {
+    font-size: 1.35rem;
+  }
 </style>
