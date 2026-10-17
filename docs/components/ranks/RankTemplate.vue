@@ -17,9 +17,14 @@
     background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
+
     text-decoration: none;
+
     image-rendering: pixelated;
     -webkit-font-smoothing: none;
+
+    margin: 0;
+    line-height: normal;
 
     &:hover {
       text-decoration: underline;
