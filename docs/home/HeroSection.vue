@@ -9,7 +9,7 @@
 
   const { theme: { value: config } } = useData();
 
-  const player_count = ref(0);
+  const player_count = ref('?');
 
   onMounted(async () => {
     try {
