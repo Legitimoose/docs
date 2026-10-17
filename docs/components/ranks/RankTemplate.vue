@@ -20,5 +20,9 @@
     text-decoration: none;
     image-rendering: pixelated;
     -webkit-font-smoothing: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
   }
 </style>
