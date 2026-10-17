@@ -69,4 +69,22 @@ export default defineConfig<LegitimooseThemeConfig>({
   ignoreDeadLinks: [
     "/docs/TODO"
   ],
+
+  transformHead({ assets }) {
+    const mcDefaultFont = assets.find(file => /MinecraftDefault(-[\w]+)?\.ttf/.test(file))
+    if (mcDefaultFont) {
+      return [
+        [
+          'link',
+          {
+            rel: 'preload',
+            href: mcDefaultFont,
+            as: 'font',
+            type: 'font/ttf',
+            crossorigin: ''
+          }
+        ]
+      ]
+    }
+  }
 })
