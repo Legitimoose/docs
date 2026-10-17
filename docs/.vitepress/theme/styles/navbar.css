@@ -5,15 +5,13 @@
   --vp-c-text-1: #FFFFFF;
 }
 
-/* note: dont forget mobile responsiveness in no sidebar pages - @trplnr */
-
 .VPNav {
   .VPNavBar {
     /* without sidebar */
     &:not(.has-sidebar) .title, &:not(.has-sidebar) .search { display: none; }
     @media (min-width: 48rem) {
 
-      &:not(.has-sidebar) .wrapper { padding-inline: 6rem; }
+      &:not(.has-sidebar) .wrapper > .container { --vp-layout-max-width: 1200px; }
 
       &:not(.has-sidebar) .content-body {
         justify-content: space-between;
