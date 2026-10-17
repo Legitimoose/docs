@@ -45,11 +45,13 @@ You can log in, create a personal world, and use a fully configured code editor 
 
 <style scoped>
   .main-container {
-    display: grid;
-    place-items: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     gap: 3rem;
     margin-inline: auto;
 
+    box-sizing: border-box;
     max-width: 1200px;
     margin-top: 3rem;
     padding-inline: 2rem;
