@@ -2,9 +2,11 @@
 title: /playerlist
 ---
 
-<!-- #region main  -->
 # `/playerlist`
+<!-- #region main  -->
+<!-- #region summary -->
 Sets the text of the playerlist header and/or footer per player. 
+<!-- #endregion summary -->
 ::: info
 - This supports [MiniMessage formatting](https://docs.papermc.io/adventure/minimessage/format/).
 - This can be used inside a datapack.

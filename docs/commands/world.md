@@ -4,7 +4,9 @@ title: /world
 
 # `/world`
 <!-- #region main -->
-- Opens the menu of the world with the given UUID.
+<!-- #region summary -->
+Opens the menu of the world with the given UUID.
+<!-- #endregion summary -->
 ![World Menu](./images/world.png)
 ## Syntax
 ```mcfunction
@@ -14,4 +16,4 @@ world [<instanceUUID>]
 #### `[<instanceUUID>]`
 - A [single phrase message](https://minecraft.wiki/w/Argument_types#entity).
 - Only optional when the player is already inside a world. When omitted, this will open the menu of the current world the player is in.
-<!-- #region end -->
+<!-- #endregion main -->

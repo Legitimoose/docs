@@ -9,20 +9,15 @@ export const Sidebar: DefaultTheme.Sidebar = {
     {
       text: 'Navigating the server',
       link: '/navigating_the_server',
+      base: '/navigating_the_server/',
       items: [
           //TODO: This needs some work/reordering
-        { text: '/lobby', link: '/commands/lobby' },
-        { text: 'Quick play', link: '/TODO' },
-        { text: 'World Browser', link: '/TODO' },
-        { text: '/listall', link: '/TODO' },
-        { text: '/world', link: '/TODO' }, //idk about that
-        { text: '/worldinfo', link: '/TODO' }, //idk about that
-        { text: '/visit', link: '/TODO' },
-        { text: '/find', link: '/TODO' },
-        { text: '/shout', link: '/TODO' },
-        { text: 'Chat Minimessage', link: '/TODO' },
-        { text: 'Reporting', link: '/TODO' },
-        { text: '/vote', link: '/TODO' },
+        { text: 'World Navigation', link: '/world_navigation' },
+        { text: 'Quick Play', link: '/quick_play' },
+        { text: 'World Browser', link: '/world_browser' },
+        { text: 'Communication', link: '/communication' },
+        { text: 'Voting', link: '/voting' },
+        { text: 'Reporting', link: '/reporting' },
       ]
     },
     {
@@ -74,7 +69,8 @@ export const Sidebar: DefaultTheme.Sidebar = {
       base: '/commands/',
       items: [
         {
-          text: 'Server Navigation',
+          text: 'General & Navigation',
+          collapsed: false,
           items: [
             { text: '/lobby', link: '/lobby' },
             { text: '/menu', link: '/menu' },
@@ -85,10 +81,13 @@ export const Sidebar: DefaultTheme.Sidebar = {
             { text: '/visit', link: '/visit' },
             { text: '/find', link: '/find' },
             { text: '/cancel', link: '/cancel' },
+            { text: '/vote', link: '/vote' },
+            { text: '/tips', link: '/tips' },
           ]
         },
         {
           text: 'Datapack Features',
+          collapsed: false,
           items: [
             { text: '/inventory', link: '/inventory' },
             { text: '/http', link: '/http' },
@@ -97,11 +96,51 @@ export const Sidebar: DefaultTheme.Sidebar = {
         },
         {
           text: 'World Management',
+          collapsed: false,
           items: [
             { text: '/edit', link: '/edit' },
+            { text: '/worldsettings', link: '../TODO' },
+            { text: '/whitelist', link: '../TODO' },
             { text: '/playerlist', link: '/playerlist' },
             { text: '/stopinstance', link: '/stopinstance' },
             { text: '/restartinstance', link: '/restartinstance' },
+            { text: '/admin', link: '../TODO' },
+            { text: '/dev', link: '../TODO' },
+            { text: '/coowner', link: '../TODO' },
+            { text: '/editor', link: '../TODO' },
+            { text: '/worldinfo', link: '../TODO' },
+            {
+              text: 'World Moderation',
+              collapsed: false,
+              items: [
+                { text: '/kickplayer', link: '../TODO' },
+                { text: '/banplayer', link: '../TODO' }
+              ]
+            }
+          ]
+        },
+        {
+          text: 'Jam Related',
+          collapsed: false,
+          items: [
+            { text: '/jam', link: '../TODO' },
+            { text: '/upgradeworld', link: '../TODO' }
+          ]
+        },
+        {
+          text: 'Other',
+          collapsed: false,
+          items: [
+            { text: '/shout', link: '../TODO' },
+            { text: '/toggleshouts', link: '../TODO' },
+            { text: '/toggleminimallobby', link: '../TODO' },
+            { text: '/report', link: '../TODO' },
+            { text: '/fly', link: '../TODO' },
+            { text: '/changelog', link: '../TODO' },
+            { text: '/discord', link: '../TODO' },
+            { text: '/store', link: '../TODO' },
+            { text: '/rules', link: '../TODO' },
+            { text: '/help', link: '../TODO' },
           ]
         }
       ]

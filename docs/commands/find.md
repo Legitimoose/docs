@@ -4,7 +4,9 @@ title: /find
 
 # `/find`
 <!-- #region main -->
+<!-- #region summary -->
 Find the current world that the given player is in, if they are online.
+<!-- #endregion summary -->
 ### Aliases
 - `/whereis`
 ## Syntax
@@ -14,4 +16,4 @@ find <player>
 ### Arguments
 #### `<player>`
 - A [player username](https://minecraft.wiki/w/Argument_types#entity).
-<!-- #region end -->
+<!-- #endregion main -->

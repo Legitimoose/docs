@@ -9,7 +9,9 @@ title: /inventory
 
 # `/inventory` <FM />
 <!-- #region main  -->
+<!-- #region summary -->
 Makes a player open any inventory.
+<!-- #endregion summary -->
 
 This can be used to open block inventories, entity inventories, and a player's ender chest.
 

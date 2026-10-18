@@ -6,10 +6,11 @@ title: /http
   import FM2 from '#components/ranks/FM2.vue';
 </script>
 
-
 # `/http` <FM2 />
 <!-- #region main  -->
+<!-- #region summary -->
 Sends an HTTP request to an external server.
+<!-- #endregion summary -->
 
 ::: info
 - This can be used inside a datapack.

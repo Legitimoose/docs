@@ -4,7 +4,9 @@ title: /restartinstance
 
 # `/restartinstance`
 <!-- #region main  -->
+<!-- #region summary -->
 Restarts a world instance owned or co-owned by a player.
+<!-- #endregion summary -->
 
 ## Syntax
 ```mcfunction

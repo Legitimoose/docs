@@ -4,7 +4,9 @@ title: /visit
 
 # `/visit`
 <!-- #region main -->
+<!-- #region summary -->
 See all worlds owned by a player.
+<!-- #endregion summary -->
 ## Syntax
 ```mcfunction
 visit <player>
@@ -12,4 +14,4 @@ visit <player>
 ### Arguments
 #### `<player>`
 - A [player username](https://minecraft.wiki/w/Argument_types#entity).
-<!-- #region end -->
+<!-- #endregion main -->

@@ -10,7 +10,9 @@ title: /edit
 
 # `/edit`
 <!-- #region main  -->
+<!-- #region summary -->
 Edits certain configurations about the world.
+<!-- #endregion summary -->
 
 ::: info
 - This supports [MiniMessage formatting](https://docs.papermc.io/adventure/minimessage/format/) on the name and description (for <AM /> and above only).

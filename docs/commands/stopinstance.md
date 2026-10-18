@@ -4,7 +4,9 @@ title: /stopinstance
 
 # `/stopinstance`
 <!-- #region main  -->
+<!-- #region summary -->
 Stops a world instance owned or co-owned by a player.
+<!-- #endregion summary -->
 
 ## Syntax
 ```mcfunction
