@@ -101,7 +101,7 @@ The `/http` command has several limits put to prevent abuse such as throttling, 
 #### Rate Limits
 There is a hard 50 millisecond rate limit set in the `/http` command.
 
-Trying to send requests too quickly will result in a command error and abort storage writing, but it will still run the callback function.
+Trying to send requests too quickly will result in a command error and abort all operations such as storage writing and calling callback functions.
 #### Response body size
 The server will abort storing the response body into storage if it exceeds 10,000 characters.
 
@@ -179,4 +179,5 @@ http \
 
 ```mcfunction [print_response.mcfunction]
 tellraw @a { storage: "ns:fetch", nbt: "data.response" }
+```
 :::
