@@ -16,8 +16,10 @@ Makes a player open any inventory.
 This can be used to open block inventories, entity inventories, and a player's ender chest.
 
 ::: info
-- This can be used inside a datapack.
-- For <FM /> and above only.
+- This supports [MiniMessage formatting](https://docs.papermc.io/adventure/minimessage/format/).
+- This can be used inside datapacks/command blocks.
+- Requires admin or higher to be run.
+- For <FM /> owned worlds and above only.
 :::
 
 ## Syntax
@@ -30,7 +32,7 @@ inventory <targets> close
 ### Arguments
 #### `<targets>`
 - The players who will be shown the inventory.
-- An [entity selector](https://minecraft.wiki/w/Argument_types#entity).
+- A [multiple players selector](https://minecraft.wiki/w/Argument_types#entity).
 #### `block <location>` 
 - The position of the block whose inventory will be opened. 
 - A [block position](https://minecraft.wiki/w/Argument_types#block_pos).
@@ -42,7 +44,7 @@ inventory <targets> close
 - A [single player entity](https://minecraft.wiki/w/Argument_types#entity).
 #### `[<title>]` 
 - The title shown in the inventory screen. Optional.
-- A [message](https://minecraft.wiki/w/Argument_types#message). Optional.
+- A [greedy phrase string](https://minecraft.wiki/w/Argument_types#brigadier:string). Supports [MiniMessage Formatting](https://docs.papermc.io/adventure/minimessage/format/) Optional.
 <!-- #endregion main  -->
 
 ## Examples
@@ -62,7 +64,7 @@ inventory @s block 0 0 0 Auction House
 inventory @r enderchest @r
 ```
 
-- Forcing a player to close their current opened inventory.
+- Forcing a player to close their currently opened inventory.
 ```mcfunction
 inventory @p close
 ```

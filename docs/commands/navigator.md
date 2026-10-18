@@ -1,14 +1,14 @@
 ---
-title: /menu
+title: /nav
 ---
 
-# `/menu`
+# `/nav`
 <!-- #region main -->
 <!-- #region summary -->
 Opens the navigator.
 <!-- #endregion summary -->
-![Navigator Menu](./images/menu.png)
+![Navigator Menu](./images/navigator.png)
 ### Aliases
 - `/nav`
-- `/navigator`
+- `/menu`
 <!-- #endregion main -->

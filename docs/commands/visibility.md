@@ -12,12 +12,13 @@ title: /visibility
 Sets the visibility of entities for players.
 <!-- #endregion summary -->
 
-This is not the same as giving the invisiblity effect to an entity as this fully hides the entity from the selected players. Any debugging methods in the client will not be able to detect a hidden entity. 
+This is not the same as giving the invisibility effect to an entity as this fully hides the entity from the selected players. (And, this also works on all entities, unlike invisibility) Any debugging methods in the client will not be able to detect a hidden entity. 
 
-If a player is hidden for other players, their name will not show up in the playerlist.
 ::: info
-- This can be used inside a datapack.
-- For <FM2 /> and above only.
+- This can be used inside datapacks/command blocks.
+- Requires admin or higher to be run.
+- For <FM2 /> owned worlds and above only.
+- The outcome of this command does not save upon player disconnection.
 :::
 
 ## Syntax

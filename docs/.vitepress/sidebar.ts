@@ -73,7 +73,7 @@ export const Sidebar: DefaultTheme.Sidebar = {
           collapsed: false,
           items: [
             { text: '/lobby', link: '/lobby' },
-            { text: '/menu', link: '/menu' },
+            { text: '/navigator', link: '/navigator' },
             { text: '/play', link: '/play' },
             { text: '/browse', link: '/browse' },
             { text: '/create', link: '/create' },
@@ -89,8 +89,9 @@ export const Sidebar: DefaultTheme.Sidebar = {
           text: 'Datapack Features',
           collapsed: false,
           items: [
-            { text: '/inventory', link: '/inventory' },
             { text: '/http', link: '/http' },
+            { text: '/inventory', link: '/inventory' },
+            { text: '/playerlist', link: '/playerlist' },
             { text: '/visibility', link: '/visibility' },
           ]
         },
@@ -101,7 +102,6 @@ export const Sidebar: DefaultTheme.Sidebar = {
             { text: '/edit', link: '/edit' },
             { text: '/worldsettings', link: '../TODO' },
             { text: '/whitelist', link: '../TODO' },
-            { text: '/playerlist', link: '/playerlist' },
             { text: '/stopinstance', link: '/stopinstance' },
             { text: '/restartinstance', link: '/restartinstance' },
             { text: '/admin', link: '../TODO' },

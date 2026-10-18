@@ -15,5 +15,5 @@ find <player>
 ```
 ### Arguments
 #### `<player>`
-- A [player username](https://minecraft.wiki/w/Argument_types#entity).
+- A [player username](https://minecraft.wiki/w/Argument_types#game_profile).
 <!-- #endregion main -->

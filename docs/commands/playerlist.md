@@ -2,27 +2,37 @@
 title: /playerlist
 ---
 
-# `/playerlist`
+<script setup>
+  import FM from '#components/ranks/FM.vue';
+</script>
+
+
+# `/playerlist` <FM />
 <!-- #region main  -->
 <!-- #region summary -->
 Sets the text of the playerlist header and/or footer per player. 
 <!-- #endregion summary -->
 ::: info
 - This supports [MiniMessage formatting](https://docs.papermc.io/adventure/minimessage/format/).
-- This can be used inside a datapack.
+- This can be used inside datapacks/command blocks.
+- Requires admin or higher to be run.
+- For <FM /> owned worlds and above only.
+- The outcome of this command does not save upon player disconnection.
 :::
 
 ## Syntax
 ```mcfunction
-playerlist <players> (header|footer) (set|clear) <value>
+playerlist <players> (header|footer) ..
+    set <value>
+    clear
 ```
 ### Arguments
 #### `<players>` 
 - The players who will see the updated playerlist text.
-- An [entity selector](https://minecraft.wiki/w/Argument_types#entity).
+- A [multiple players selector](https://minecraft.wiki/w/Argument_types#entity).
 #### `<value>` 
 - The text to set.
-- A [message](https://minecraft.wiki/w/Argument_types#message).
+- A [greedy phrase string](https://minecraft.wiki/w/Argument_types#brigadier:string). Supports [MiniMessage Formatting](https://docs.papermc.io/adventure/minimessage/format/).
 <!-- #endregion main  -->
 
 ## Examples
