@@ -6,41 +6,34 @@ export const Sidebar: DefaultTheme.Sidebar = [
   { text: 'About this documentation', link: '/docs/about' },
   {
     text: 'Navigating the server',
-    link: '/docs/navigating_the_server/',
+    base: '/docs/',
+    link: 'navigating_the_server/',
     items: [
+      { text: '/lobby', link: '/commands/lobby' },
     ]
   },
   {
     text: 'Managing your world',
-    link: '/docs/managing_your_world/',
+    base: '/docs/',
+    link: 'managing_your_world/',
     items: [
 
     ]
   },
   {
     text: 'Making your world',
-    link: '/docs/making_your_world/',
-    items: [
-
-    ]
-  },
-  {
-    text: 'Commands',
-    base: '/docs/commands/',
+    base: '/docs/',
+    link: 'making_your_world/',
     items: [
       {
-        text: 'Server Navigation',
+        text: "Datapack Features",
         items: [
-          { text: '/lobby', link: 'lobby' }
+
+          { text: '/playerlist', link: '/commands/playerlist' },
+          { text: '/inventory <AM />', link: '/commands/inventory' },
         ]
       },
-      {
-        text: 'Datapack Features',
-        items: [
-          { text: '/playerlist', link: 'playerlist' },
-          { text: '/inventory <AM />', link: 'inventory' },
-        ]
-      }
+
     ]
   },
 ]
