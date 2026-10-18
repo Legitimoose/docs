@@ -70,7 +70,7 @@ Where `-> http` represents the start of another subcommand that is required.
 
 <!-- #endregion main  -->
 
-## Technicals
+## Behaviour
 ### Storage
 When specifying a storage to `/http store`, it populates the storage with data depending on if the request was successfully fulfilled (errored or not), or if there was an internal Java exception.
 

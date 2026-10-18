@@ -76,7 +76,15 @@ export const Sidebar: DefaultTheme.Sidebar = {
         {
           text: 'Server Navigation',
           items: [
-            { text: '/lobby', link: '/lobby' }
+            { text: '/lobby', link: '/lobby' },
+            { text: '/menu', link: '/menu' },
+            { text: '/play', link: '/play' },
+            { text: '/browse', link: '/browse' },
+            { text: '/create', link: '/create' },
+            { text: '/world', link: '/world' },
+            { text: '/visit', link: '/visit' },
+            { text: '/find', link: '/find' },
+            { text: '/cancel', link: '/cancel' },
           ]
         },
         {
