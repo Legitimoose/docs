@@ -138,7 +138,7 @@ http send "https://example.com"
 :::
 
 ### User Agent Header
-The server imposes a custom user agent that cannot be overriden even if specified in headers, to notify external server on where this request came from.
+The server imposes a custom user agent that cannot be overriden even if specified in headers.
 
 This user agent header is formatted as this:
 - `Legitimoose-HTTP-Command/1.0 (https://legitimoose.com; world:<world_uuid>)`
