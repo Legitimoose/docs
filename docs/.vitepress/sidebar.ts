@@ -52,6 +52,7 @@ export const Sidebar: DefaultTheme.Sidebar = {
           collapsed: false,
           items: [
 
+            { text: 'Automatic tags', link: '/TODO' },
             { text: 'Extended Vanilla Behavior', link: '/TODO' },
             { text: '/http', link: '/TODO' },
             { text: '/inventory', link: '/commands/inventory' },
