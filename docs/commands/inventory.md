@@ -6,7 +6,9 @@ title: /inventory
   import FM from '#components/ranks/FM.vue';
 </script>
 
+
 # `/inventory` <FM />
+<!-- #region main  -->
 Makes a player open any inventory.
 
 This can be used to open block inventories, entity inventories, and a player's ender chest.
@@ -39,6 +41,7 @@ inventory <targets> close
 #### `[<title>]` 
 - The title shown in the inventory screen. Optional.
 - A [message](https://minecraft.wiki/w/Argument_types#message). Optional.
+<!-- #endregion main  -->
 
 ## Examples
 

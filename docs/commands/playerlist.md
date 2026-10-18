@@ -2,6 +2,7 @@
 title: /playerlist
 ---
 
+<!-- #region main  -->
 # `/playerlist`
 Sets the text of the playerlist header and/or footer per player. 
 ::: info
@@ -20,6 +21,7 @@ playerlist <players> (header|footer) (set|clear) <value>
 #### `<value>` 
 - The text to set.
 - A [message](https://minecraft.wiki/w/Argument_types#message).
+<!-- #endregion main  -->
 
 ## Examples
 
