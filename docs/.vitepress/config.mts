@@ -71,7 +71,7 @@ export default defineConfig<LegitimooseThemeConfig>({
 
   cleanUrls: true,
   ignoreDeadLinks: [
-    "/docs/TODO"
+    "/TODO"
   ],
 
   transformHead({ assets }) {
