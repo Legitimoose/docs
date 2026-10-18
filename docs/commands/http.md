@@ -26,7 +26,7 @@ http ..
   callback <function> -> http
 
   headers ..
-    value <value>
+    value <value> -> http
     storage <storage_namespace> <storage_path> -> http
 
   store <storage_namespace> <storage_path> -> http
