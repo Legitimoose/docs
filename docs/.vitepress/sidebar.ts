@@ -8,8 +8,8 @@ export const Sidebar: DefaultTheme.Sidebar = {
     { text: 'About this documentation', link: '/about' },
     {
       text: 'Navigating the server',
-      link: '/navigating_the_server',
       base: '/navigating_the_server/',
+      link: '/',
       items: [
           //TODO: This needs some work/reordering
         { text: 'World Navigation', link: '/world_navigation' },
