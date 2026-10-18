@@ -7,7 +7,7 @@ When you join the server, you will have a compass in your hotbar that you can us
 ![Quick Play Menu](/commands/images/play.png)
 
 There are also more alternative quality of life commands for navigating the server such as:
-- [`/menu`](/commands/menu) - <!--@include: @commands/menu.md#summary-->
+- [`/menu`](/commands/navigator) - <!--@include: @commands/navigator.md#summary-->
 - [`/browse`](/commands/browse) - <!--@include: @commands/browse.md#summary-->
 - [`/create`](/commands/create) - <!--@include: @commands/create.md#summary-->
 - [`/find`](/commands/find) - <!--@include: @commands/find.md#summary-->
