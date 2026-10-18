@@ -6,7 +6,7 @@ export const NavBar: DefaultTheme.NavItem[] = [
   { text: 'World Slots', link: 'https://store.legitimoose.com/category/2545298', target: "_self" },
   { text: 'FAQ', link: '/faq' },
   { text: 'Rules', link: '/rules' },
-  { text: 'Docs', link: '/docs/about', activeMatch: '/docs/.*' },
+  { text: 'Docs', link: '/about', activeMatch: '^(?!/$|/rules|/faq)' },
 ]
 
 export default NavBar
