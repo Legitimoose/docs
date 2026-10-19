@@ -9,7 +9,7 @@ Manage world admins.
 <!-- #endregion summary -->
 See [Roles and Permissions](/managing_your_world/roles_and_permissions.md).
 ::: info
-- Requires admin or higher to be ran (See above).
+- Requires co-owner or higher to be ran (See above).
 :::
 ## Syntax
 ```mcfunction

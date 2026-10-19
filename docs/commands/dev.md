@@ -9,7 +9,7 @@ Manage world developers.
 <!-- #endregion summary -->
 See [Roles and Permissions](/managing_your_world/roles_and_permissions.md).
 ::: info
-- Requires developer or higher to be ran (See above).
+- Requires co-owner or higher to be ran (See above).
 :::
 ## Syntax
 ```mcfunction
