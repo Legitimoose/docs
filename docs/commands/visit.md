@@ -13,5 +13,5 @@ visit <player>
 ```
 ### Arguments
 #### `<player>`
-- A [player](https://minecraft.wiki/w/Argument_types#game_profile).
+- A [player username](https://minecraft.wiki/w/Argument_types#game_profile).
 <!-- #endregion main -->
