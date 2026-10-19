@@ -15,8 +15,8 @@ Sets the visibility of entities for players.
 This is not the same as giving the invisibility effect to an entity as this fully hides the entity from the selected players. (And, this also works on all entities, unlike invisibility) Any debugging methods in the client will not be able to detect a hidden entity. 
 
 ::: info
+- Requires admin or higher to be ran (See [Roles and Permissions](/managing_your_world/roles_and_permissions.md)).
 - This can be used inside datapacks/command blocks.
-- Requires admin or higher to be run.
 - For <FM2 /> owned worlds and above only.
 - The outcome of this command does not save upon player disconnection.
 :::

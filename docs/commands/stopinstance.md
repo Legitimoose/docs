@@ -14,6 +14,7 @@ Stops a world instance owned or co-owned by a player.
 <!-- #endregion summary -->
 
 ::: info
+- Requires co-owner or higher to be ran (See [Roles and Permissions](/managing_your_world/roles_and_permissions.md)).
 - When enabled, this can be used inside datapacks/command blocks (for <FM2 /> and above only). See [World Settings](/TODO).
 :::
 

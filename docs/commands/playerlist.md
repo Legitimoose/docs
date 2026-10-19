@@ -13,9 +13,9 @@ title: /playerlist
 Sets the text of the playerlist header and/or footer per player. 
 <!-- #endregion summary -->
 ::: info
+- Requires admin or higher to be ran (See [Roles and Permissions](/managing_your_world/roles_and_permissions.md)).
 - This supports [MiniMessage formatting](https://docs.papermc.io/adventure/minimessage/format/).
 - This can be used inside datapacks/command blocks.
-- Requires admin or higher to be run.
 - For <FM /> owned worlds and above only.
 - The outcome of this command does not save upon player disconnection.
 :::
