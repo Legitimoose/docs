@@ -133,16 +133,15 @@ export const Sidebar = [
         text: 'Other',
         collapsed: false,
         items: [
-          { text: '/shout', link: '../TODO' },
-          { text: '/toggleshouts', link: '../TODO' },
-          { text: '/toggleminimallobby', link: '../TODO' },
+          { text: '/shout', link: '/shout' },
+          { text: '/toggleshouts', link: '/toggleshouts' },
+          { text: '/toggleminimallobby', link: '/toggleminimallobby' },
           { text: '/report', link: '../TODO' },
-          { text: '/fly', link: '../TODO' },
-          { text: '/changelog', link: '../TODO' },
-          { text: '/discord', link: '../TODO' },
-          { text: '/store', link: '../TODO' },
-          { text: '/rules', link: '../TODO' },
-          { text: '/help', link: '../TODO' },
+          { text: '/fly', link: '/fly' },
+          { text: '/changelog', link: '/changelog' },
+          { text: '/discord', link: '/discord' },
+          { text: '/store', link: '/store' },
+          { text: '/rules', link: '/rules' },
         ]
       }
     ]
