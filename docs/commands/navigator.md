@@ -1,8 +1,8 @@
 ---
-title: /nav
+title: /navigator
 ---
 
-# `/nav`
+# `/navigator`
 <!-- #region main -->
 <!-- #region summary -->
 Opens the navigator.
