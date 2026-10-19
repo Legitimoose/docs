@@ -2,10 +2,6 @@
 title: /store
 ---
 
-<script setup>
-  import AM from '#components/ranks/AM.vue';
-</script>
-
 # `/store`
 <!-- #region main -->
 <!-- #region summary -->

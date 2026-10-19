@@ -125,8 +125,8 @@ export const Sidebar = [
         text: 'Jam Related',
         collapsed: false,
         items: [
-          { text: '/jam', link: '../TODO' },
-          { text: '/upgradeworld', link: '../TODO' }
+          { text: '/jam', link: '/jam' },
+          { text: '/upgradeworld', link: '/upgradeworld' }
         ]
       },
       {
@@ -136,7 +136,8 @@ export const Sidebar = [
           { text: '/shout', link: '/shout' },
           { text: '/toggleshouts', link: '/toggleshouts' },
           { text: '/toggleminimallobby', link: '/toggleminimallobby' },
-          { text: '/report', link: '../TODO' },
+          { text: '/reportbug', link: '/reportbug' },
+          { text: '/reportplayer', link: '/reportplayer' },
           { text: '/fly', link: '/fly' },
           { text: '/changelog', link: '/changelog' },
           { text: '/discord', link: '/discord' },
