@@ -24,12 +24,13 @@ export const Sidebar: DefaultTheme.Sidebar = {
       // This section will become a lot more relevant in the future
       text: 'Managing your world',
       link: '/managing_your_world',
+      base: '/managing_your_world/',
       items: [
-        { text: 'Creating a world', link: '/TODO' },
-        { text: 'World Settings', link: '/TODO' }, // includes /whitelist
-        { text: 'Backups', link: '/TODO' },
-        { text: 'World Ranks', link: '/TODO' },
-        { text: 'Stopping your instance', link: '/TODO' },
+        { text: 'Creating a world', link: '/..TODO' },
+        { text: 'World Settings', link: '/world_settings' }, // includes /whitelist
+        { text: 'Backups', link: '../TODO' },
+        { text: 'World Ranks', link: '../TODO' },
+        { text: 'Stopping your instance', link: '../TODO' },
       ]
     },
     {
@@ -74,7 +75,7 @@ export const Sidebar: DefaultTheme.Sidebar = {
           collapsed: false,
           items: [
             { text: '/lobby', link: '/lobby' },
-            { text: '/navigator', link: '/navigator' },
+            { text: '/nav', link: '/nav' },
             { text: '/play', link: '/play' },
             { text: '/browse', link: '/browse' },
             { text: '/create', link: '/create' },
@@ -101,7 +102,7 @@ export const Sidebar: DefaultTheme.Sidebar = {
           collapsed: false,
           items: [
             { text: '/edit', link: '/edit' },
-            { text: '/worldsettings', link: '../TODO' },
+            { text: '/worldsettings', link: '/worldsettings' },
             { text: '/whitelist', link: '../TODO' },
             { text: '/stopinstance', link: '/stopinstance' },
             { text: '/restartinstance', link: '/restartinstance' },

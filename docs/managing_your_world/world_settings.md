@@ -1,0 +1,9 @@
+# World Settings
+
+The World settings is a bla bla bla
+
+explain the world settings here
+
+::: info
+This menu can also be accessed by using the [`/worldsettings`](/commands/worldsettings) command.
+::: 

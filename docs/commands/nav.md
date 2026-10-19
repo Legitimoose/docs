@@ -7,8 +7,7 @@ title: /navigator
 <!-- #region summary -->
 Opens the navigator.
 <!-- #endregion summary -->
-![Navigator Menu](./images/navigator.png)
+![Navigator Menu](./images/nav.png)
 ### Aliases
-- `/nav`
 - `/menu`
 <!-- #endregion main -->
