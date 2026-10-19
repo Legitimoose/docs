@@ -21,13 +21,14 @@ Edits certain settings about the world.
 
 ## Syntax
 ```mcfunction
-edit name <value>
-edit description <value>
-edit icon <item>
-edit maxPlayers <maxPlayers>
-edit saveScoreboardsAndPlayers <value>
-edit version <latestVersion>
+edit ..
+  | (name|description) <value>
+  | icon <item>
+  | maxPlayers <maxPlayers>
+  | saveScoreboardsAndPlayers <boolean>
+  | version <latestVersion>
 ```
+
 ### Arguments
 #### `name <value>`
 - The name of the world.
@@ -41,6 +42,9 @@ edit version <latestVersion>
 #### `maxPlayers <maxPlayers>`
 - The player limit of this world.
 - An [integer](https://minecraft.wiki/w/Argument_types#brigadier:integer). Must be a non-negative integer from 1 to 30.
+#### `saveScoreboardsAndPlayers <boolean>`
+- Whether this world saves scoreboards and player data.
+- A [boolean](https://minecraft.wiki/w/Argument_types#brigadier:bool). 
 #### `version <latestVersion>`
 - The marked Minecraft version of this world. This sets whether the world is still marked as not up to date to the latest Minecraft version or not.
 - Does not dictate the actual running Minecraft version of the world.

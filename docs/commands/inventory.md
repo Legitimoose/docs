@@ -24,10 +24,11 @@ This can be used to open block inventories, entity inventories, and a player's e
 
 ## Syntax
 ```mcfunction
-inventory <targets> block <location> [<title>]
-inventory <targets> entity <entity> [<title>]
-inventory <targets> enderchest <targetPlayer> [<title>]
-inventory <targets> close
+inventory <targets> ..
+  | block <location> [<title>]
+  | entity <entity> [<title>]
+  | enderchest <targetPlayer> [<title>]
+  | close
 ```
 ### Arguments
 #### `<targets>`

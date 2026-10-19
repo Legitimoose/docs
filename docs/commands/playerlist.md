@@ -23,8 +23,8 @@ Sets the text of the playerlist header and/or footer per player.
 ## Syntax
 ```mcfunction
 playerlist <players> (header|footer) ..
-    set <value>
-    clear
+  | set <value>
+  | clear
 ```
 ### Arguments
 #### `<players>` 

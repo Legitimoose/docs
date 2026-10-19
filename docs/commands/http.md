@@ -19,21 +19,17 @@ Sends an HTTP request to an external server.
 :::
 
 ## Syntax
-```mcfunction:line-numbers
+```mcfunction
 http ..
-  body ..
-    value <value> -> http
-    storage <storage_namespace> <storage_path> -> http
-
-  headers ..
-    value <value> -> http
-    storage <storage_namespace> <storage_path> -> http
-
-  callback <function> -> http
-
-  store <storage_namespace> <storage_path> -> http
-
-  send <url> [<method>]
+  | body ..
+    | value <value> -> http
+    | storage <storage_namespace> <storage_path> -> http
+  | headers ..
+    | value <value> -> http
+    | storage <storage_namespace> <storage_path> -> http
+  | callback <function> -> http
+  | store <storage_namespace> <storage_path> -> http
+  | send <url> [<method>]
 ```
 Where `-> http` represents the start of another subcommand that is required.
 
@@ -43,7 +39,7 @@ Where `-> http` represents the start of another subcommand that is required.
 - The body of the HTTP request as a string.
 - A [quotable phrase string](https://minecraft.wiki/w/Argument_types#brigadier:string).
 #### `.. storage <storage_namespace> <storage_path>`
-- The namespace and path of a storage to be set as the body of the HTTP request. If given a non-string object, it will encode the NBT data as JSON. (Does not change headers though)
+- The namespace and path of a storage to be set as the body of the HTTP request. If given a non-string object, it will encode the NBT data as JSON (Does not change headers though).
 - `<storage_namespace>` - A [resource location](https://minecraft.wiki/w/Argument_types#resource_location).
 - `<storage_path>` - An [NBT path](https://minecraft.wiki/w/Argument_types#nbt_path). Accepts `{}` for the root element.
 
@@ -117,27 +113,6 @@ When this happens, the server will write a Java exception error into the storage
   }
 }
 ```
-#### Nested HTTP callbacks
-If you have a callback function in an `/http` command that also runs another `/http` command, the callback of that command will not be able to run another `/http` command.
-
-For example:
-::: code-group
-
-```mcfunction [root_request.mcfunction]
-# This will run
-http callback ns:callback_request send "https://example.com"
-```
-
-```mcfunction [callback_request.mcfunction]
-# This is called by `root_request.mcfunction` and will run.
-http callback ns:callback_request2 send "https://example.com"
-```
-
-```mcfunction [callback_request2.mcfunction]
-# This is called by `callback_request.mcfunction` but it will not run.
-http send "https://example.com"
-```
-:::
 
 ### User Agent Header
 The server imposes a custom user agent that cannot be overriden even if specified in headers.

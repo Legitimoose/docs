@@ -103,7 +103,7 @@ export const Sidebar: DefaultTheme.Sidebar = {
           items: [
             { text: '/edit', link: '/edit' },
             { text: '/worldsettings', link: '/worldsettings' },
-            { text: '/whitelist', link: '../TODO' },
+            { text: '/whitelist', link: '/whitelist' },
             { text: '/stopinstance', link: '/stopinstance' },
             { text: '/restartinstance', link: '/restartinstance' },
             { text: '/admin', link: '../TODO' },
