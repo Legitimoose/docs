@@ -14,7 +14,7 @@ Sends an HTTP request to an external server.
 
 ::: info
 - This can be used inside datapacks/command blocks.
-- Requires admin or higher to be run.
+- Requires admin or higher to be ran (See [Roles and Permissions](/managing_your_world/roles_and_permissions.md)).
 - For <FM2 /> owned worlds and above only.
 :::
 
@@ -31,7 +31,6 @@ http ..
   | store <storage_namespace> <storage_path> -> http
   | send <url> [<method>]
 ```
-Where `-> http` represents the start of another subcommand that is required.
 
 ## Arguments
 ### `http body ..`
