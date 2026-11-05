@@ -1,7 +1,7 @@
 # About this documentation
 
 This website, [docs.legitimoose.com](https://docs.legitimoose.com), is the official documentation for the Legitimoose.com server project. It is currently divided in 3 sections: 
-- [Navigating the server](/navigating_the_server/)
+- [Navigating the server](/navigation/)
 - [Managing your world](/managing_your_world/)
 - [Making your world](/making_your_world/)
 

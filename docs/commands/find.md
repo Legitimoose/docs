@@ -7,6 +7,9 @@ title: /find
 <!-- #region summary -->
 Find the current world that the given player is in, if they are online.
 <!-- #endregion summary -->
+
+Clicking the returned message will autofill a [/world](./world.md) command to join the player's world.
+
 ### Aliases
 - `/whereis`
 ## Syntax

@@ -1,17 +1,17 @@
 ---
-title: /editor
+title: /code
 ---
 
 
-# `/editor`
+# `/code`
 <!-- #region main  -->
 <!-- #region summary -->
 Prints the code editor site link and password to chat.
 <!-- #endregion summary -->
 ::: info
-- Requires developer or higher to be ran (See [Roles and Permissions](/managing_your_world/roles_and_permissions.md)).
+- Requires dev or higher to be ran (See [Roles and Permissions](/managing_your_world/roles_and_permissions.md)).
 :::
 ### Aliases
-- `/code`
+- `/editor`
 - `/vsc`
 <!-- #endregion main  -->

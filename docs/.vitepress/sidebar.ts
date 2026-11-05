@@ -4,17 +4,21 @@ export const Sidebar = {
   '/': [
     { text: 'Rules', link: '/rules' },
     { text: 'Frequently Asked Questions', link: '/faq' },
-    { text: 'Changelogs', link: '/TODO' },
+    // { text: 'Changelogs', link: '/TODO' }, //Could be done after initial public release
     { text: 'About this documentation', link: '/about' },
     {
       text: 'Navigating the server',
-      base: '/navigating_the_server/',
-      link: '/',
+      base: '/navigation/',
       items: [
-          //TODO: This needs some work/reordering
-        { text: 'World Navigation', link: '/world_navigation' },
-        { text: 'Quick Play', link: '/quick_play' },
-        { text: 'World Browser', link: '/world_browser' },
+        {
+          text: 'World Navigation',
+          link: '/world_navigation',
+          items: [
+            { text: 'Quick Play', link: '/quick_play' },
+            { text: 'World Browser', link: '/world_browser' },
+          ]
+        },
+        { text: 'Lobby', link: '/lobby' },
         { text: 'Communication', link: '/communication' },
         { text: 'Voting', link: '/voting' },
         { text: 'Reporting', link: '/reporting' },
@@ -26,10 +30,11 @@ export const Sidebar = {
       link: '/managing_your_world',
       base: '/managing_your_world/',
       items: [
-        { text: 'Creating a world', link: '/..TODO' },
+        { text: 'Creating a world', link: '/creating_a_world' },
         { text: 'World Settings', link: '/world_settings' }, // includes /whitelist
-        { text: 'Backups', link: '../TODO' },
-        { text: 'World Ranks', link: '../TODO' },
+        { text: 'Backups', link: '/backups' },
+        { text: 'Roles and Permissions', link: '/roles_and_permissions' },
+        { text: 'Limiting access', link: '../TODO' },
         { text: 'Stopping your instance', link: '../TODO' },
       ]
     },
@@ -110,7 +115,7 @@ export const Sidebar = {
             { text: '/admin', link: '/admin' },
             { text: '/dev', link: '/dev' },
             { text: '/coowner', link: '/coowner' },
-            { text: '/editor', link: '/editor' },
+            { text: '/code', link: '/code' },
             { text: '/worldinfo', link: '/worldinfo' },
             {
               text: 'World Moderation',
@@ -139,6 +144,7 @@ export const Sidebar = {
             { text: '/toggleminimallobby', link: '/toggleminimallobby' },
             { text: '/reportbug', link: '/reportbug' },
             { text: '/reportplayer', link: '/reportplayer' },
+            { text: '/reportworld', link: '/reportworld' },
             { text: '/fly', link: '/fly' },
             { text: '/changelog', link: '/changelog' },
             { text: '/discord', link: '/discord' },

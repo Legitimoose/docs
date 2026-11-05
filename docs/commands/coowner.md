@@ -9,8 +9,7 @@ Manage world co-owners.
 <!-- #endregion summary -->
 See [Roles and Permissions](/managing_your_world/roles_and_permissions.md).
 ::: info
-- Requires co-owner or higher to add new co-owners (See above).
-- Requires world owner to remove co-owners (See above).
+- Requires co-owner or higher to be ran (See above).
 :::
 ## Syntax
 ```mcfunction

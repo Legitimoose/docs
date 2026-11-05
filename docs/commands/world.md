@@ -7,7 +7,11 @@ title: /world
 <!-- #region summary -->
 Opens the menu of the world with the given UUID.
 <!-- #endregion summary -->
+
 ![World Menu](./images/world.png)
+
+> Depending on your access level on the world, additional options could be shown, such as [world settings](/managing_your_world/world_settings.md), [backup restoration](/managing_your_world/backups.md) and [world deletion](/TODO) buttons. (See [World Ranks](/managing_your_world/roles_and_permissions.md))
+
 ## Syntax
 ```mcfunction
 world [<instanceUUID>]
