@@ -11,7 +11,7 @@ Edits certain settings about the world.
 ::: info
 - Requires co-owner or higher to be ran (See [Roles and Permissions](/managing_your_world/roles_and_permissions.md)).
 - This supports <ExternalLink name="minimessage" label="MiniMessage formatting"/> on the name and description (for <AM /> and above only).
-- When enabled, this can be used inside datapacks/command blocks (for <FM2 /> and above only). See [World Settings](/managing_your_world/world_settings).
+- When enabled, this can be used inside datapacks/command blocks (for <FM2 /> and above only). See [World Settings](/managing_your_world/world_settings.md).
 :::
 
 ## Syntax
