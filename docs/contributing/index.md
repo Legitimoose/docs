@@ -1,11 +1,6 @@
-<script setup>
-  import { useData } from "vitepress";
-  const { theme: { value: config } } = useData();
-</script>
-
 # Contributing
 
-Feel free to contribute and help us maintain the {{ config.lgtm.server_ip }} documentation! It really helps us a ton :D
+Feel free to contribute and help us maintain the Legitimoose.com documentation! It really helps us a ton :D
 
 You can update the docs with up-to-date information, clean up some pages to make them more readable, format stuff, keep pages in line with style guides, or anything that will help our docs.
 

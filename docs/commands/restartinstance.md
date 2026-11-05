@@ -2,11 +2,6 @@
 title: /restartinstance
 ---
 
-<script setup>
-  import FM2 from '#components/ranks/FM2.vue';
-</script>
-
-
 # `/restartinstance`
 <!-- #region main  -->
 <!-- #region summary -->

@@ -2,12 +2,6 @@
 title: /edit
 ---
 
-<script setup>
-  import AM from '#components/ranks/AM.vue';
-  import FM2 from '#components/ranks/FM2.vue';
-</script>
-
-
 # `/edit`
 <!-- #region main  -->
 <!-- #region summary -->
@@ -16,7 +10,7 @@ Edits certain settings about the world.
 
 ::: info
 - Requires co-owner or higher to be ran (See [Roles and Permissions](/managing_your_world/roles_and_permissions.md)).
-- This supports [MiniMessage formatting](https://docs.papermc.io/adventure/minimessage/format/) on the name and description (for <AM /> and above only).
+- This supports <ExternalLink name="minimessage" label="MiniMessage formatting"/> on the name and description (for <AM /> and above only).
 - When enabled, this can be used inside datapacks/command blocks (for <FM2 /> and above only). See [World Settings](/managing_your_world/world_settings).
 :::
 

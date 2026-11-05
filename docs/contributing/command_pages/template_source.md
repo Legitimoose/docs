@@ -2,13 +2,6 @@
 title: /my-command
 ---
 
-<script setup>
-  import AM from '#components/ranks/AM.vue';
-  import FM from '#components/ranks/FM.vue';
-  import FM2 from '#components/ranks/FM2.vue';
-  import XM from '#components/ranks/XM.vue';
-</script>
-
 <!-- If the command is locked behind a rank, show it in the title. -->
 # `/my-command` <AM /> <FM /> <FM2 /> <XM />
 <!-- #region main  -->
@@ -26,7 +19,7 @@ Expanded description of the command. Lorem ipsum dolor sit amet, consectetur adi
 <!-- See /docs/contributing/command_pages Page Layout info block. -->
 <!-- These are just examples on what can be put here. Change this to the actual stuff the command provides. -->
 - This can be used inside datapacks/command blocks.
-- This supports [MiniMessage formatting](https://docs.papermc.io/adventure/minimessage/format/) on the name and description (for <AM /> and above only).
+- This supports <ExternalLink name="minimessage" label="MiniMessage formatting"/> on the name and description (for <AM /> and above only).
 - Requires admin or higher to be ran (See [Roles and Permissions](/managing_your_world/roles_and_permissions.md)).
 - For <FM2 /> owned worlds and above only.
 :::
@@ -46,7 +39,7 @@ my-command (foo|bar) ..
 ### Arguments
 #### `baz <name>`
 - Description of the argument.
-- A [quotable phrase string](https://minecraft.wiki/w/Argument_types#brigadier:string). Supports [MiniMessage formatting](https://docs.papermc.io/adventure/minimessage/format/).
+- A [quotable phrase string](https://minecraft.wiki/w/Argument_types#brigadier:string). Supports <ExternalLink name="minimessage" label="MiniMessage formatting"/>.
 #### `fizz [<player>]`
 - Description of the argument.
 - A [multiple players selector](https://minecraft.wiki/w/Argument_types#entity). Optional

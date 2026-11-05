@@ -2,11 +2,6 @@
 title: /inventory
 ---
 
-<script setup>
-  import FM from '#components/ranks/FM.vue';
-</script>
-
-
 # `/inventory` <FM />
 <!-- #region main  -->
 <!-- #region summary -->
@@ -16,7 +11,7 @@ Makes a player open any inventory.
 This can be used to open block inventories, entity inventories, and a player's ender chest.
 
 ::: info
-- This supports [MiniMessage formatting](https://docs.papermc.io/adventure/minimessage/format/).
+- This supports <ExternalLink name="minimessage" label="MiniMessage formatting"/>.
 - This can be used inside datapacks/command blocks.
 - Requires admin or higher to be run.
 - For <FM /> owned worlds and above only.

@@ -24,7 +24,9 @@ export default defineConfig<LegitimooseThemeConfig>({
       minecraft_version: "26.3",
       links: {
         discord: "https://discord.gg/n7z4sVG",
-        youtube: "https://youtube.com/@legitimoose"
+        youtube: "https://youtube.com/@legitimoose",
+        store_ranks: "https://store.legitimoose.com/category/ranks",
+        minimessage: "https://docs.papermc.io/adventure/minimessage/format/",
       }
     },
 

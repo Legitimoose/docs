@@ -2,10 +2,6 @@
 title: /visibility
 ---
 
-<script setup>
-  import FM2 from '#components/ranks/FM2.vue';
-</script>
-
 # `/visibility` <FM2 />
 <!-- #region main  -->
 <!-- #region summary -->

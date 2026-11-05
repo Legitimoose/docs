@@ -2,11 +2,6 @@
 title: /fly
 ---
 
-<script setup>
-  import AM from '#components/ranks/AM.vue';
-</script>
-
-
 # `/fly` <AM />
 <!-- #region main -->
 <!-- #region summary -->

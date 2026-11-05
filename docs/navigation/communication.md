@@ -1,9 +1,5 @@
 # Communication
 
-<script setup>
-  import FM from '#components/ranks/FM.vue';
-</script>
-
 There are multiple ways to communicate with other players on legitimoose.com:
 
 [[TOC]]
@@ -18,14 +14,14 @@ There are multiple ways to communicate with other players on legitimoose.com:
 
 Normal Minecraft chat is per-world, meaning that you can only see messages from players in the same world as you. This is the default chat behavior.
 
-<FM/> With Fullmoose or higher, chat messages can also contain some [MiniMessage tags](https://docs.papermc.io/adventure/minimessage/format/) (only color, gradient and styling tags.)
+<FM/> With Fullmoose or higher, chat messages can also contain some <ExternalLink name="minimessage" label="MiniMessage tags"/> (only color, gradient and styling tags.)
 
 
 ## Shouts
 
 Shouts are messages that are visible to all players on the server. They are typically used for announcements or important information. They are sent using [`/shout`](/commands/shout.md)
 
-Players have a cooldown between shouted messages, and the length of the cooldown depends on their rank. [See more](https://store.legitimoose.com/category/ranks)
+Players have a cooldown between shouted messages, and the length of the cooldown depends on their rank. <ExternalLink name="store_ranks" label="See more"/>
 
 Players can disable shout visibility using the [`/toggleshouts`](/commands/toggleshouts.md) command.
 

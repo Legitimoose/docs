@@ -2,11 +2,6 @@
 title: /stopinstance
 ---
 
-<script setup>
-  import FM2 from '#components/ranks/FM2.vue';
-</script>
-
-
 # `/stopinstance`
 <!-- #region main  -->
 <!-- #region summary -->

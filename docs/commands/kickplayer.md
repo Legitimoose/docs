@@ -9,7 +9,7 @@ Kicks one or more players from a world.
 <!-- #endregion summary -->
 ::: info
 - Requires admin or higher to be ran (See [Roles and Permissions](/managing_your_world/roles_and_permissions.md)).
-- This supports [MiniMessage formatting](https://docs.papermc.io/adventure/minimessage/format/).
+- This supports <ExternalLink name="minimessage" label="MiniMessage formatting"/>.
 :::
 ## Syntax
 ```mcfunction

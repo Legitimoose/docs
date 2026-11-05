@@ -1,4 +1,7 @@
 <script setup lang="ts">
+  import { useData } from "vitepress";
+
+  const { theme: { value: config } } = useData();
   const props = defineProps<{
     gradient_start: string
     gradient_end: string
@@ -6,7 +9,7 @@
 </script>
 
 <template>
-  <a class="lgtm-rank" href="https://store.legitimoose.com/category/ranks"><slot /></a>
+  <a class="lgtm-rank" :href=config.lgtm.links.store_ranks><slot /></a>
 </template>
 
 <style scoped>

@@ -4,11 +4,6 @@ aside: false
 editLink: false
 ---
 
-<script setup>
-  import { useData } from "vitepress";
-  const { theme: { value: config } } = useData();
-</script>
-
 # Frequently Asked Questions
 
 ::: details How do I make a datapack?
@@ -34,24 +29,24 @@ The server does not currently support world downloading, but you are free to use
 ::: details How do I upload a resource pack to my world?
 Resource packs must be uploaded to [mc-packs.net](https://mc-packs.net) or hosted in [GitHub](https://github.com), and set in a world with the /resourcepack command.
 
-For moderation reasons, you must have [Apprentice Moose](https://store.legitimoose.com/category/ranks) or higher to upload a resource pack to the server.
+For moderation reasons, you must have <ExternalLink name="store_ranks" label="Apprentice Moose"/> or higher to upload a resource pack to the server.
 :::
 
 ::: details What custom functionality does legitimoose.com have?
-[Full Moose](https://store.legitimoose.com/category/ranks) rank gives you access to:
+<ExternalLink name="store_ranks" label="Full Moose"/> rank gives you access to:
 - `/inventory`: a way to force players to open inventory GUIs.
 - `/playerlist`: a way to display text on the player list.
 - `/data` on players: you can edit player data like `Motion`, `health`, `abilities`, etc.
 :::
 
 ::: details How do I use MiniMessage?
-You can find MiniMessage documentation [here](https://docs.papermc.io/adventure/minimessage/format/).
+You can find MiniMessage documentation <ExternalLink name="minimessage" label="here"/>.
 
-You can use MiniMessage formatting in world titles with AM rank or higher, and in chat with [FM](https://store.legitimoose.com/category/ranks) rank!
+You can use MiniMessage formatting in world titles with AM rank or higher, and in chat with <ExternalLink name="store_ranks" label="FM"/> rank!
 :::
 
 ::: details My world closed, but it says people are in it and I can't join.
 Your world is stuck! This is probably because of malformed code in certain parts of your datapack or a crash from using too many resources.
 
-Try running `/stopinstance <world-uuid>` to close it, and then `/safemode <world-uuid>` to start the world with all datapacks and command blocks disabled to see if you can fix it. If it's still stuck, make a ticket in #stuck-worlds on the <a :href="config.lgtm.links.discord">Discord</a>, and ping @Minecraft Mod.
+Try running `/stopinstance <world-uuid>` to close it, and then `/safemode <world-uuid>` to start the world with all datapacks and command blocks disabled to see if you can fix it. If it's still stuck, make a ticket in #stuck-worlds on the <ExternalLink name="discord" label="Discord"/>, and ping @Minecraft Mod.
 :::
