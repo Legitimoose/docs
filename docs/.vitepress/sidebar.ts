@@ -40,8 +40,7 @@ export const Sidebar = {
     },
     {
       text: 'Making your world',
-      link: '/making_your_world',
-      base: '/making_your_world/',
+      link: '/development',
       items: [
         { text: 'Datapack Access', collapsed: false, items: [
             { text: 'Web VSCode', link: '/TODO' },
@@ -58,12 +57,12 @@ export const Sidebar = {
           text: "Datapack Features",
           collapsed: false,
           items: [
-            { text: 'Automatic tags', link: '/automatic_tags' },
-            { text: 'Extended Vanilla Behavior', link: '/extended_vanilla_behavior' },
-            { text: '/http', link: '../commands/http' },
-            { text: '/inventory', link: '../commands/inventory' },
-            { text: '/playerlist', link: '../commands/playerlist' },
-            { text: '/visibility', link: '../commands/visibility' },
+            { text: 'Automatic tags', link: '/development/automatic_tags' },
+            { text: 'Extended Vanilla Behavior', link: '/development/extended_vanilla_behavior' },
+            { text: '/http', link: '/commands/http' },
+            { text: '/inventory', link: '/commands/inventory' },
+            { text: '/playerlist', link: '/commands/playerlist' },
+            { text: '/visibility', link: '/commands/visibility' },
           ]
         },
       ]

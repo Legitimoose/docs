@@ -12,7 +12,7 @@ Converts a jam world to a normal world.
 - Requires world owner to be ran (See [Roles and Permissions](/managing_your_world/roles_and_permissions.md)).
 :::
 
-After a jam creation period is over, jam worlds are locked and cannot be modified, even by their owners. This command is used to "unlock" such worlds. This is only possible if:
+After a jam development period is over, jam worlds are locked and cannot be modified, even by their owners. This command is used to "unlock" such worlds. This is only possible if:
 1. The world was created during a jam.
 2. The jam's judging period is over.
 3. The world owner has at least 1 world slot available. 
