@@ -87,6 +87,7 @@ export const Sidebar = {
             { text: '/world', link: '/world' },
             { text: '/visit', link: '/visit' },
             { text: '/find', link: '/find' },
+            { text: '/favorites', link: '/favorites' },
             { text: '/cancel', link: '/cancel' },
             { text: '/vote', link: '/vote' },
             { text: '/tips', link: '/tips' },
@@ -135,11 +136,21 @@ export const Sidebar = {
           ]
         },
         {
-          text: 'Other',
+          text: 'Communication',
           collapsed: false,
           items: [
             { text: '/shout', link: '/shout' },
             { text: '/toggleshouts', link: '/toggleshouts' },
+            { text: '/message', link: '/message' },
+            { text: '/reply', link: '/reply' },
+            { text: '/block', link: '/block' },
+            { text: '/unblock', link: '/unblock' },
+          ]
+        },
+        {
+          text: 'Other',
+          collapsed: false,
+          items: [
             { text: '/toggleminimallobby', link: '/toggleminimallobby' },
             { text: '/reportbug', link: '/reportbug' },
             { text: '/reportplayer', link: '/reportplayer' },
