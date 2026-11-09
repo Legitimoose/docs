@@ -9,6 +9,7 @@ export const Sidebar = {
     {
       text: 'Navigating the server',
       base: '/navigation/',
+      collapsed: false,
       items: [
         {
           text: 'World Navigation',
@@ -27,8 +28,8 @@ export const Sidebar = {
     {
       // This section will become a lot more relevant in the future
       text: 'Managing your world',
-      link: '/managing_your_world',
       base: '/managing_your_world/',
+      collapsed: false,
       items: [
         { text: 'Creating a world', link: '/creating_a_world' },
         { text: 'World Settings', link: '/world_settings' }, // includes /whitelist
@@ -40,16 +41,16 @@ export const Sidebar = {
     },
     {
       text: 'Making your world',
-      link: '/development',
+      collapsed: false,
       items: [
         { text: 'Datapack Access', collapsed: false, items: [
-            { text: 'Web VSCode', link: '/TODO' },
-            { text: 'Local Sync (SFTP)', link: '/TODO' },
+            { text: 'Web VSCode', link: '/development/web-editor' },
+            { text: 'Local Sync (SFTP)', link: '/development/sftp' },
         ]},
 
-        { text: 'Building Tools', collapsed: false, items: [
-            { text: 'Axiom', link: '/TODO' },
-            { text: 'World Edit', link: '/TODO' },
+        { text: 'Building Tools', link: '/development/building', collapsed: false, items: [
+            { text: 'Axiom', link: '/development/building#axiom' },
+            { text: 'WorldEdit', link: '/development/building#worldedit' },
         ]},
 
         { text: '/resourcepack', link: '/TODO' },
