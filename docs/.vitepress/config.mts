@@ -12,7 +12,7 @@ import Sidebar from './sidebar.js'
 */
 
 export default defineConfig<LegitimooseThemeConfig>({
-  title: "Legitimoose Server",
+  title: "Legitimoose.com",
   description: "A Minecraft server for building and sharing minigames, with a browser-based code editor.",
   appearance: "force-dark",
 
