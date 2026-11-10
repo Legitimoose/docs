@@ -110,6 +110,8 @@ export const Sidebar = {
           items: [
             { text: '/edit', link: '/edit' },
             { text: '/worldsettings', link: '/worldsettings' },
+            { text: '/resourcepack', link: '/resourcepack' },
+            { text: '/sftp', link: '/resourcepack' },
             { text: '/whitelist', link: '/whitelist' },
             { text: '/stopinstance', link: '/stopinstance' },
             { text: '/restartinstance', link: '/restartinstance' },
@@ -152,6 +154,7 @@ export const Sidebar = {
           text: 'Other',
           collapsed: false,
           items: [
+            { text: '/messagesettings', link: '/messagesettings' },
             { text: '/toggleminimallobby', link: '/toggleminimallobby' },
             { text: '/reportbug', link: '/reportbug' },
             { text: '/reportplayer', link: '/reportplayer' },
