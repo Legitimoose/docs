@@ -11,6 +11,7 @@ import AM from "#components/ranks/AM.vue";
 import FM from "#components/ranks/FM.vue";
 import XM from "#components/ranks/XM.vue";
 import ExternalLink from "#components/ExternalLink.vue";
+import Copyable from "#components/Copyable.vue";
 
 export interface LegitimooseThemeConfig extends DefaultThemeConfig.Config {
   lgtm: {
@@ -36,5 +37,7 @@ export default {
     app.component('XM', XM)
 
     app.component('ExternalLink', ExternalLink)
+
+    app.component('Copyable', Copyable)
   }
 } satisfies Theme

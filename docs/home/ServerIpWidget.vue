@@ -10,7 +10,7 @@
 
   const serverIpWidget = {
     isCopyIcon: ref(true),
-    timeoutId: undefined as undefined | NodeJS.Timeout,
+    timeoutId: undefined as undefined | number,
     handleClick: async () => {
       await navigator.clipboard.writeText(config.lgtm.server_ip)
 
