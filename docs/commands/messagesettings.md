@@ -5,20 +5,22 @@ title: /messagesettings
 # `/messagesettings`
 <!-- #region main  -->
 <!-- #region summary -->
-The summary of the command.
+Sets the configuration of message settings.
 <!-- #endregion summary -->
 
-<Copyable>Look mom, I can be copied!</Copyable>
+The fields for the message settings are:
+- `announcements` - Toggles the `[!]` messages.
 
 ### Aliases
 - `/msgs`
 
 ## Syntax
 ```mcfunction
-messagesettings (announcements)
+messagesettings (announcements) [<boolean>]
 ```
 ### Arguments
-#### `announcements`
-- Description of the argument.
-- A [quotable phrase string](https://minecraft.wiki/w/Argument_types#brigadier:string).
+#### `[<boolean>]`
+- Sets the value of the message setting.
+- A [boolean](https://minecraft.wiki/w/Argument_types#brigadier:bool).
+- If omitted, toggles the setting between true and false instead.
 <!-- #endregion main -->

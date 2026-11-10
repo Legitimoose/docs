@@ -16,7 +16,7 @@ When writing command pages, follow the instructions listed below:
 Each command page follows this layout:
 - **`h1` Title of the Command**
   * Append the lowest rank required to use the command here if there is any.
-  * Import and use the rank components located inside `/docs/components/ranks/...`
+  * Use the rank components located inside `/docs/components/ranks/...`
 - One line summary of the command.
 - Extra description about the command.
 - An image if necessary.

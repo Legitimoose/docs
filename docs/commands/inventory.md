@@ -13,7 +13,7 @@ This can be used to open block inventories, entity inventories, and a player's e
 ::: info
 - This supports <ExternalLink name="minimessage" label="MiniMessage formatting"/>.
 - This can be used inside datapacks/command blocks.
-- Requires admin or higher to be run.
+- Requires admin or higher to be ran (See [Roles and Permissions](/managing_your_world/roles_and_permissions.md)).
 - For <FM /> owned worlds and above only.
 :::
 
