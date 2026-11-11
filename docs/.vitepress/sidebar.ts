@@ -53,7 +53,7 @@ export const Sidebar = {
             { text: 'WorldEdit', link: '/development/building#worldedit' },
         ]},
 
-        { text: '/resourcepack', link: '/TODO' },
+        { text: '/resourcepack', link: '/commands/resourcepack' },
         {
           text: "Datapack Features",
           collapsed: false,
@@ -111,7 +111,7 @@ export const Sidebar = {
             { text: '/edit', link: '/edit' },
             { text: '/worldsettings', link: '/worldsettings' },
             { text: '/resourcepack', link: '/resourcepack' },
-            { text: '/sftp', link: '/resourcepack' },
+            { text: '/sftp', link: '/sftp' },
             { text: '/whitelist', link: '/whitelist' },
             { text: '/stopinstance', link: '/stopinstance' },
             { text: '/restartinstance', link: '/restartinstance' },

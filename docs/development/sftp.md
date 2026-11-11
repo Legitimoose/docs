@@ -16,15 +16,15 @@ Beware of the [limitations](#current-limitations)
 
 Accessing your SFTP server (password) requires dev or higher. See [Roles and Permissions](/managing_your_world/roles_and_permissions.md).
 
-You can access your SFTP server using [`/sftp`](/TODO). From there, you can get a quick little SFTP "json" file, which can be used with [the recommended VSCode SFTP sync extension](#recommended-setup), which has the credentials pre-entered.
+You can access your SFTP server using [`/sftp`](/commands/sftp.md). From there, you can get a quick little SFTP "json" file, which can be used with [the recommended VSCode SFTP sync extension](#recommended-setup), which has the credentials pre-entered.
 
 :::info
-You can also use the username and password infos from [`/sftp`](/TODO) with your own tool.
+You can also use the username and password infos from [`/sftp`](/commands/sftp.md) with your own tool.
 
 - Host: `sftp.legitimoose.com`
 - Port: `8022`
-- Username: `<world-uuid-without-dashes>` (Doesn't change upon world restarts; Can be obtained with [`/sftp`](/TODO))
-- Password: `<password>` (Changes every time the world is restarted; Can be obtained with [`/sftp`](/TODO))
+- Username: `<world-uuid-without-dashes>` (Doesn't change upon world restarts; Can be obtained with [`/sftp`](/commands/sftp.md))
+- Password: `<password>` (Changes every time the world is restarted; Can be obtained with [`/sftp`](/commands/sftp.md))
 :::
 
 Once connected, you will have access to the following filesystem:
@@ -66,7 +66,7 @@ VS Code's native support for SFTP is not great, so for this guide we'll be using
    
 2. Under the `.vscode` directory of your project, create a file called `wireferry.json`. This will contain your SFTP settings.
 
-3. In Minecraft, run [`/sftp`](/TODO). Click the first link in chat to copy sftp.json, and paste it into your file.
+3. In Minecraft, run [`/sftp`](/commands/sftp.md). Click the first link in chat to copy sftp.json, and paste it into your file.
    
 4. Save and close the sftp.json file.
    
@@ -76,7 +76,7 @@ VS Code's native support for SFTP is not great, so for this guide we'll be using
 6. A good one to start with is `WireFerry: Download Project`. This will download the directory shown in the `remotePath` setting in `wireferry.json` to your open directory.
 
 You can now edit your files, and after each save it will sync with the remote copy!
-Remember, you can get the password with [`/sftp`](/TODO) or [`/code`](/commands/code.md)! It will change each time the world starts.
+Remember, you can get the password with [`/sftp`](/commands/sftp.md) or [`/code`](/commands/code.md)! It will change each time the world starts.
 
 ## Current Limitations
 

@@ -9,8 +9,8 @@ Provides the SFTP credentials for a world.
 <!-- #endregion summary -->
 
 ::: info
-- For a guide on how to use SFTP, see [???](/TODO).
-- Requires developer or higher to be ran (See [Roles and Permissions](/managing_your_world/roles_and_permissions.md)).
+- For a guide on how to use SFTP, see the [SFTP Guide](/development/sftp.md).
+- Requires dev or higher to be ran (See [Roles and Permissions](/managing_your_world/roles_and_permissions.md)).
 :::
 
 ## Syntax
