@@ -19,5 +19,5 @@ world [<instanceUUID>]
 ### Arguments
 #### `[<instanceUUID>]`
 - A [UUID](https://minecraft.wiki/w/Argument_types#minecraft:uuid).
-- Only optional when the player is already inside a world. When omitted, this will open the menu of the current world the player is in.
+- Only optional when inside a world. When omitted, this will open the menu of the current world the player is in.
 <!-- #endregion main -->

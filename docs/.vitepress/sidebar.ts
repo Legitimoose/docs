@@ -117,6 +117,7 @@ export const Sidebar = {
             { text: '/whitelist', link: '/whitelist' },
             { text: '/stopinstance', link: '/stopinstance' },
             { text: '/restartinstance', link: '/restartinstance' },
+            { text: '/safemode', link: '/safemode' },
             { text: '/admin', link: '/admin' },
             { text: '/dev', link: '/dev' },
             { text: '/coowner', link: '/coowner' },
@@ -137,6 +138,7 @@ export const Sidebar = {
           collapsed: false,
           items: [
             { text: '/jam', link: '/jam' },
+            { text: '/rate', link: '/rate' },
             { text: '/upgradeworld', link: '/upgradeworld' }
           ]
         },
