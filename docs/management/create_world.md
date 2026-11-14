@@ -1,6 +1,11 @@
 # Worlds
 
-Ready to get on the dark side of ~~the force~~ legitimoose? 
+<script setup lang="ts">
+import { useData } from "vitepress";
+const { theme: { value: config } } = useData();
+</script>
+
+Ready to get on the dark side of ~~the force~~ Legitimoose.com? 
 
 On Legitimoose.com, you can create your own world and start building really easily! On this page, you'll find a bunch of information related to worlds.
 
@@ -24,6 +29,7 @@ And that's it! From there, you can give other users permissions to your world (S
 Legitimoose.com worlds come with a few extra limitations than regular Vanilla servers. Most importantly:
 - Worlds are only "online" when players are in it. They will automatically shut down after 1 minute of inactivity.
 - Only the overworld dimension gets saved upon restarts. (but has a pretty generous size limit)
+- All instances run the same version of the game (Managed by Legitimoose.com staff. Is currently `Fabric {{config.lgtm.minecraft_version}}`)
 - World spawn and difficulty do not save upon restarts.
 - The Nether and End dimensions are disabled.
 - The overworld's level generator is forced to the void preset.

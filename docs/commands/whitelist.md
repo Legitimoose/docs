@@ -8,8 +8,8 @@ title: /whitelist
 Sets the whitelist configuration of the world.
 <!-- #endregion summary -->
 ::: info
-- Requires admin or higher to be ran (See [Roles and Permissions](/management/roles_and_permissions.md)).
-- Toggling the whitelist can also be done in [World Settings](/management/world_settings ).
+- Requires dev or higher to be ran (See [Roles and Permissions](/management/roles_and_permissions.md)).
+- Toggling the whitelist can also be done in [World Settings](/management/world_settings.md#enforce-whitelist-gui-edit-and-whitelist ).
 :::
 ## Syntax
 ```mcfunction

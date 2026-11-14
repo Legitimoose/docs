@@ -9,7 +9,7 @@ Manage world co-owners.
 <!-- #endregion summary -->
 See [Roles and Permissions](/management/roles_and_permissions.md).
 ::: info
-- Requires co-owner or higher to be ran (See above).
+- Requires owner to be ran (See above).
 :::
 ## Syntax
 ```mcfunction

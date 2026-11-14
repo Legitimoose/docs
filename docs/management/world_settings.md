@@ -36,6 +36,11 @@ Changes the world's max player count. Defaults to 12.
 ### Enforce Whitelist (GUI, /edit and /whitelist)
 Turns your world's whitelist on/off. With whitelist on, this will only let whitelisted players or higher join your world. See [Roles and permissions](/management/roles_and_permissions.md).
 
+:::warning
+Even with the [Stop/Edit worlds from datapacks](#stopedit-worlds-from-datapacks-gui) setting disabled, devs could still toggle this through [`/whitelist`](/commands/whitelist.md)
+:::
+
+
 ### Whitelist on version change (GUI and /edit)
 Set whether the world should be whitelisted automatically if the [world's version](#world-version-edit) isn't set to the latest. The previous setting doesn't affect this.
 
