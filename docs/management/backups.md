@@ -25,7 +25,7 @@ There is 4 kind of backup taken: World backups, Datapack backups, Scoreboard dat
 
 1. Ensure your world is shut down (using [`/stopinstance`](/commands/stopinstance.md)). You can ensure it's stopped once the command outputs "Instance stopped" messages
 2. Through the GUI, get to the world you want to load a backup of. (See [`/world`](/commands/world.md))
-3. Click the "Load a Backup" icon to get in the backups page. (You can also directly go there with [`/backup`](/TODO))
+3. Click the "Load a Backup" icon to get in the backups page.
 4. Select one of the four types of backups
 5. Select the actual backup you want to restore.
 
