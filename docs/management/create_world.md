@@ -1,0 +1,64 @@
+# Worlds
+
+Ready to get on the dark side of ~~the force~~ legitimoose? 
+
+On Legitimoose.com, you can create your own world and start building really easily! On this page, you'll find a bunch of information related to worlds.
+
+[[toc]]
+
+## Creating a world
+
+Creating a world is super simple.
+
+On the "Your Worlds" page, which you can reach by using [`/create`](/commands/create.md), or with [`/visit <your-username>`](/commands/visit.md), you can click the "Create World" button to create a world. 
+You will also automatically be queued to join this new world.
+
+And that's it! From there, you can give other users permissions to your world (See [Roles and Permissions](/management/roles_and_permissions.md)), change the world name/description (See [World Settings](/management/world_settings.md)), access your world datapack (See [Web VSCode](/development/web-editor.md)), and much, much more! We're excited to see what you'll create next! 
+
+:::info
+- Worlds are **not** whitelisted by default. [See more](/management/world_settings.md)
+- Creating a word normally consumes 1 world slot. [See more](#world-slots)
+:::
+
+:::warning Limitations
+Legitimoose.com worlds come with a few extra limitations than regular Vanilla servers. Most importantly:
+- Worlds are only "online" when players are in it. They will automatically shut down after 1 minute of inactivity.
+- Only the overworld dimension gets saved upon restarts. (but has a pretty generous size limit)
+- World spawn and difficulty do not save upon restarts.
+- The Nether and End dimensions are disabled.
+- The overworld's level generator is forced to the void preset.
+- For now, there is no direct access to the mods/, region/, or data/ folders. The server staff could help you manually export your world, if need be.
+
+We believe that these limitations are quite fair, as they allow us to offer this service for free, and we are actively working on ways to improve the world experience. If you have any suggestions, please let us know!
+:::
+
+## Importing/Exporting world data
+
+Unfortunately, we do not currently support importing world data. If you have a world that you would like to import, please contact us and we will see what we can do.
+
+*(You can also test your luck with [Axiom](/development/building.md#axiom-fm-) or litematica's mcfunction structure paster, but again, feel free to ask the staff to see what we can do.)*
+
+
+
+## Deleting a world
+
+Since worlds consume world slots, you can delete worlds to get your world slots back. This can be done through the your world's menu, accessible in [`/world`](/commands/world.md).
+
+This action is only possible by world owners. [See more](/management/roles_and_permissions.md)
+
+:::danger
+**Deleting a world is permanent and cannot be undone.**
+:::
+
+## World Slots
+
+World slots are what's required to create a world. Every player gets one for free, and more can be acquired over our <ExternalLink name="store_ranks" label="store"/>, either as a rank benefit or as a standalone purchase.
+
+
+### Jam worlds
+
+When participating to a jam, you may participate and create a world for it **for free**. Furthermore, during the jam's development/judging periods, your world will have access to most premium features. (<FM2 /> and above)
+
+But, after the jam's development period ends, your world will become locked out from you. Therefore, if you wish to continue development on your world, you can use [`/upgradeworld`](/commands/upgradeworld.md) to unlock the world *after* the judging period. (This will consume a world slot. See the [command](/commands/upgradeworld.md) for more info.)
+
+See our <ExternalLink name="discord" label="Discord Server"/> for information about upcoming jams.

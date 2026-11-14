@@ -14,7 +14,7 @@ Beware of the [limitations](#current-limitations)
 
 ## Accessing your SFTP server
 
-Accessing your SFTP server (password) requires dev or higher. See [Roles and Permissions](/managing_your_world/roles_and_permissions.md).
+Accessing your SFTP server (password) requires dev or higher. See [Roles and Permissions](/management/roles_and_permissions.md).
 
 You can access your SFTP server using [`/sftp`](/commands/sftp.md). From there, you can get a quick little SFTP "json" file, which can be used with [the recommended VSCode SFTP sync extension](#recommended-setup), which has the credentials pre-entered.
 

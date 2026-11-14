@@ -28,14 +28,14 @@ export const Sidebar = {
     {
       // This section will become a lot more relevant in the future
       text: 'Managing your world',
-      base: '/managing_your_world/',
+      base: '/management/',
       collapsed: false,
       items: [
-        { text: 'Creating a world', link: '/creating_a_world' },
+        { text: 'Creating a world', link: '/create_world' },
         { text: 'World Settings', link: '/world_settings' }, // includes /whitelist
-        { text: 'Backups', link: '/backups' },
+        { text: 'Safemode and Backups', link: '/backups' },
         { text: 'Roles and Permissions', link: '/roles_and_permissions' },
-        { text: 'Limiting access', link: '../TODO' },
+        { text: 'World moderation', link: '../TODO' },
         { text: 'Stopping your instance', link: '../TODO' },
       ]
     },
@@ -64,6 +64,8 @@ export const Sidebar = {
             { text: '/inventory', link: '/commands/inventory' },
             { text: '/playerlist', link: '/commands/playerlist' },
             { text: '/visibility', link: '/commands/visibility' },
+            { text: '/stopinstance', link: '/commands/stopinstance' },
+            { text: '/edit', link: '/commands/edit' },
           ]
         },
       ]

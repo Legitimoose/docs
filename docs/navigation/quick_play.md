@@ -1,6 +1,6 @@
 # Quick Play Menu
 
-The Quick Play menu is the easiest way to join worlds on the server. 5 different scrollers are shown on screen. Quick access to [the World Browser](/navigation/world_browser.md) and ["Your Worlds"](/managing_your_world/creating_a_world.md) are included in the bottom right.
+The Quick Play menu is the easiest way to join worlds on the server. 5 different scrollers are shown on screen. Quick access to [the World Browser](/navigation/world_browser.md) and ["Your Worlds"](/management/create_world.md) are included in the bottom right.
 
 ![Quick Play Menu](/commands/images/play.png)
 

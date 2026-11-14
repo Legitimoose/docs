@@ -1,13 +1,13 @@
 # Extended Vanilla Behavior <FM />
 
-This section covers the Extended Vanilla Behavior [world setting](/managing_your_world/world_settings.md).
+This section covers the Extended Vanilla Behavior [world setting](/management/world_settings ).
 
 [[toc]]
 
 ::: info
 - The changes described here are also applied for datapacks/command blocks.
 - For <FM /> owned worlds and above only.
-- These are disabled by default, and can be enabled in the [World Settings](/managing_your_world/world_settings.md).
+- These are disabled by default, and can be enabled in the [World Settings](/management/world_settings ).
 :::
 
 ## `/data` Modifications on Players

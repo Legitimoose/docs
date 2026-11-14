@@ -10,7 +10,7 @@ Sends an HTTP request to an external server.
 
 ::: info
 - This can be used inside datapacks/command blocks.
-- Requires admin or higher to be ran (See [Roles and Permissions](/managing_your_world/roles_and_permissions.md)).
+- Requires admin or higher to be ran (See [Roles and Permissions](/management/roles_and_permissions.md)).
 - For <FM2 /> owned worlds and above only.
 :::
 

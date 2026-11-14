@@ -8,7 +8,7 @@ Every world comes with a web-based VSCode editor that can be used to edit your d
 
 When a world is running, you can use [`/code`](/commands/code.md) to open the web-based VSCode editor.
 
-Code editor access requires dev or higher. See [Roles and Permissions](/managing_your_world/roles_and_permissions.md).
+Code editor access requires dev or higher. See [Roles and Permissions](/management/roles_and_permissions.md).
 
 :::tip
 Whilst the default URL points to the default datapack's folder, you can also access the world's datapack**s** folder by removing the ending '/datapack' part of the url. This allows you to easily add additional datapacks without having to do some funny merging business.

@@ -8,7 +8,7 @@ title: /playerlist
 Sets the text of the playerlist header and/or footer per player. 
 <!-- #endregion summary -->
 ::: info
-- Requires admin or higher to be ran (See [Roles and Permissions](/managing_your_world/roles_and_permissions.md)).
+- Requires admin or higher to be ran (See [Roles and Permissions](/management/roles_and_permissions.md)).
 - This supports <ExternalLink name="minimessage" label="MiniMessage formatting"/>.
 - This can be used inside datapacks/command blocks.
 - For <FM /> owned worlds and above only.

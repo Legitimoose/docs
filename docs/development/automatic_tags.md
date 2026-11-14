@@ -12,7 +12,7 @@ Here's a list of all of them:
 ## Role Tags
 `is_whitelisted, is_admin, is_dev, is_coowner, is_owner`
 
-These tags are given for players when they have the specified [world role](/managing_your_world/roles_and_permissions.md).
+These tags are given for players when they have the specified [world role](/management/roles_and_permissions.md).
 
 :::info
 Players will have all tags of lower (inherited) roles.

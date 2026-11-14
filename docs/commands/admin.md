@@ -7,7 +7,7 @@ title: /admin
 <!-- #region summary -->
 Manage world admins.
 <!-- #endregion summary -->
-See [Roles and Permissions](/managing_your_world/roles_and_permissions.md).
+See [Roles and Permissions](/management/roles_and_permissions.md).
 ::: info
 - Requires co-owner or higher to be ran (See above).
 :::

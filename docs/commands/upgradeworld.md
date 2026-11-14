@@ -9,7 +9,7 @@ Converts a jam world to a normal world.
 <!-- #endregion summary -->
 ::: info
 - Only works inside unupgraded jam worlds.
-- Requires world owner to be ran (See [Roles and Permissions](/managing_your_world/roles_and_permissions.md)).
+- Requires world owner to be ran (See [Roles and Permissions](/management/roles_and_permissions.md)).
 :::
 
 After a jam development period is over, jam worlds are locked and cannot be modified, even by their owners. This command is used to "unlock" such worlds. This is only possible if:

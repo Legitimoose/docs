@@ -8,7 +8,7 @@ title: /kickplayer
 Kicks one or more players from a world.
 <!-- #endregion summary -->
 ::: info
-- Requires admin or higher to be ran (See [Roles and Permissions](/managing_your_world/roles_and_permissions.md)).
+- Requires admin or higher to be ran (See [Roles and Permissions](/management/roles_and_permissions.md)).
 - This supports <ExternalLink name="minimessage" label="MiniMessage formatting"/>.
 :::
 ## Syntax
