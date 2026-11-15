@@ -17,4 +17,7 @@ Provides the SFTP credentials for a world.
 ```mcfunction
 sftp [help]
 ```
+### Arguments
+#### `[help]`
+- Optional. When included, shows a help message on how to use SFTP instead.
 <!-- #endregion main -->

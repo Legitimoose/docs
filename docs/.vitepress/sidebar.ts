@@ -123,6 +123,8 @@ export const Sidebar = {
             { text: '/coowner', link: '/coowner' },
             { text: '/code', link: '/code' },
             { text: '/worldinfo', link: '/worldinfo' },
+            { text: '/tps', link: '/tps' },
+            { text: '/ram', link: '/ram' },
             {
               text: 'World Moderation',
               collapsed: false,

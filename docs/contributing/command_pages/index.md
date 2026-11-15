@@ -107,6 +107,8 @@ Would be formatted like:
 #### `oof ..`
 ##### `.. shiver <metimbers> ..`
 ###### `.. reef <moose>`
+
+#### `[optional literal]`
 ```
 
 The description of an argument should be a dotted list with the following:
@@ -114,6 +116,7 @@ The description of an argument should be a dotted list with the following:
 - If this argument supports any extra features from Legitimoose such as MiniMessage formatting. May be combined with the argument type line if it is straightforward.
 - The argument type with a link redirecting to the correct argument type in `https://minecraft.wiki/w/Argument_types`.
   * Append whether this is optional or not.
+  * Not needed if the argument is a literal.
 - How this command behaves if the argument is optional. If there are no behavioral changes, this may be excluded.
 
 #### Examples:

@@ -35,6 +35,7 @@ my-command (foo|bar) ..
   | fizz [<player>]
   | boo <location> -> my-command
   | (add|remove) <entity>
+  | [toggle]
 ```
 ### Arguments
 #### `baz <name>`
@@ -50,6 +51,8 @@ my-command (foo|bar) ..
 #### `(add|remove) <entity>`
 - Description of the argument.
 - A [single entity selector](https://minecraft.wiki/w/Argument_types#entity). Optional
+#### `[toggle]`
+- Optional. When included, toggles something else.
 <!-- #endregion main -->
 
 ## Behaviour
