@@ -10,5 +10,4 @@ Return to the lobby.
 ### Aliases
 - `/l`
 - `/hub`
-- `/spawn`
 <!-- #endregion main  -->

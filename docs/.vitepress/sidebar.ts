@@ -166,6 +166,7 @@ export const Sidebar = {
             { text: '/reportplayer', link: '/reportplayer' },
             { text: '/reportworld', link: '/reportworld' },
             { text: '/fly', link: '/fly' },
+            { text: '/spawn', link: '/spawn' },
             { text: '/changelog', link: '/changelog' },
             { text: '/discord', link: '/discord' },
             { text: '/store', link: '/store' },
