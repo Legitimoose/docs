@@ -8,7 +8,7 @@ title: /safemode
 Starts a world with all data packs and command blocks disabled.
 <!-- #endregion summary -->
 
-The world must be restarted to re-enable the data packs and command blocks. This command shows its help message if ran by itself.
+The world must be restarted to re-enable the data packs and command blocks.
 
 ::: info
 - Requires co-owner or higher to be ran (See [Roles and Permissions](/management/roles_and_permissions.md)).

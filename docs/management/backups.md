@@ -8,10 +8,10 @@ World co-owners and higher can use safemode and access/restore backups. See [Rol
 
 
 ## Safemode
-If your world is "stuck" to a point where you're unable to join it (like let's say, an infinite loop in a datapack in #minecraft:tick), you can try to fix it by opening your world in safemode:
+If your world is "stuck" to a point where you're unable to join it (like let's say, an infinite loop in a datapack in the `#minecraft:tick` function tag), you can try to fix it by opening your world in safemode:
 
-1. Ensure your world is shut down (using [`/stopinstance`](/commands/stopinstance.md)). You can ensure it's stopped once the command outputs "Instance stopped" messages. (Note that stuck worlds may take up to 1 minute to get fully shut down.)
-2. Use [`/safemode`](/TODO) to start your world in safemode. This will start the world with all datapacks/command blocks completely disabled, allowing you to easily fix your world. This will also automatically queue you into the world.
+1. Ensure your world is shut down (using [`/stopinstance`](/commands/stopinstance.md)). You can ensure it's stopped once the command outputs "Instance stopped" messages. (Stuck worlds may take up to 1 minute to get fully shut down.)
+2. Use [`/safemode`](/commands/safemode.md) to start your world in safemode. This will start the world with all datapacks/command blocks completely disabled, allowing you to easily fix your world. This will also automatically queue you into the world.
 3. Once you think you've fixed your issue, just restart your world normally! (For example, with [`/restartinstance`](/commands/restartinstance.md)). If your world is still stuck, you can try to start it in safemode again.
 
 If this doesn't work, that means your world might be even more broken than we thought. In that case, you can try restoring a backup of your world.
@@ -19,7 +19,13 @@ If this doesn't work, that means your world might be even more broken than we th
 ## World Backups
 Every world comes with automatic backups. Those are taken every time the world shuts down, and we keep the last 7 backups.
 
-There is 4 kind of backup taken: World backups, Datapack backups, Scoreboard data backups and Player data backups. Those are all taken at the same time, and can be restored independently of each other.
+There are 4 kinds of backups taken: 
+- World backups
+- Datapack backups
+- Scoreboard data backups
+- Player data backups.
+
+Those are all taken at the same time, and can be restored independently of each other.
 
 ## Restoring a Backup
 
