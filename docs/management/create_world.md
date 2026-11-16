@@ -20,20 +20,20 @@ You will also automatically be queued to join this new world.
 
 And that's it! From there, you can give other users permissions to your world (See [Roles and Permissions](/management/roles_and_permissions.md)), change the world name/description (See [World Settings](/management/world_settings.md)), access your world datapack (See [Web VSCode](/development/web-editor.md)), and much, much more! We're excited to see what you'll create next! 
 
-:::info
+::: info
 - Worlds are **not** whitelisted by default. [See more](/management/world_settings.md)
-- Creating a word normally consumes 1 world slot. [See more](#world-slots)
+- Creating a world normally consumes 1 world slot. [See more](#world-slots)
 :::
 
-:::warning Limitations
+::: warning Limitations
 Legitimoose.com worlds come with a few extra limitations than regular Vanilla servers. Most importantly:
 - Worlds are only "online" when players are in it. They will automatically shut down after 1 minute of inactivity.
-- Only the overworld dimension gets saved upon restarts. (but has a pretty generous size limit)
-- All instances run the same version of the game (Managed by Legitimoose.com staff. Is currently `Fabric {{config.lgtm.minecraft_version}}`)
-- World spawn and difficulty do not save upon restarts.
+- Only the overworld dimension gets saved upon restarts (but has a pretty generous size limit).
+- All instances run the same version of the game (Managed by Legitimoose.com staff. Currently `Fabric {{config.lgtm.minecraft_version}}`).
+- World spawn and difficulty do not save upon restarts (Save via data pack load instead).
 - The Nether and End dimensions are disabled.
 - The overworld's level generator is forced to the void preset.
-- For now, there is no direct access to the mods/, region/, or data/ folders. The server staff could help you manually export your world, if need be.
+- For now, there is no direct access to the `mods/`, `region/`, or `data/` folders. The server staff could help you manually export your world, if need be.
 
 We believe that these limitations are quite fair, as they allow us to offer this service for free, and we are actively working on ways to improve the world experience. If you have any suggestions, please let us know!
 :::
@@ -42,9 +42,7 @@ We believe that these limitations are quite fair, as they allow us to offer this
 
 Unfortunately, we do not currently support importing world data. If you have a world that you would like to import, please contact us and we will see what we can do.
 
-*(You can also test your luck with [Axiom](/development/building.md#axiom-fm-) or litematica's mcfunction structure paster, but again, feel free to ask the staff to see what we can do.)*
-
-
+> *(You can also test your luck with [Axiom](/development/building.md#axiom-fm-) or Litematica's .litematic to .nbt structure conversion, but again, feel free to ask the staff to see what we can do.)*
 
 ## Deleting a world
 
@@ -52,8 +50,8 @@ Since worlds consume world slots, you can delete worlds to get your world slots 
 
 This action is only possible by world owners. [See more](/management/roles_and_permissions.md)
 
-:::danger
-**Deleting a world is permanent and cannot be undone.**
+::: danger
+**Deleting a world is permanent and cannot be undone!**
 :::
 
 ## World Slots
