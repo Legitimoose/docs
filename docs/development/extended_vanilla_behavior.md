@@ -12,7 +12,7 @@ This section covers the Extended Vanilla Behavior [world setting](/management/wo
 
 ## `/data` Modifications on Players
 
-A notorious limitation in vanilla is the impossibility of modifying player data with the `/data` command. This is now possible with this setting enabled.
+A notorious limitation in vanilla is the impossibility of modifying player data with the [`/data`](https://minecraft.wiki/w/Commands/data) command. This is now possible with this setting enabled.
 
 Here is a list of the player data that can now be modified with `/data`:
 - `Air`
@@ -42,4 +42,4 @@ Here is a list of the player data that can now be modified with `/data`:
 
 ## `/ride` with Player Mounts
 
-This allows you to use the `/ride` command to mount players on other entities, and vice versa. This can allow for some fun game mechanics, previously a bit wacky to do (/tp an entity every tick and stuff) 
+This allows you to use the [`/ride`](https://minecraft.wiki/w/Commands/ride) command to mount players on other entities, and vice versa. This can allow for some fun game mechanics, previously a bit wacky to do (/tp an entity every tick and stuff).

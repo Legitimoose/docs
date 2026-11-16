@@ -33,13 +33,13 @@ Players will have all tags of lower (inherited) ranks.
 
 ## Client Version tags
 
-`xxx_client` (Where xxx would be a Minecraft version)
+`<minecraft-version>_client`
 
 These tags are given depending on the player's detected Minecraft client version. For example: `26.3_client` 
 
 :::info
 - Our infrastructure might allow players on higher versions to connect to your world. This tag can be used to detect that.
-- Players will only have 1x '_client' tag at one time. (There is no tag inheritance here)
+- Players will only have one client version tag at one time. (There is no tag inheritance here)
 - Some Minecraft versions do not necessarily make it possible to detect client version if no protocol changes were made (for example, 1.20.3 and 1.20.4). In these cases, the oldest version linked to that protocol version will be used. (So, in that example, 1.20.3 would've won)
 :::
 

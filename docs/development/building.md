@@ -14,8 +14,8 @@ If you would like some more tools, feel free to suggest them on our <ExternalLin
 
 :::warning Limitations
 - Requires admin or higher in worlds to be used (See [Roles and Permissions](/management/roles_and_permissions.md))
-- Any Axiom user needs to have <ExternalLink name="store_ranks" label="FM"/> or higher
-- Axiom can only be used in worlds owned by an <ExternalLink name="store_ranks" label="FM"/> player or higher
+- Any Axiom user needs to have <FM /> or higher
+- Axiom can only be used in worlds owned by an <FM /> player or higher
 :::
 
 ## WorldEdit
