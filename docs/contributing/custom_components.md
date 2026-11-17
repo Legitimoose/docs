@@ -4,6 +4,8 @@ There are several components that are ready to be used in pages. Use them when a
 
 These components are registered globally on the whole site so you do not need to import them in a page one by one.
 
+Feel free to make a pull request adding new components that editors may use! Make sure they have a clear purpose and general instead of very specific to a single page.
+
 ## General Components
 ### `Copyable`
 Makes its text content be able to be copied when clicked.
@@ -25,5 +27,3 @@ These are components stylized to look like the actual ranks in the server, along
 - `<FM />` <FM />
 - `<FM2 />` <FM2 />
 - `<XM />` <XM />
-
-Feel free to make a pull request adding new components that editors may use! Make sure they have a clear purpose and general instead of very specific to a single page.
