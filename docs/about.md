@@ -5,4 +5,4 @@ This website, [docs.legitimoose.com](https://docs.legitimoose.com), is the offic
 - [Managing your world](/management/create_world.md)
 - [Making your world](/development/web-editor.md)
 
-This website's source is also fully available! If you want, feel free to contribute over at [Legitimoose/docs](https://github.com/Legitimoose/docs)!
+This website's source is also fully available! If you want, feel free to contribute over at [Legitimoose/docs](https://github.com/Legitimoose/docs) after reading our [contributing guide](/contributing)!

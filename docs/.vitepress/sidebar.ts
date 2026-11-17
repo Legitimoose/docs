@@ -181,9 +181,11 @@ export const Sidebar = {
     base: '/contributing/',
     link: '/',
     items: [
+      { text: 'General Editing',   link: '/general_editing' },
+      { text: 'Custom Components',   link: '/custom_components' },
       { 
         text: 'Command Pages', 
-        link: '/command_pages',
+        link: '/command_pages/',
         items: [{ text: 'Command Page Template', link: '/command_pages/template' }]
       }
     ]
