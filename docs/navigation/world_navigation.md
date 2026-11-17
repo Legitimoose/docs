@@ -1,6 +1,6 @@
 # World Navigation
 
-When connecting to the legitimoose.com server, you will be sent to the [lobby](/navigation/lobby.md). From there, you can connect to instances/worlds using world navigation commands/tools. 
+When connecting to the Legitimoose.com server, you will be sent to the [lobby](/navigation/lobby.md). From there, you can connect to instances/worlds using world navigation commands/tools. 
 
 
 There are several ways you can navigate the server and join people's worlds.

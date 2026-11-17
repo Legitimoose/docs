@@ -32,7 +32,7 @@ Resource packs must be uploaded to [mc-packs.net](https://mc-packs.net) or hoste
 For moderation reasons, you must have <ExternalLink name="store_ranks" label="Apprentice Moose"/> or higher to upload a resource pack to the server.
 :::
 
-::: details What custom functionality does legitimoose.com have?
+::: details What custom functionality does Legitimoose.com have?
 <ExternalLink name="store_ranks" label="Full Moose"/> rank gives you access to:
 - `/inventory`: a way to force players to open inventory GUIs.
 - `/playerlist`: a way to display text on the player list.

@@ -1,6 +1,6 @@
 # Communication
 
-There are multiple ways to communicate with other players on legitimoose.com:
+There are multiple ways to communicate with other players on Legitimoose.com:
 
 [[TOC]]
 

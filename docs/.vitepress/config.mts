@@ -30,7 +30,7 @@ export default defineConfig<LegitimooseThemeConfig>({
       }
     },
 
-    siteTitle: "legitimoose.com",
+    siteTitle: "Legitimoose.com",
     nav: NavBar, // see ./navbar.ts
     sidebar: Sidebar, // see ./sidebar.ts
 

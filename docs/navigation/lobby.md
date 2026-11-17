@@ -4,7 +4,7 @@ The lobby is the default world that players spawn in when they first join the se
 
 ![Lobby](/home/images/lobby.jpg)
 
-The lobby is mostly managed by legitimoose.com moderators, but they often give trusted players creative mode to help building. 
+The lobby is mostly managed by Legitimoose.com moderators, but they often give trusted players creative mode to help building. 
 They also create custom systems, minigames, mechanics and events with datapacks to make the lobby more dynamic.
 
 The lobby may have its own rules/moderation systems than the rest of the server. These details will not be documented here.
