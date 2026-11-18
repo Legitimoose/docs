@@ -7,7 +7,7 @@ editLink: false
 # Frequently Asked Questions
 
 ::: details How do I make a datapack?
-Our server makes it super easy! When you are in your world, type `/code`. Copy the password in chat, follow the link, and paste the password.
+Our server makes it super easy! When you are in your world, type [`/code`](/commands/code.md). Copy the password in chat, follow the link, and paste the password.
 
 You will have access to a fully set up file structure! There is sadly no great getting started tutorial for modern versions (yet), but people on the server and the Minecraft Commands community are happy to help!
 :::
@@ -23,13 +23,13 @@ Right click on your datapack on the left of the browser window. There will be an
 :::
 
 ::: details How do I download my world?
-The server does not currently support world downloading, but you are free to use a mod like Litematica to download your world.
+We currently do not support importing and exporting world data. For more information, see [Importing and exporting world data](management/create_world.md#importing-exporting-world-data).
 :::
 
 ::: details How do I upload a resource pack to my world?
-Resource packs must be uploaded to [mc-packs.net](https://mc-packs.net) or hosted in [GitHub](https://github.com), and set in a world with the /resourcepack command.
+You can use [`/resourcepack`](commands/resourcepack.md) to upload a resource pack onto a world.
 
-For moderation reasons, you must have <ExternalLink name="store_ranks" label="Apprentice Moose"/> or higher to upload a resource pack to the server.
+For moderation reasons, this feature is locked to <AM /> owned worlds and above only. 
 :::
 
 ::: details What custom functionality does Legitimoose.com have?

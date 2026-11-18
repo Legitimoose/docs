@@ -40,7 +40,7 @@ We believe that these limitations are quite fair, as they allow us to offer this
 
 ## Importing/Exporting world data
 
-Unfortunately, we do not currently support importing world data. If you have a world that you would like to import, please contact us and we will see what we can do.
+Unfortunately, we do not currently support importing and exporting world data. If you have a world that you would like to import or export, please contact us and we will see what we can do.
 
 > *(You can also test your luck with [Axiom](/development/building.md#axiom-fm-) or Litematica's .litematic to .nbt structure conversion, but again, feel free to ask the staff to see what we can do.)*
 
