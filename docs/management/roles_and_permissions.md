@@ -9,7 +9,7 @@ Every world has a hierarchy of roles that have different permissions. There can 
 
 [[toc]]
 
-## Hierarchy/Permission recap
+## Hierarchy/Permission Recap
 The graph belows displays the hierarchy between all different roles. Roles inherit all permissions from lower roles.
 
 [//]: # (
