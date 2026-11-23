@@ -35,8 +35,7 @@ export const Sidebar = {
         { text: 'World Settings', link: '/world_settings' }, // includes /whitelist
         { text: 'Safemode and Backups', link: '/backups' },
         { text: 'Roles and Permissions', link: '/roles_and_permissions' },
-        { text: 'World moderation', link: '../TODO' },
-        { text: 'Stopping your instance', link: '../TODO' },
+        { text: 'World moderation', link: '/world_moderation' },
       ]
     },
     {

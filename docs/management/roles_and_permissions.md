@@ -48,7 +48,7 @@ Co-owners can only be added/removed by world owners using [`/coowner`](/commands
 
 World developers can do everything admins can, plus: 
 - Accessing the datapack (through [`/code`](/commands/code.md) or [`/sftp`](/commands/sftp.md))
-- Managing whitelisted players (using [`whitelist`](/commands/whitelist.md))
+- Managing whitelisted players (using [`/whitelist`](/commands/whitelist.md))
 
 :::info
 Developers can be added/removed by world co-owners or higher using [`/dev`](/commands/dev.md)

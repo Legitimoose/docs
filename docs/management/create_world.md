@@ -27,7 +27,7 @@ And that's it! From there, you can give other users permissions to your world (S
 
 ::: warning Limitations
 Legitimoose.com worlds come with a few extra limitations than regular Vanilla servers. Most importantly:
-- Worlds are only "online" when players are in it. They will automatically shut down after 1 minute of inactivity.
+- Worlds are only "online" when players are in it. They will automatically shut down after 30 seconds of inactivity.
 - Only the overworld dimension gets saved upon restarts (but has a pretty generous size limit).
 - All instances run the same version of the game (Managed by Legitimoose.com staff. Currently `Fabric {{config.lgtm.minecraft_version}}`).
 - World spawn and difficulty do not save upon restarts (Save via data pack load instead).
@@ -43,6 +43,12 @@ We believe that these limitations are quite fair, as they allow us to offer this
 Unfortunately, we do not currently support importing and exporting world data. If you have a world that you would like to import or export, please contact us and we will see what we can do.
 
 > *(You can also test your luck with [Axiom](/development/building.md#axiom-fm-) or Litematica's .litematic to .nbt structure conversion, but again, feel free to ask the staff to see what we can do.)*
+
+## Stopping/restarting a world
+
+As described above, worlds automatically stop 30s after the last player disconnects. But, this can be forced by using [`/stopinstance`](/commands/stopinstance.md) or [`/restartinstance`](/commands/restartinstance.md).
+
+> If enabled (and available), you can also use those commands in datapacks to automatically stop/restart your worlds. This can be helpful for worlds that may want to reset their custom dimensions for gameplay reasons. [See more](/management/world_settings.md#fm2--stopedit-worlds-from-datapacks-gui) 
 
 ## Deleting a world
 
