@@ -7,7 +7,7 @@ There are multiple ways to communicate with other players on Legitimoose.com:
 
 ::: warning
 - Even though vanilla chat reporting is disabled, **every** message sent on the server is subject to the [rules](/rules.md). If you see any abuse, feel free to use [the proper reporting mechanisms](/navigation/reporting.md).
-- You can disable some automatic messages using [`/announcements`](/TODO).
+- You can disable some automatic messages using [`/messagesettings`](/commands/messagesettings.md).
 :::
 
 ## Per-world chat
@@ -29,8 +29,8 @@ Shouts do not support MiniMessage.
 
 ## Direct messages
 
-Direct messages are private messages sent between two players. They can be sent using the [`/msg`](/TODO) and [`/reply`](/TODO) commands.
+Direct messages are private messages sent between two players. They can be sent using the [`/msg`](/commands/message.md) and [`/reply`](/commands/reply.md) commands.
 
-Players can also block users from DMs using [`/block`](/TODO) (and [`/unblock`](/TODO)).
+Players can also block users from DMs using [`/block`](/commands/block.md) (and [`/unblock`](/commands/unblock.md)).
 
 DMs do not support MiniMessage.

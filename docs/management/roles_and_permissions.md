@@ -61,7 +61,7 @@ World admins can access most features, including:
 - Command blocks
 - [`/resourcepack`](/commands/resourcepack.md)
 - [`/kickplayer`](/commands/kickplayer.md) and [`/banplayer`](/commands/banplayer.md)
-- [`/tps`](/TODO) and [`/ram`](/TODO)
+- [`/tps`](/commands/tps.md) and [`/ram`](/commands/ram.md)
 - [Axiom](/development/building.md#axiom-fm-)
 - [World Edit](/development/building.md#worldedit)
 - [`/edit`](/commands/edit.md), [`/stopinstance`](/commands/stopinstance.md) and [`/restartinstance`](/commands/restartinstance.md) if enabled in the [World Settings](/management/world_settings.md#stopedit-worlds-from-datapacks-gui)

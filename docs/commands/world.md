@@ -10,7 +10,7 @@ Opens the menu of the world with the given UUID.
 
 ![World Menu](./images/world.png)
 
-> Depending on your access level on the world, additional options could be shown, such as [world settings](/management/world_settings.md ), [backup restoration](/management/backups.md) and [world deletion](/TODO) buttons. (See [World Ranks](/management/roles_and_permissions.md))
+> Depending on your access level on the world, additional options could be shown, such as [world settings](/management/world_settings.md ), [backup restoration](/management/backups.md) and [world deletion](/management/create_world.md#deleting-a-world) buttons. (See [World Ranks](/management/roles_and_permissions.md))
 
 ## Syntax
 ```mcfunction
