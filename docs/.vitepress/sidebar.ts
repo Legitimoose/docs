@@ -31,11 +31,11 @@ export const Sidebar = {
       base: '/management/',
       collapsed: false,
       items: [
-        { text: 'Creating a world', link: '/create_world' },
+        { text: 'Creating a World', link: '/create_world' },
         { text: 'World Settings', link: '/world_settings' }, // includes /whitelist
         { text: 'Safemode and Backups', link: '/backups' },
         { text: 'Roles and Permissions', link: '/roles_and_permissions' },
-        { text: 'World moderation', link: '/world_moderation' },
+        { text: 'World Moderation', link: '/world_moderation' },
       ]
     },
     {
@@ -57,7 +57,7 @@ export const Sidebar = {
           text: "Datapack Features",
           collapsed: false,
           items: [
-            { text: 'Automatic tags', link: '/development/automatic_tags' },
+            { text: 'Automatic Tags', link: '/development/automatic_tags' },
             { text: 'Extended Vanilla Behavior', link: '/development/extended_vanilla_behavior' },
             { text: '/http', link: '/commands/http' },
             { text: '/inventory', link: '/commands/inventory' },

@@ -4,7 +4,7 @@ Every world comes with a web-based VSCode editor that can be used to edit your d
 
 ![VSCode editor](/home/images/code_editor.jpg)
 
-## Accessing the editor
+## Accessing the Editor
 
 When a world is running, you can use [`/code`](/commands/code.md) to open the web-based VSCode editor.
 

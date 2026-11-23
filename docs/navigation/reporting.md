@@ -11,7 +11,7 @@ There are many ways to report players, worlds, or even bugs.
 If you have any doubts or questions about what to do in a situation, please reach out to a moderator or admin for guidance.
 :::
 
-## Reporting a player
+## Reporting a Player
 
 If you find a player misbehaving, you can report them by using the [`/reportplayer`](/commands/reportplayer.md) command. This will send a report to the server moderators for review.
 
@@ -21,13 +21,13 @@ You can also open a ticket under the `#support` channel in our <ExternalLink nam
 We do not consider cheating/exploiting inside a world to be against the rules anymore. In these situations, you should use the proper ban and/or whitelist systems put in place to enforce your own moderation standards.
 :::
 
-## Reporting a world
+## Reporting a World
 
 Not only do worlds need to respect our [rules](/rules.md), but they also need to follow the [Minecraft EULA](https://minecraft.net/eula).
 
 If you find any world not respecting these rules, you can report it by using the [`/reportworld`](/commands/reportworld.md) command. This will send a report to the server moderators for review.
 
-## Reporting a bug
+## Reporting a Bug
 ::: danger
 **DO NOT REPORT EXPLOITS THROUGH THESE STEPS. PLEASE SEE THE [RELATED SECTION](#reporting-an-exploit) FOR SUCH CASES**
 :::
@@ -35,7 +35,7 @@ If you find any world not respecting these rules, you can report it by using the
 If you encounter a bug or issue that **isn't from a world datapack/world features**, feel free to report them either privately using the [`/reportbug`](/commands/reportbug.md) command, or publicly on our <ExternalLink name="discord" label="Discord server"/> under the `#features-and-bugs` channel.
 
 
-## Reporting an exploit
+## Reporting an Exploit
 
 If you find a bug that could be considered an exploit (i.e.: Something that could give you some extra permissions, remote code execution, or unauthorized data access), please open an exploit ticket in our <ExternalLink name="discord" label="Discord server"/> in the `#support` channel. 
 **We urge you to not publicly disclose/discuss these until you've been allowed to.** 

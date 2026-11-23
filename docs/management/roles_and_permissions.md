@@ -33,7 +33,7 @@ flowchart TD
 
 World owners are the ones who created the world. Their name is listed as the "creator" of the world in world listings. Their rank is also to determine the world's allowed premium features. They have the highest level of access in their world. It's also the player who "used" their world slot.
 
-## World co-owners
+## World Co-Owners
 
 World co-owners have most permissions of world owners. They're meant to be a way to "transfer" a world to someone else (or to have multiple owners). The only things they **cannot** do are: 
 - Deleting the world
@@ -54,7 +54,7 @@ World developers can do everything admins can, plus:
 Developers can be added/removed by world co-owners or higher using [`/dev`](/commands/dev.md)
 :::
 
-## World admins
+## World Admins
 
 World admins can access most features, including:
 - All available vanilla commands
@@ -71,7 +71,7 @@ World admins can access most features, including:
 Admins can be added/removed by world co-owners or higher using [`/admin`](/commands/admin.md)
 :::
 
-## Whitelisted players
+## Whitelisted Players
 
 Whitelisted players have normal player permissions, plus the ability to join the world when it's whitelisted.
 

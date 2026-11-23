@@ -1,4 +1,4 @@
-# World moderation
+# World Moderation
 
 The server gives world administrators the ability to moderate their worlds. This includes banning users and kicking users.
 

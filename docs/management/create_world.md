@@ -11,7 +11,7 @@ On Legitimoose.com, you can create your own world and start building really easi
 
 [[toc]]
 
-## Creating a world
+## Creating a World
 
 Creating a world is super simple.
 
@@ -39,19 +39,19 @@ Legitimoose.com worlds come with a few extra limitations than regular Vanilla se
 We believe that these limitations are quite fair, as they allow us to offer this service for free, and we are actively working on ways to improve the world experience. If you have any suggestions, please let us know!
 :::
 
-## Importing/Exporting world data
+## Importing/Exporting World Data
 
 Unfortunately, we do not currently support importing and exporting world data. If you have a world that you would like to import or export, please contact us and we will see what we can do.
 
 > *(You can also test your luck with [Axiom](/development/building.md#axiom-fm-) or Litematica's .litematic to .nbt structure conversion, but again, feel free to ask the staff to see what we can do.)*
 
-## Stopping/restarting a world
+## Stopping/Restarting a World
 
 As described above, worlds automatically stop 30s after the last player disconnects. But, this can be forced by using [`/stopinstance`](/commands/stopinstance.md) or [`/restartinstance`](/commands/restartinstance.md).
 
 > If enabled (and available), you can also use those commands in datapacks to automatically stop/restart your worlds. This can be helpful for worlds that may want to reset their custom dimensions for gameplay reasons. [See more](/management/world_settings.md#fm2--stopedit-worlds-from-datapacks-gui) 
 
-## Deleting a world
+## Deleting a World
 
 Since worlds consume world slots, you can delete worlds to get your world slots back. This can be done through the your world's menu, accessible in [`/world`](/commands/world.md).
 
@@ -66,7 +66,7 @@ This action is only possible by world owners. [See more](/management/roles_and_p
 World slots are what's required to create a world. Every player gets one for free, and more can be acquired over our <ExternalLink name="store_ranks" label="store"/>, either as a rank benefit or as a standalone purchase.
 
 
-### Jam worlds
+### Jam Worlds
 
 When participating to a jam, you may participate and create a world for it **for free**. Furthermore, during the jam's development/judging periods, your world will have access to most premium features. (<FM2 /> and above)
 

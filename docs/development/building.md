@@ -1,4 +1,4 @@
-# Building tools
+# Building Tools
 
 The server comes with a few server-installed building tools to help with... building! 
 

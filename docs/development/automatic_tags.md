@@ -1,4 +1,4 @@
-# Automatic tags
+# Automatic Tags
 
 The Legitimoose.com server can sometimes automatically add `/tag` tags automatically to players.
 Here's a list of all of them:
@@ -31,7 +31,7 @@ These tags are given depending on their <ExternalLink name="store_ranks" label="
 Players will have all tags of lower (inherited) ranks.
 :::
 
-## Client Version tags
+## Client Version Tags
 
 `<minecraft-version>_client`
 

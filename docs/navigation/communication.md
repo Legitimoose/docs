@@ -10,7 +10,7 @@ There are multiple ways to communicate with other players on Legitimoose.com:
 - You can disable some automatic messages using [`/messagesettings`](/commands/messagesettings.md).
 :::
 
-## Per-world chat
+## Per-World Chat
 
 Normal Minecraft chat is per-world, meaning that you can only see messages from players in the same world as you. This is the default chat behavior.
 
@@ -27,7 +27,7 @@ Players can disable shout visibility using the [`/toggleshouts`](/commands/toggl
 
 Shouts do not support MiniMessage.
 
-## Direct messages
+## Direct Messages
 
 Direct messages are private messages sent between two players. They can be sent using the [`/msg`](/commands/message.md) and [`/reply`](/commands/reply.md) commands.
 

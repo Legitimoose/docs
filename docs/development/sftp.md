@@ -12,7 +12,7 @@ This can be incredibly useful if you want to, for example
 Beware of the [limitations](#current-limitations)
 :::
 
-## Accessing your SFTP server
+## Accessing Your SFTP Server
 
 Accessing your SFTP server (password) requires dev or higher. See [Roles and Permissions](/management/roles_and_permissions.md).
 
@@ -41,7 +41,7 @@ root/
 > *Note: If your client supports it, the default path points to `/datapacks/datapack`*.
 
 
-## Recommended setup
+## Recommended Setup
 
 This setup should allow you to access your datapack using your **local** VSCode editor.
 
@@ -59,7 +59,7 @@ Download [VSCode](https://code.visualstudio.com/) and install the [Datapack Help
 VS Code's native support for SFTP is not great, so for this guide we'll be using [WireFerry](https://marketplace.visualstudio.com/items?itemName=EvgeniiShapovalov.wireferry). 
 *(This page will be updated once we have tried other extensions. For now, pick the one you think is best, then we can start configuring it.)*
 
-### 3. Putting it all together
+### 3. Putting It All Together
 1. In VS Code, create an empty directory to download the datapack folder to.
    
 2. Under the `.vscode` directory of your project, create a file called `wireferry.json`. This will contain your SFTP settings.
