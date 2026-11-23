@@ -23,6 +23,7 @@ And that's it! From there, you can give other users permissions to your world (S
 ::: info
 - Worlds are **not** whitelisted by default. [See more](/management/world_settings.md)
 - Creating a world normally consumes 1 world slot. [See more](#world-slots)
+- Every world must follow the [server's rules](/rules.md) and the [Minecraft EULA](https://minecraft.net/eula).
 :::
 
 ::: warning Limitations

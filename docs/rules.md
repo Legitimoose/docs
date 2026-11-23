@@ -13,10 +13,10 @@ editLink: false
 
 - **No bullying or harassment. Be nice pls.**
 
-- **No hacking. (Clientside utilities are permitted in worlds owned by you.)**
+- **No hacking. ([Clientside utilities are permitted in worlds owned by you.](/management/world_moderation.md))**
 
 - **No intentional abuse of the platform. (No lagging, crashing players, etc.)**
 
-- **Report bugs or exploits via /report, or the Discord server.**
+- [**Report bugs or exploits via `/reportbug`, or the Discord server.**](/navigation/reporting.md#reporting-a-bug)
 
-- **Report players or worlds via /report.**
+- [**Report players or worlds via `/reportplayer` or `/reportworld`**](/navigation/reporting.md#reporting-a-player)
