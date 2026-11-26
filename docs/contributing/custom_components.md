@@ -8,20 +8,20 @@ Feel free to make a pull request adding new components that editors may use! Mak
 
 ## General Components
 ### `Copyable`
-Makes its text content be able to be copied when clicked.
+Makes text content able to be copied when clicked.
 - Usage: `<Copyable>Copy me!</Copyable>`
 - Example: <Copyable>Copy me!</Copyable>
 
 ### `ExternalLink`
-Standardizes how config links are used in this site.
+Standardizes commonly used external links (Discord, YouTube, etc.)
 
-We have several links defined in our config to ensure multiple pages are consistent with their common links. You can find them [here](https://github.com/Legitimoose/docs/blob/main/docs/.vitepress/config.mts#L25-L30).
+We have several URLs defined in our config to ensure pages are consistent. You can find them [here](https://github.com/Legitimoose/docs/blob/main/docs/.vitepress/config.mts#L25-L30).
 
 - Usage: `<ExternalLink name="<config-link-name>" label="My Link" />`
 - Example: <ExternalLink name="discord" label="Discord Server" /> (`<ExternalLink name="discord" label="Discord Server" />`)
 
 ## Rank Components
-These are components stylized to look like the actual ranks in the server, along with it redirecting to the store ranks site.
+These are clickable components stylized to look like the actual ranks on the server, along with redirecting to the store ranks page when clicked.
 
 - `<AM />` <AM />
 - `<FM />` <FM />

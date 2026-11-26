@@ -3,19 +3,19 @@
 A command page is a page located in `/docs/commands/`. These pages document all the technical aspects about a command.
 
 When writing command pages, follow the instructions listed below:
-- The markdown file of a command page must be named exactly as the command.
-- Multiple commands cannot be grouped into one single markdown file, no matter how small they are. You must separate them into each of their own files. 
-  * Grouping them must be done outside of the commands directory by referencing the individual command files instead by either linking to the pages or using the [`@include` markdown extension](https://vitepress.dev/guide/markdown#markdown-file-inclusion).
-- You must write down examples on how to use the command if it is complex enough, otherwise it isn't needed.
-- The contents of these pages must be purely technical and not include guides on how to use it except for the short examples at the bottom of the page to show the syntax and some behaviours.
+- The markdown file of a command page must be named exactly like the command.
+- Multiple commands cannot be grouped into one single markdown file, no matter how small they are. You must separate them into their own files. 
+  * Grouping them must be done outside the commands directory by either linking to the individual pages, or using the [`@include` markdown extension](https://vitepress.dev/guide/markdown#markdown-file-inclusion).
+- You must include examples of how to use the command, except for very simple commands.
+- The contents of these pages must be purely technical and not include guides on how to use it, except for the short examples at the bottom of the page to show the syntax and behaviors.
 - You must include the proper region markers so other pages can easily include them in their content.
-- You must follow the style guide to know proper formatting and other stuff.
+- You must follow the style guide.
 
 ## Style Guide
 ### Page Layout
 Each command page follows this layout:
 - **`h1` Title of the Command**
-  * Append the lowest rank required to use the command here if there is any.
+  * Append the minimum rank required to use the command here (if applicable).
   * Use the rank components located inside `/docs/components/ranks/...`
 - One line summary of the command.
 - Extra description about the command.
@@ -32,10 +32,10 @@ Each command page follows this layout:
 - An MCFunction code block containing the syntax of the command.
 - **`h2 or h3` Arguments**
 - The arguments of this command. If this section is short enough, use a heading 3, but if its long enough like in [`/http`](/commands/http), use a heading 2.
-- **`h2` Behaviour**
+- **`h2` Behavior**
 - Specifies how the command behaves in different situations, how it errors, etc.
 - **`h2` Examples**
-- A list of code blocks or code groups with a matching description above it showing an example on how to use the command.
+- A list of code blocks or code groups with a matching description above it showing an example of how to use the command.
 ### Writing Aliases
 When writing aliases, just follow the format below:
 ```md
@@ -64,7 +64,7 @@ The syntax of commands used here is a modified version of how the [Minecraft Wik
 #### Example:
 ![Syntax Example](./syntax_example.png)
 ### Writing Arguments
-The title of an argument should be 1 level below the heading of the arguments. It should also include the arrows. If there are duplicate names of the argument, include the previous subcommand in the title to differentiate them. For example, the titles of the command below would be:
+The title of an argument should be one level below the heading of the arguments. It should also include the arrows. If there are duplicate names of the argument, include the previous subcommand in the title to differentiate them. For example, the titles of the command below would be:
 ```mcfunction
 my-command subcommand1 <my_argument> subcommand2 <my_argument>
 ```
@@ -112,8 +112,8 @@ Would be formatted like:
 ```
 
 The description of an argument should be a dotted list with the following:
-- Description of the command. If it is already self-explanatory, may be excluded.
-- If this argument supports any extra features from Legitimoose such as MiniMessage formatting. May be combined with the argument type line if it is straightforward.
+- Description of the command. (If it is already self-explanatory, it can be excluded.)
+- If this argument supports any extra features from Legitimoose.com such as MiniMessage formatting. May be combined with the argument type line if it is straightforward.
 - The argument type with a link redirecting to the correct argument type in `https://minecraft.wiki/w/Argument_types`.
   * Append whether this is optional or not.
   * Not needed if the argument is a literal.
@@ -124,8 +124,8 @@ The description of an argument should be a dotted list with the following:
 ![Argument Example 2](./argument_example2.png)
 ![Argument Example 3](./argument_example3.png)
 
-### Writing Behaviour
-This section does not have a strict format to it. Just please make sure that it is easy to follow by using easy to read sentences, formatting, and adding proper headings to section things into chunks.
+### Writing Behavior
+This section does not have a strict format to it. Please make sure that it is easy to follow by using easy-to-read sentences, formatting, and proper headings.
 
 ### Writing Examples
 Use a dotted list of descriptions and code blocks or groups to section thing off and keep things tidy. For example:
