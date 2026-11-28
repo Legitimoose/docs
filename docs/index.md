@@ -3,6 +3,8 @@ layout: page
 
 sidebar: false
 footer: true
+
+pageClass: legitihome
 ---
 
 <script setup>
@@ -60,6 +62,31 @@ You can log in, create a personal world, and use a fully configured code editor 
     
     @media (max-width: 48rem) {
       padding-inline: 1rem;
+    }
+  }
+</style>
+
+<style>
+  /* left aligned hamburger */
+  .legitihome .VPNav {
+    .VPNavBar {
+      @media (max-width: 48rem) {
+        .content-body { justify-content: flex-start; }
+      }
+
+      .VPNavBarHamburger .container {
+        .top { transform: translateX(0); }
+        .middle { transform: translateX(-0.5rem); }
+        .bottom { transform: translateX(-0.25rem); }
+      }
+
+      .VPNavBarHamburger:hover .container {
+        .top { transform: translateX(-0.25rem); }
+        .middle { transform: translateX(0); }
+        .bottom { transform: translateX(-0.5rem); }
+      }
+
+      .VPNavBarHamburger.active:hover .container span { transform: translateX(0); }
     }
   }
 </style>
