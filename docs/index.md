@@ -87,6 +87,10 @@ You can log in, create a personal world, and use a fully configured code editor 
       }
 
       .VPNavBarHamburger.active:hover .container span { transform: translateX(0); }
+
+      .wrapper .container {
+        width: 100%;
+      }
     }
   }
 </style>
