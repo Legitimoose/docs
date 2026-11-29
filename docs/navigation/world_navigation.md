@@ -5,7 +5,7 @@ When connecting to the Legitimoose.com server, you will be sent to the [lobby](/
 
 There are several ways you can navigate the server and join people's worlds.
 
-Most important is in the lobby, you will have a compass in your hotbar that you can use to open the Quick Play Menu.
+Most importantly, in the lobby, you will have a compass in your hotbar that you can use to open the Quick Play Menu.
 > Main page: [Quick Play Menu](./quick_play.md)
 >![Quick Play Menu](/commands/images/play.png)
 

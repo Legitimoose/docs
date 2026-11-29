@@ -13,9 +13,9 @@ If you would like some more tools, feel free to suggest them on our <ExternalLin
 [Axiom](https://modrinth.com/mod/axiom) can be used on the server without you needing an Axiom license!
 
 :::warning Limitations
-- Requires admin or higher in worlds to be used (See [Roles and Permissions](/management/roles_and_permissions.md))
-- Any Axiom user needs to have <FM /> or higher
-- Axiom can only be used in worlds owned by an <FM /> player or higher
+- Requires admin or higher in worlds to be used (See [Roles and Permissions](/management/roles_and_permissions.md)).
+- Any Axiom user needs to have <FM /> or higher.
+- Axiom can only be used in worlds owned by an <FM /> player or higher.
 :::
 
 ## WorldEdit
@@ -25,6 +25,6 @@ If you would like some more tools, feel free to suggest them on our <ExternalLin
 WorldEdit documentation: https://worldedit.enginehub.org/en/latest/quickstart/
 
 :::warning Limitations
-- Requires admin or higher in worlds to be used (See [Roles and Permissions](/management/roles_and_permissions.md))
-- There are limitations on the number of edited blocks per operation depending on the world owner's rank. <ExternalLink name="store_ranks" label="See more"/>
+- Requires admin or higher in worlds to be used (See [Roles and Permissions](/management/roles_and_permissions.md)).
+- There are limitations on the number of edited blocks per operation depending on the world owner's rank. <ExternalLink name="store_ranks" label="See more"/>.
 :::

@@ -21,8 +21,8 @@ You will also automatically be queued to join this new world.
 And that's it! From there, you can give other users permissions to your world (See [Roles and Permissions](/management/roles_and_permissions.md)), change the world name/description (See [World Settings](/management/world_settings.md)), access your world datapack (See [Web VSCode](/development/web-editor.md)), and much, much more! We're excited to see what you'll create next! 
 
 ::: info
-- Worlds are **not** whitelisted by default. [See more](/management/world_settings.md)
-- Creating a world normally consumes 1 world slot. [See more](#world-slots)
+- Worlds are **not** whitelisted by default. [See more](/management/world_settings.md).
+- Creating a world normally consumes 1 world slot. [See more](#world-slots).
 - Every world must follow the [server's rules](/rules.md) and the [Minecraft EULA](https://minecraft.net/eula).
 :::
 
@@ -49,13 +49,13 @@ Unfortunately, we do not currently support importing and exporting world data. I
 
 As described above, worlds automatically stop 30s after the last player disconnects. But, this can be forced by using [`/stopinstance`](/commands/stopinstance.md) or [`/restartinstance`](/commands/restartinstance.md).
 
-> If enabled (and available), you can also use those commands in datapacks to automatically stop/restart your worlds. This can be helpful for worlds that may want to reset their custom dimensions for gameplay reasons. [See more](/management/world_settings.md#fm2--stopedit-worlds-from-datapacks-gui) 
+> If enabled (and available), you can also use those commands in datapacks to automatically stop/restart your worlds. This can be helpful for worlds that may want to reset their custom dimensions for gameplay reasons. [See more](/management/world_settings.md#fm2--stopedit-worlds-from-datapacks-gui).
 
 ## Deleting a World
 
 Since worlds consume world slots, you can delete worlds to get your world slots back. This can be done through the your world's menu, accessible in [`/world`](/commands/world.md).
 
-This action is only possible by world owners. [See more](/management/roles_and_permissions.md)
+This action is only possible by world owners. [See more](/management/roles_and_permissions.md).
 
 ::: danger
 **Deleting a world is permanent and cannot be undone!**
@@ -68,7 +68,7 @@ World slots are what's required to create a world. Every player gets one for fre
 
 ### Jam Worlds
 
-When participating to a jam, you may participate and create a world for it **for free**. Furthermore, during the jam's development/judging periods, your world will have access to most premium features. (<FM2 /> and above)
+When participating to a jam, you may participate and create a world for it **for free**. Furthermore, during the jam's development/judging periods, your world will have access to most premium features (<FM2 /> and above).
 
 But, after the jam's development period ends, your world will become locked out from you. Therefore, if you wish to continue development on your world, you can use [`/upgradeworld`](/commands/upgradeworld.md) to unlock the world *after* the judging period. (This will consume a world slot. See the [command](/commands/upgradeworld.md) for more info.)
 

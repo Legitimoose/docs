@@ -3,8 +3,8 @@
 Every world has a hierarchy of roles that have different permissions. There can only be one world owner.
 
 :::info
-- Most world roles can be given with `/<role-name> add/remove/list <username>` (except for world owner)
-- All roles higher than the default one have [Automatic Tags](/development/automatic_tags.md)
+- Most world roles can be given with `/<role-name> add/remove/list <username>` (except for world owner).
+- All roles higher than the default one have [Automatic Tags](/development/automatic_tags.md).
 :::
 
 [[toc]]
@@ -12,6 +12,7 @@ Every world has a hierarchy of roles that have different permissions. There can 
 ## Hierarchy/Permission Recap
 The graph belows displays the hierarchy between all different roles. Roles inherit all permissions from lower roles.
 
+[//]: # (Possible TODO: Find a way to make the arrows go "under" the section labels? Or maybe add a background to the section labels?)
 [//]: # (
 flowchart TD
     subgraph World owners/managers
@@ -31,27 +32,27 @@ flowchart TD
 
 ## World Owner
 
-World owners are the ones who created the world. Their name is listed as the "creator" of the world in world listings. Their rank is also to determine the world's allowed premium features. They have the highest level of access in their world. It's also the player who "used" their world slot.
+World owners are the ones who created the world. It's therefore the player whose name will be shown in world listings, and the player who "used" a world slot. They have the highest level of access in their world, and their rank is also used to determine the world's allowed premium features.
 
-## World Co-Owners
+## World Co-owners
 
 World co-owners have most permissions of world owners. They're meant to be a way to "transfer" a world to someone else (or to have multiple owners). The only things they **cannot** do are: 
-- Deleting the world
-- Changing the world's allocated RAM
-- Managing co-owners
+- Deleting the world,
+- Changing the world's allocated RAM,
+- Managing co-owners.
 
 :::info
-Co-owners can only be added/removed by world owners using [`/coowner`](/commands/coowner.md)
+Co-owners can only be added/removed by world owners using [`/coowner`](/commands/coowner.md).
 :::
 
 ## World Developers
 
 World developers can do everything admins can, plus: 
-- Accessing the datapack (through [`/code`](/commands/code.md) or [`/sftp`](/commands/sftp.md))
-- Managing whitelisted players (using [`/whitelist`](/commands/whitelist.md))
+- Accessing the datapack (through [`/code`](/commands/code.md) or [`/sftp`](/commands/sftp.md)),
+- Managing whitelisted players (using [`/whitelist`](/commands/whitelist.md)).
 
 :::info
-Developers can be added/removed by world co-owners or higher using [`/dev`](/commands/dev.md)
+Developers can be added/removed by world co-owners or higher using [`/dev`](/commands/dev.md).
 :::
 
 ## World Admins
@@ -64,17 +65,17 @@ World admins can access most features, including:
 - [`/tps`](/commands/tps.md) and [`/ram`](/commands/ram.md)
 - [Axiom](/development/building.md#axiom-fm-)
 - [World Edit](/development/building.md#worldedit)
-- [`/edit`](/commands/edit.md), [`/stopinstance`](/commands/stopinstance.md) and [`/restartinstance`](/commands/restartinstance.md) if enabled in the [World Settings](/management/world_settings.md#stopedit-worlds-from-datapacks-gui)
+- [`/edit`](/commands/edit.md), [`/stopinstance`](/commands/stopinstance.md) and [`/restartinstance`](/commands/restartinstance.md) if enabled in the [World Settings](/management/world_settings.md#fm2--stopedit-worlds-from-datapacks-gui)
 
 
 :::info
-Admins can be added/removed by world co-owners or higher using [`/admin`](/commands/admin.md)
+Admins can be added/removed by world co-owners or higher using [`/admin`](/commands/admin.md).
 :::
 
 ## Whitelisted Players
 
-Whitelisted players have normal player permissions, plus the ability to join the world when it's whitelisted.
+Whitelisted players have the default player permissions, but are also able to join the world when the whitelist is enabled.
 
 :::info
-Whitelisted players can be added/removed by world devs or higher using [`/whitelist`](/commands/whitelist.md)
+Whitelisted players can be added/removed by world devs or higher using [`/whitelist`](/commands/whitelist.md).
 :::

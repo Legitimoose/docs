@@ -29,9 +29,9 @@ We also highly recommend you use the built-in [git](https://code.visualstudio.co
 - Collaboration on the same file can sometimes be a little bit frustrating. When working with multiple devs, we recommend you to work on different files. You can also use version control (git) to work on your own machines.
 - You cannot install your own extensions, even if approved on the vscode marketplace.
 - You cannot/are not allowed to run code remotely with the editor. You can only edit files, and then run them in-game.
-- Depending on the world owner's rank, there may be limitations on the total disk size of the datapack. <ExternalLink name="store_ranks" label="See more"/>
+- Depending on the world owner's rank, there may be limitations on the total disk size of the datapack. <ExternalLink name="store_ranks" label="See more"/>.
 - The code editor is only available when the world is running. If the world is stopped, you will not be able to connect to the editor.
 
-Depending on your usecase, you may find some of those limitations to be a little less annoying with our [SFTP system](/development/sftp.md). (Although that system also comes with its own set of limitations)
+Depending on your usecase, you may find some of those limitations to be a little less annoying with our [SFTP system](/development/sftp.md) (although that system also comes with its own set of limitations).
 
 Please know that we are actively thinking and working on possible solutions for these limitations, and we will update this page when we have more information.

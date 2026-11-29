@@ -4,9 +4,12 @@ The server gives world administrators the ability to moderate their worlds. This
 
 [[toc]]
 
-:::warning
-Whilst all players must respect the [server's rules](/rules.md) at all times, the Legitimoose.com staff leaves the "No hacking" rule open for interpretation depending on the world. World staff are therefore responsible for defining **and enforcing** their own rules.
-:::
+[//]: # (TODO: This needs further clarification with the moderation team)
+[//]: # (:::warning)
+
+[//]: # (Whilst all players must respect the [server's rules]&#40;/rules.md&#41; at all times, the Legitimoose.com staff leaves the "No hacking" rule open for interpretation depending on the world. World staff are therefore responsible for defining **and enforcing** their own rules.)
+
+[//]: # (:::)
 
 ## /whitelist
 
@@ -14,7 +17,7 @@ You can restrict your world's access using [`/whitelist`](/commands/whitelist.md
 
 ## /kickplayer
 
-You can kick players from your world using [`/kickplayer`](/commands/kickplayer.md). This command allows you to remove a player from your world. You can also provide a reason for your kicks.
+You can kick players from your world using [`/kickplayer`](/commands/kickplayer.md). This command allows you to remove a player from your world. You can also provide a reason for kicking a player.
 
 ## /banplayer
 
