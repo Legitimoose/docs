@@ -22,7 +22,7 @@ If you would like some more tools, feel free to suggest them on our <ExternalLin
 
 [WorldEdit](https://modrinth.com/plugin/worldedit) is available for free to anyone! Most commands should be available, but if you see any that isn't and that you'd like, please contact a Legitimoose Admin.
 
-WorldEdit documentation: https://worldedit.enginehub.org/en/latest/quickstart/.
+WorldEdit documentation: https://worldedit.enginehub.org/en/latest/quickstart/
 
 :::warning Limitations
 - Requires admin or higher in worlds to be used (See [Roles and Permissions](/management/roles_and_permissions.md)).
