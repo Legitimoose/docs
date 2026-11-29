@@ -82,7 +82,7 @@ Remember, you can get the password with [`/sftp`](/commands/sftp.md) or [`/code`
 
 - **SFTP DOES NOT WORK WELL FOR LIVE COLLABORATION.** Whilst it is a great, universal protocol, SFTP was not meant to support collaboration. Once a project is downloaded, remote changes will not be reflected in your local copy. **THIS COULD LEAD TO DATA LOSS!** This means that if you are working with other devs, you **will** have to coordinate who is working on what file, and when. We recommend only having one person at a time using the SFTP sync, and have other client connect using collaboration extensions, like [Live Share](https://learn.microsoft.com/en-us/visualstudio/liveshare/use/share-project-join-session-visual-studio-code), or, to use version control tools such as git/Github. 
 - The SFTP server only gives access to the world's `datapacks/` directory. You therefore cannot access other files, like region files, or data storage files through it.
-- Depending on the world owner's rank, there may be limitations on the total disk size of the datapack. <ExternalLink name="store_ranks" label="See more"/>.
+- Depending on the world owner's rank, there may be limitations on the total disk size of the datapack (<ExternalLink name="store_ranks" label="See more"/>).
 - The SFTP server only runs when the world is running. If the world is stopped, you will not be able to connect to the SFTP server.
 
 
