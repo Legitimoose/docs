@@ -3,7 +3,7 @@
 With datapacks, it's quite easy to make pretty terrible mistakes. But that's why we have safemode and plenty of backups!
 
 :::info
-World co-owners and higher can use safemode and access/restore backups. See [Roles and Permissions](/management/roles_and_permissions.md)
+World co-owners and higher can use safemode and access/restore backups. See [Roles and Permissions](/management/roles_and_permissions.md).
 :::
 
 
@@ -20,22 +20,22 @@ If this doesn't work, that means your world might be even more broken than we th
 Every world comes with automatic backups. Those are taken every time the world shuts down, and we keep the last 7 backups.
 
 There are 4 kinds of backups taken: 
-- World backups
-- Datapack backups
-- Scoreboard data backups
+- World backups,
+- Datapack backups,
+- Scoreboard data backups,
 - Player data backups.
 
 Those are all taken at the same time, and can be restored independently of each other.
 
 ## Restoring a Backup
 
-1. Ensure your world is shut down (using [`/stopinstance`](/commands/stopinstance.md)). You can ensure it's stopped once the command outputs "Instance stopped" messages
-2. Through the GUI, get to the world you want to load a backup of. (See [`/world`](/commands/world.md))
+1. Ensure your world is shut down (using [`/stopinstance`](/commands/stopinstance.md)). You can ensure it's stopped once the command outputs "Instance stopped" messages.
+2. Through the GUI, get to the world you want to load a backup of. (See [`/world`](/commands/world.md).)
 3. Click the "Load a Backup" icon to get in the backups page.
-4. Select one of the four types of backups
+4. Select one of the four types of backups.
 5. Select the actual backup you want to restore.
 
 When experiencing data loss, we highly recommend restoring the biggest and most recent backup. If your world just got stuck, restore the last backup before it got stuck.
 
-## And what if this all didn't work
-If all of this didn't work, feel free to reach out to other members, or even server staff. We have seen a lot of scenarios and may be able to help you out. (You can reach us on our <ExternalLink name="discord" label="Discord server"/>, or even in game)
+## *And what if all of this didn't work?*
+Feel free to reach out to other members, or even server staff. We have seen a lot of scenarios and may be able to help you out. (You can reach us on our <ExternalLink name="discord" label="Discord server"/>, or even in game.)
