@@ -21,3 +21,5 @@ If an editor makes a pull request where our community and docs managers deem it 
 2. Don't repeatedly link a page multiple times.
     * For example, you don't have to link another page or an external site multiple times when a certain thing pops up repeatedly in a page. You can just make the first instance of it have a link and the next ones just plain. However, if they are far enough from each other on the page, you may link it again to remind the reader that there's a related topic about it.
 3. Use our custom components to keep the code tidy and the style consistent. See [Custom Components](/contributing/custom_components).
+4. When using a "see more" redirect in a line, use the following format:
+    * `Lorem ipsum (See more).`
