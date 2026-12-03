@@ -7,8 +7,8 @@ World settings are currently split in two systems: The World Settings menu, acce
 [[toc]]
 
 ::: info
-- World settings through the GUI are only accessible by co-owners or higher ([See more](/management/roles_and_permissions.md).)
-- [`/edit`](/commands/edit.md) is normally only accessible by co-owners or higher, but can be enabled for admins or higher when enabled ([See more](#fm2--stopedit-worlds-from-datapacks-gui))
+- World settings through the GUI are only accessible by co-owners or higher ([See more](/management/roles_and_permissions.md)).
+- [`/edit`](/commands/edit.md) is normally only accessible by co-owners or higher, but can be enabled for admins or higher when enabled ([See more](#fm2--stopedit-worlds-from-datapacks-gui)).
 ::: 
 
 [//]: # (Possible TODO: Replace 'GUI' and '/edit' with cute icons)

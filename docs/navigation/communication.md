@@ -21,7 +21,7 @@ Normal Minecraft chat is per-world, meaning that you can only see messages from 
 
 Shouts are messages that are visible to all players on the server. They are typically used for announcements or important information. They are sent using [`/shout`](/commands/shout.md).
 
-Players have a cooldown between shouted messages, and the length of the cooldown depends on their rank. <ExternalLink name="store_ranks" label="See more"/>.
+Players have a cooldown between shouted messages, and the length of the cooldown depends on their rank (<ExternalLink name="store_ranks" label="See more"/>).
 
 Players can disable shout visibility using the [`/toggleshouts`](/commands/toggleshouts.md) command.
 
