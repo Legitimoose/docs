@@ -90,6 +90,11 @@ export default defineConfig<LegitimooseThemeConfig>({
       tags.push(['link', { rel: 'preload', href: mcDefaultFont, as: 'font', type: 'font/ttf', crossorigin: '' }])
     }
 
+    // Don't build discord previews and og tags for home page
+    if (page == "index.md") {
+      return tags
+    }
+
     // Build discord link preview script tag
     // Build open graph tags for fallback and other sites
 
@@ -173,7 +178,6 @@ export default defineConfig<LegitimooseThemeConfig>({
       ['meta', { property: "theme-color", content: `#${pickedAccentColor.toString(16)}` }],
       ['meta', { property: "twitter:card", content: "summary_large_image" }],
     )
-
 
     return tags
   }
