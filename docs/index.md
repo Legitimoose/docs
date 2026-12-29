@@ -9,12 +9,12 @@ pageClass: legitihome
 head:
   - ['meta', { property: "og:title", content: "Legitimoose.com" }]
   - ['meta', { property: "og:description", content: "A Minecraft server for building and sharing minigames, with a browser-based code editor." }]
-  - ['meta', { property: "og:image", content: "https://docs.legitimoose.com/assets/images/favicon.png" }]
+  - ['meta', { property: "og:image", content: "https://docs.legitimoose.com/assets/favicon.png" }]
   - ['meta', { property: "og:url", content: "https://docs.legitimoose.com" }]
   - ['meta', { property: "og:type", content: "article" }]
   - ['meta', { property: "theme-color", content: "#ebe30d" }]
   - ['meta', { property: "twitter:card", content: "summary_large_image" }]
-  - ['link', { rel: "discord:component-embed", type: "application/json", href: "https://docs.legitimoose.com/home_discord_embed.json" }]
+  - ['link', { rel: "discord:component-embed", type: "application/json", href: "https://discord-link-previews.docs-27u.pages.dev/home_discord_embed.json" }]
 ---
 
 <script setup>
