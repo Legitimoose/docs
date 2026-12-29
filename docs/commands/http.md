@@ -34,7 +34,7 @@ http ..
 - The body of the HTTP request as a string.
 - A [quotable phrase string](https://minecraft.wiki/w/Argument_types#brigadier:string).
 #### `.. storage <storage_namespace> <storage_path>`
-- The namespace and path of a storage to be set as the body of the HTTP request. If given a non-string object, it will encode the NBT data as JSON (Does not change headers though).
+- The namespace and path of a storage to be set as the body of the HTTP request. If given a non-string object, it will encode the NBT data as JSON (This does not change the headers, though.).
 - `<storage_namespace>` - A [resource location](https://minecraft.wiki/w/Argument_types#resource_location).
 - `<storage_path>` - An [NBT path](https://minecraft.wiki/w/Argument_types#nbt_path). Accepts `{}` for the root element.
 
@@ -48,7 +48,7 @@ http ..
 - `<storage_path>` - An [NBT path](https://minecraft.wiki/w/Argument_types#nbt_path). Accepts `{}` for the root element.
 
 ### `http callback <function>`
-- Function(s) to call when the request has been fulfilled. (Called with server context, like /schedule)
+- Function(s) to call when the request has been fulfilled. (called with server context, like `/schedule`)
 - A [function](https://minecraft.wiki/w/Argument_types#function). 
 
 ### `http store <storage_namespace> <storage_path>`
@@ -65,17 +65,17 @@ http ..
 
 ## Behaviour
 ### Storage
-When specifying a storage to `/http store`, it populates the storage with data depending on whether the request was successfully fulfilled (errored or not), or if there was an internal Java exception.
+When specifying a storage to `/http store`, it populates the storage with data depending on whether the request was fulfilled (even with an HTTP error status) or failed with an internal Java exception.
 
 If the request was successfully fulfilled, the storage will be filled with the following data:
 ```ts
 {
   status_code: int,
-  response: any // The response body. If the response body can be parsed to NBT, it will be. Otherwise, fallbacks to a string.
+  response: any // The response body. If the response body can be parsed to NBT, it will be. Otherwise, it fallbacks to a string.
 }
 ```
 
-However, if there was an internal exception such as a request to an unknown host or the request timed out, it will instead fill the storage with the following data:
+However, if there was an internal exception such as a request to an unknown host or a request timeout, it will instead fill the storage with the following data:
 ```ts
 {
   status_code: int, // Normally -1, but could be set if it's a "Response too large" error
@@ -90,11 +90,11 @@ However, if there was an internal exception such as a request to an unknown host
 The function callback specified in `/http` will run with the server context, just like when using the `/schedule` command. It's run after the storage is set.
 
 ### Limitations
-The `/http` command has several limits put to prevent abuse such as throttling, data size, and more.
+The `/http` command has several limits in place to prevent abuse, including throttling, data size limits, and more.
 #### Rate Limits
 There is a hard 50 millisecond rate limit set in the `/http` command. This cooldown is shared across the whole instance.
 
-Trying to send requests too quickly will result in a command error and abort all operations such as storage writing and calling callback functions.
+Trying to send requests too quickly will result in a command error and abort all operations, such as storage writing and calling callback functions.
 #### Response body size
 The server will abort storing the response body into storage if it exceeds 10,000 characters.
 
@@ -128,7 +128,7 @@ http send "https://example.com"
 http body storage ns:fetch data send "https://example.com" POST
 ```
 
-- Specifying a callback function to run when the request has been fulfilled
+- Specify a callback function to run when the request has been fulfilled
 ::: code-group
 ```mcfunction [send_request.mcfunction]
 http callback ns:request_callback send "https://example.com"
@@ -140,7 +140,7 @@ tellraw @a "Request is done!"
 ```
 :::
 
-- Getting a random world from a third party API, storing it in storage, then printing it to chat.
+- Get a random world from a third-party API, store it in storage, then print it to chat
 ::: code-group
 ```mcfunction [send_request.mcfunction]
 http \
