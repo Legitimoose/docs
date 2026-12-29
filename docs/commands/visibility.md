@@ -8,7 +8,7 @@ title: /visibility
 Sets the visibility of entities for players.
 <!-- #endregion summary -->
 
-This is not the same as giving the invisibility effect to an entity as this fully hides the entity from the selected players. (And, this also works on all entities, unlike invisibility) Any debugging methods in the client will not be able to detect a hidden entity. 
+This is not the same as giving the invisibility effect to an entity as this fully hides the entity from the selected players. (And, this also works on all entities, unlike invisibility). Any debugging methods in the client will not be able to detect a hidden entity. 
 
 ::: info
 - Requires admin or higher to be ran (See [Roles and Permissions](/management/roles_and_permissions.md)).
@@ -44,5 +44,5 @@ visibility @r hide @e[type=minecraft:warden,limit=1]
 
 - Showing all entities for all players.
 ```mcfunction
-visibility @a hide @e
+visibility @a show @e
 ```

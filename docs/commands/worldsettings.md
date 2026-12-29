@@ -10,6 +10,6 @@ Opens the worldsettings menu.
 ![World Settings Menu](./images/worldsettings.png)
 ::: info
 - Requires co-owner or higher to be ran (See [Roles and Permissions](/management/roles_and_permissions.md)).
-- The contents of this menu is explained at [World Settings](/management/world_settings ).
+- The contents of this menu are explained at [World Settings](/management/world_settings ).
 :::
 <!-- #endregion main -->

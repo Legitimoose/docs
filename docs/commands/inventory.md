@@ -40,12 +40,12 @@ inventory <targets> ..
 - A [single player entity](https://minecraft.wiki/w/Argument_types#entity).
 #### `[<title>]` 
 - The title shown in the inventory screen. Optional.
-- A [greedy phrase string](https://minecraft.wiki/w/Argument_types#brigadier:string). Supports [MiniMessage Formatting](https://docs.papermc.io/adventure/minimessage/format/) Optional.
+- A [greedy phrase string](https://minecraft.wiki/w/Argument_types#brigadier:string). Supports [MiniMessage Formatting](https://docs.papermc.io/adventure/minimessage/format/). Optional.
 <!-- #endregion main  -->
 
 ## Examples
 
-- Making all players open the inventory of a Minecraft with Chest.
+- Making all players open the inventory of a Minecart with Chest.
 ```mcfunction
 inventory @a entity @e[type=minecraft:chest_minecart,limit=1]
 ```
