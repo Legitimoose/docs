@@ -16,5 +16,5 @@ shout <message>
 ```
 ### Arguments
 #### `<message>`
-- A [greedy phrase string](https://minecraft.wiki/w/Argument_types#brigadier:string).
+- A [greedy phrase string](https://minecraft.wiki/w/Argument_types#minecraft:greedy_string).
 <!-- #endregion main -->
