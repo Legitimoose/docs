@@ -35,13 +35,20 @@ For moderation reasons, this feature is locked to <AM /> owned worlds and above 
 :::
 
 ::: details What custom functionality does Legitimoose.com have?
-<ExternalLink name="store_ranks" label="Full Moose"/> rank gives you access to:
-- [`/inventory`](/commands/inventory.md): a way to force players to open inventory GUIs.
-- [`/playerlist`](/commands/playerlist.md): a way to display text on the player list.
-- [`/data` on players](/development/extended_vanilla_behavior.md#data-modifications-on-players): you can edit player data like `Motion`, `Health`, `abilities`, etc.
-- [`/ride` with player mounts](/development/extended_vanilla_behavior.md#ride-with-player-mounts): you can mount players on other entities, and vice versa.
+The server adds custom commands and features for datapacks and building, some of which depend on rank. Higher ranks also include the features of lower ones.
 
-The `/data` and `/ride` changes need to be enabled in [World Settings](/management/world_settings.md).
+With <FM /> (<ExternalLink name="store_ranks" label="Full Moose"/>) and above:
+- [`/inventory`](/commands/inventory.md): force players to open inventory GUIs.
+- [`/playerlist`](/commands/playerlist.md): display text on the player list.
+- [Extended Vanilla Behavior](/development/extended_vanilla_behavior.md): edit player data such as `Motion`, `Health` and `abilities` with `/data`, and mount players on entities (or entities on players) with `/ride`. Enable it in [World Settings](/management/world_settings.md).
+- [Axiom](/development/building.md#axiom): build with the Axiom mod on the server. Both the world owner and the Axiom user need this rank.
+
+With <FM2 /> and above:
+- [`/visibility`](/commands/visibility.md): hide or show entities for specific players.
+- [`/http`](/commands/http.md): send HTTP requests to external servers.
+- [Stop/edit worlds from datapacks](/management/world_settings.md#stopedit-worlds-from-datapacks-gui): use `/stopinstance`, `/restartinstance` and `/edit` in datapacks and command blocks, once it's enabled in World Settings.
+
+See the <ExternalLink name="store_ranks" label="store"/> for everything each rank includes.
 :::
 
 ::: details How do I use MiniMessage?
