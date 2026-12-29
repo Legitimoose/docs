@@ -22,7 +22,7 @@ Each command page follows this layout:
 - An image if necessary.
 - An info block containing additional info such as:
   * Whether this can be used inside a data pack.
-  * If the features of this command is documented inside another page like [`/worldsettings`](/commands/worldsettings).
+  * If the features of this command are documented inside another page like [`/worldsettings`](/commands/worldsettings).
   * The lowest world role needed to use this command.
   * The lowest rank needed to use this command.
     * Specify if it's an individual player or if everyone in the world can use it if the owner of the world has that rank.
