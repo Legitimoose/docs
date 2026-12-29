@@ -45,7 +45,7 @@ inventory <targets> ..
 
 ## Examples
 
-- Making all players open the inventory of a Minecart with Chest.
+- Making all players open the inventory of a minecart with chest.
 ```mcfunction
 inventory @a entity @e[type=minecraft:chest_minecart,limit=1]
 ```
