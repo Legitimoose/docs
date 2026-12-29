@@ -4,22 +4,19 @@
     "accent_color": 15459085,
     "components": [
       {
-        "type": 9,
-        "components": [
-          {
-            "type": 10,
-            "content": "# Legitimoose.com"
-          },
-          {
-            "type": 10,
-            "content": "A Minecraft server for building and sharing minigames, with a browser-based code editor."
-          }
-        ],
-        "accessory": {
-          "type": 11,
-          "media": { "url": "https://docs.legitimoose.com/assets/favicon.png" },
-          "description": "Legitimoose Logo"
-        }
+        "type": 10,
+        "content": "# Legitimoose.com"
+      },
+      {
+        "type": 10,
+        "content": "A Minecraft server for building and sharing minigames, with a browser-based code editor."
+      },
+      {
+        "type": 12,
+        "items": [{
+          "media": { "url": "https://discord-link-previews.docs-27u.pages.dev/assets/images/banner_image.webp" },
+          "description": "Isometric shot of the Legitimoose.com lobby - by @sudomist on Discord"
+        }]
       },
       {
         "type": 14
