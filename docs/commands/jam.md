@@ -22,7 +22,7 @@ jam ..
 #### `info [<jamId>]`
 - Prints the jam info for the given jam ID to chat.
 - A [non-negative integer](https://minecraft.wiki/w/Argument_types#brigadier:integer). Optional.
-- If omitted, prints the jam info for the current running jam. However if there are no jams running, it will log an unsuccessful message.
+- If omitted, prints the jam info for the current running jam. However, if there are no jams running, it will log an unsuccessful message.
 #### `list`
 - Prints the jam info for all jams in chat.
 #### `join`

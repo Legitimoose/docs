@@ -32,7 +32,7 @@ Here is a list of the player data that can now be modified with `/data`:
 - `foodExhaustionLevel`
 - `foodLevel`
 - `foodSaturationLevel`
-- `SeletedItemSlot`
+- `SelectedItemSlot`
 
 
 ::: info
