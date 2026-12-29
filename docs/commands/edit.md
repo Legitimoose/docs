@@ -41,7 +41,7 @@ edit ..
 - Whether this world saves scoreboards and player data.
 - A [boolean](https://minecraft.wiki/w/Argument_types#brigadier:bool). 
 #### `version <latestVersion>`
-- The marked Minecraft version of this world. This sets whether the world is still marked as not up to date to the latest Minecraft version or not.
+- The marked Minecraft version of this world. This sets whether the world is still marked as not up to date with the latest Minecraft version or not.
 - Does not dictate the actual running Minecraft version of the world.
 - A literal set as the latest Minecraft version of the server.
 <!-- #endregion main  -->

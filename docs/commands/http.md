@@ -65,7 +65,7 @@ http ..
 
 ## Behaviour
 ### Storage
-When specifying a storage to `/http store`, it populates the storage with data depending on if the request was successfully fulfilled (errored or not), or if there was an internal Java exception.
+When specifying a storage to `/http store`, it populates the storage with data depending on whether the request was successfully fulfilled (errored or not), or if there was an internal Java exception.
 
 If the request was successfully fulfilled, the storage will be filled with the following data:
 ```ts
@@ -75,7 +75,7 @@ If the request was successfully fulfilled, the storage will be filled with the f
 }
 ```
 
-However, if there was an internal exception such as requesting to an unknown host or the request timed out, it will instead fill the storage will the following data:
+However, if there was an internal exception such as a request to an unknown host or the request timed out, it will instead fill the storage with the following data:
 ```ts
 {
   status_code: int, // Normally -1, but could be set if it's a "Response too large" error
@@ -110,7 +110,7 @@ When this happens, the server will write a Java exception error into the storage
 ```
 
 ### User Agent Header
-The server imposes a custom user agent that cannot be overriden even if specified in headers.
+The server imposes a custom user agent that cannot be overridden even if specified in headers.
 
 This user agent header is formatted as this:
 - `Legitimoose-HTTP-Command/1.0 (https://legitimoose.com; world:<world_uuid>)`
@@ -123,7 +123,7 @@ This user agent header is formatted as this:
 http send "https://example.com" 
 ```
 
-- Sending a POST request to an external server with a body stored in storage.
+- Send a POST request to an external server with a body stored in storage.
 ```mcfunction
 http body storage ns:fetch data send "https://example.com" POST
 ```

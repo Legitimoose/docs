@@ -22,7 +22,7 @@ whitelist ..
 ```
 ### Arguments
 #### `(add|remove) <target>`
-- The player to add or remove to the whitelist.
+- The player to add or remove from the whitelist.
 - A [player](https://minecraft.wiki/w/Argument_types#game_profile).
 
 <!-- #endregion main -->

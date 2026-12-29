@@ -45,7 +45,7 @@ head:
 
 The Legitimoose server is a Minecraft server where anyone can **make and share minigames made with datapacks!**
 
-You can log in, create a personal world, and use a fully configured code editor from your browser. You can also browse other peoples' worlds and see what the community is making!
+You can log in, create a personal world, and use a fully configured code editor from your browser. You can also browse other people's worlds and see what the community is making!
 
 </div>
 
