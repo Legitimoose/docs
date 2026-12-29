@@ -89,16 +89,16 @@ export default defineConfig<LegitimooseThemeConfig>({
     if (mcDefaultFont) {
       tags.push(['link', { rel: 'preload', href: mcDefaultFont, as: 'font', type: 'font/ttf', crossorigin: '' }])
     }
+    
+    // Build discord link preview script tag
+    // Build open graph tags for fallback and other sites
+    const path = page.slice(0, -(".md".length))
 
     // Don't build discord previews and og tags for home page
-    if (page == "index.md") {
+    if (path == "index") {
       return tags
     }
 
-    // Build discord link preview script tag
-    // Build open graph tags for fallback and other sites
-
-    const path = page.slice(0, -(".md".length))
     const pageUrl = new URL(path, siteConfig.sitemap?.hostname).href
     const { document } = parseHTML(content)
     const title = pageData.title
@@ -126,7 +126,11 @@ export default defineConfig<LegitimooseThemeConfig>({
 
     if (firstParagraph) {
       // discord embed
-      sectionComponent.components.push({ type: 10, content: firstParagraph })
+      if (path == "404") {
+        sectionComponent.components.push({ type: 10, content: "This page doesn't exist." })
+      } else {
+        sectionComponent.components.push({ type: 10, content: firstParagraph })
+      }
 
       // og
       tags.push(['meta', { property: "og:description", content: firstParagraph }])
