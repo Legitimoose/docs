@@ -34,7 +34,7 @@ Once connected, you will have access to the following filesystem:
 root/
 ├─── support/ # A directory containing some support files
 │    ├─── spyglass.json # A template Spyglass configuration file that links to the commands.json
-│    └─── commands.json # The custom commands definitions, to be used with Spyglass
+│    └─── commands.json # The custom command definitions, to be used with Spyglass
 └─── datapacks/ # A directory containing the world's datapacks
      ├─── datapack/... # The default datapack
      └─── <other datapack(s)>/... # Any other datapack(s) you may have added to the world

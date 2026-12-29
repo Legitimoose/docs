@@ -21,7 +21,7 @@ We have several links defined in our config to ensure multiple pages are consist
 - Example: <ExternalLink name="discord" label="Discord Server" /> (`<ExternalLink name="discord" label="Discord Server" />`)
 
 ## Rank Components
-These are components stylized to look like the actual ranks in the server, wich also redirect to the store ranks site.
+These are components stylized to look like the actual ranks in the server, which also redirect to the store ranks site.
 
 - `<AM />` <AM />
 - `<FM />` <FM />
