@@ -1,5 +1,6 @@
-import { defineConfig } from 'vitepress'
 //noinspection ALL
+import { defineConfig, HeadConfig } from 'vitepress'
+import { parseHTML } from 'linkedom'
 import { LegitimooseThemeConfig } from './theme/index.js'
 import mcfunctionTmLanguage from './theme/mcfunction.tmLanguage.json' with { type: "json" };
 import NavBar from './navbar.js'
@@ -17,6 +18,10 @@ export default defineConfig<LegitimooseThemeConfig>({
   appearance: "force-dark",
 
   srcExclude: ["**/README.md"],
+
+  sitemap: {
+    hostname: "https://docs.legitimoose.com"
+  },
 
   themeConfig: {
     lgtm: {
@@ -76,21 +81,78 @@ export default defineConfig<LegitimooseThemeConfig>({
   //   "/TODO"
   // ],
 
-  transformHead({ assets }) {
+  transformHead({ assets, content, page, pageData, siteConfig }) {
+    const tags: HeadConfig[] = []
+
+    // Preload fonts
     const mcDefaultFont = assets.find(file => /MinecraftDefault(-[\w]+)?\.ttf/.test(file))
     if (mcDefaultFont) {
-      return [
-        [
-          'link',
-          {
-            rel: 'preload',
-            href: mcDefaultFont,
-            as: 'font',
-            type: 'font/ttf',
-            crossorigin: ''
-          }
-        ]
-      ]
+      tags.push(['link', { rel: 'preload', href: mcDefaultFont, as: 'font', type: 'font/ttf', crossorigin: '' }])
     }
+
+    // Build open graph tags and discord link preview script tag.
+
+    const path = page.slice(0, -(".md".length))
+    const pageUrl = new URL(path, siteConfig.sitemap?.hostname).href
+    const { document } = parseHTML(content)
+    const title = pageData.title
+    const isCodeTitle = document.querySelector(".VPContent h1 > code") !== null
+    const firstParagraph = document.querySelector(".VPContent p")?.textContent
+    const firstImage: HTMLImageElement | null = document.querySelector(".VPContent img")
+
+    const discordPreview = {
+      component: {
+        type: 17,
+        accent_color: 0x28769a,
+        components: [{
+          type: 14
+        }, {
+          type: 9,
+          components: [{
+            type: 10, content: `-# Legitimoose.com Documentation`
+          }],
+          accessory: {
+            type: 2,
+            style: 5,
+            label: "Visit page",
+            url: pageUrl
+          }
+        }] as Record<string, any>[]
+      }
+    }
+
+    const sectionComponent = {
+      type: 9,
+      components: [] as Record<string, any>[],
+      accessory: {
+        type: 11,
+        media: { url: new URL("assets/favicon.png", siteConfig.sitemap?.hostname).href },
+        description: "Legitimoose Logo",
+        size: 3
+      }
+    }
+
+    const renderedTitle = isCodeTitle ? `\`${title}\`` : title
+    sectionComponent.components.push({ type: 10, content: `# [${renderedTitle}](${pageUrl})` })
+
+    if (firstParagraph) {
+      sectionComponent.components.push({ type: 10, content: firstParagraph })
+    }
+
+    if (firstImage !== null) {
+      sectionComponent.accessory.media.url = new URL(firstImage.src, siteConfig.sitemap?.hostname).href
+      sectionComponent.accessory.description = firstImage.alt ? "Page thumbnail" : firstImage.alt
+      sectionComponent.accessory.size = 0
+    }
+    
+    discordPreview.component.components.unshift(sectionComponent)
+
+    tags.push([
+      'script',
+      { id: "discord:component-embed", type: "application/json" },
+      JSON.stringify(discordPreview)
+    ])
+
+    return tags
   }
 })
