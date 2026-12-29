@@ -10,7 +10,7 @@ Here you will see that the sidebar has changed, navigate to the page relevant to
 Fork this documentation over at [Legitimoose/docs](https://github.com/Legitimoose/docs) to make your changes then make a pull request so we can review it.
 
 ### Additional Info
-This site uses [VitePress](https://vitepress.dev/). There are much more [markdown features](https://vitepress.dev/guide/markdown) that VitePress introduces that you can read over at their documentation.
+This site uses [VitePress](https://vitepress.dev/). There are many more [markdown features](https://vitepress.dev/guide/markdown) that VitePress introduces that you can read over at their documentation.
 
 Vue components are also supported here and VitePress also supports Vue SFC syntax in markdown files too!
 

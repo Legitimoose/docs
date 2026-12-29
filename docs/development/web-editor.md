@@ -11,12 +11,12 @@ When a world is running, you can use [`/code`](/commands/code.md) to open the we
 Code editor access requires dev or higher. See [Roles and Permissions](/management/roles_and_permissions.md).
 
 :::tip
-Whilst the default URL points to the default datapack's folder, you can also access the world's datapack**s** folder by removing the ending '/datapack' part of the url. This allows you to easily add additional datapacks without having to do some funny merging business.
+Whilst the default URL points to the default datapack's folder, you can also access the world's datapack**s** folder by removing the ending '/datapack' part of the URL. This allows you to easily add additional datapacks without having to do some funny merging business.
 :::
 
 ## Included Extensions
 
-The web editor comes with all default vscode extensions, with the addition of:
+The web editor comes with all default VSCode extensions, with the addition of:
 - [Spyglass](https://marketplace.visualstudio.com/items?itemName=SPGoding.datapack-language-server), a Minecraft Datapack Language Server that provides syntax highlighting, autocompletion, and more for your datapack files. It already comes pre-configured with autocompletion of the custom Legitimoose.com commands.
 - [syntax-mcfunction](https://marketplace.visualstudio.com/items?itemName=MinecraftCommands.syntax-mcfunction), a Minecraft function syntax highlighter that provides syntax highlighting for `.mcfunction` files.
 - [Datapack Icons](https://marketplace.visualstudio.com/items?itemName=SuperAnt.mc-dp-icons), a Minecraft Datapack icon pack that provides icons for your datapack files. Already configured to be used by default.
