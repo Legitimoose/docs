@@ -1,0 +1,61 @@
+{
+  "component": {
+    "type": 17,
+    "accent_color": 15459085,
+    "components": [
+      {
+        "type": 10,
+        "content": "# Legitimoose.com"
+      },
+      {
+        "type": 10,
+        "content": "A Minecraft server for building and sharing minigames, with a browser-based code editor."
+      },
+      {
+        "type": 12,
+        "items": [{
+          "media": { "url": "https://docs.legitimoose.com/assets/images/banner_image.webp" },
+          "description": "Isometric shot of the Legitimoose.com lobby - by @sudomist on Discord"
+        }]
+      },
+      {
+        "type": 14
+      },
+      {
+        "type": 1,
+        "components": [
+          {
+            "type": 2,
+            "style": 5,
+            "label": "Home",
+            "url": "https://docs.legitimoose.com/"
+          },
+          {
+            "type": 2,
+            "style": 5,
+            "label": "Docs",
+            "url": "https://docs.legitimoose.com/about"
+          },
+          {
+            "type": 2,
+            "style": 5,
+            "label": "Ranks",
+            "url": "https://store.legitimoose.com/category/ranks"
+          },
+          {
+            "type": 2,
+            "style": 5,
+            "label": "World Slots",
+            "url": "https://store.legitimoose.com/category/misc"
+          },
+          {
+            "type": 2,
+            "style": 5,
+            "label": "FAQ",
+            "url": "https://docs.legitimoose.com/faq"
+          }
+        ]
+      }
+    ]
+  }
+}
