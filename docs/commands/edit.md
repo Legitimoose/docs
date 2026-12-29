@@ -27,19 +27,19 @@ edit ..
 ### Arguments
 #### `name <value>`
 - The name of the world.
-- A [greedy phrase string](https://minecraft.wiki/w/Argument_types#brigadier:string). Supports [MiniMessage Formatting](https://docs.papermc.io/adventure/minimessage/format/) (See above).
+- A [greedy phrase string](https://minecraft.wiki/w/Argument_types#minecraft:greedy_string). Supports [MiniMessage Formatting](https://docs.papermc.io/adventure/minimessage/format/) (See above).
 #### `description <value>`
 - The description of the world.
-- A [greedy phrase string](https://minecraft.wiki/w/Argument_types#brigadier:string). Supports [MiniMessage Formatting](https://docs.papermc.io/adventure/minimessage/format/) (See above).
+- A [greedy phrase string](https://minecraft.wiki/w/Argument_types#minecraft:greedy_string). Supports [MiniMessage Formatting](https://docs.papermc.io/adventure/minimessage/format/) (See above).
 #### `icon <item>`
 - The item icon of the world. Components are ignored. 
-- An [item stack](https://minecraft.wiki/w/Argument_types#item_stack).
+- An [item stack](https://minecraft.wiki/w/Argument_types#minecraft:item_stack).
 #### `maxPlayers <maxPlayers>`
 - The player limit of this world.
-- An [integer](https://minecraft.wiki/w/Argument_types#brigadier:integer). Must be a non-negative integer from 1 to 30.
+- An [integer](https://minecraft.wiki/w/Argument_types#minecraft:integer). Must be a non-negative integer from 1 to 30.
 #### `saveScoreboardsAndPlayers <boolean>`
 - Whether this world saves scoreboards and player data.
-- A [boolean](https://minecraft.wiki/w/Argument_types#brigadier:bool). 
+- A [boolean](https://minecraft.wiki/w/Argument_types#minecraft:bool). 
 #### `version <latestVersion>`
 - The marked Minecraft version of this world. This sets whether the world is still marked as not up to date with the latest Minecraft version or not.
 - Does not dictate the actual running Minecraft version of the world.

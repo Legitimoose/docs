@@ -24,10 +24,10 @@ visibility <targets> (hide|show) <entities>
 ### Arguments
 #### `<targets>` 
 - The players who will see the updated visibility of the entities.
-- A [player entity selector](https://minecraft.wiki/w/Argument_types#entity).
+- A [player entity selector](https://minecraft.wiki/w/Argument_types#minecraft:entity).
 #### `<entities>` 
 - The entities to be shown or hidden to the players.
-- An [entity selector](https://minecraft.wiki/w/Argument_types#entity).
+- An [entity selector](https://minecraft.wiki/w/Argument_types#minecraft:entity).
 <!-- #endregion main  -->
 
 ## Examples
