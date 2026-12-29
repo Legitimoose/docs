@@ -13,7 +13,7 @@ reportbug <description>
 ```
 ### Arguments
 #### `<description>`
-- A [greedy phrase string](https://minecraft.wiki/w/Argument_types#brigadier:string).
+- A [greedy phrase string](https://minecraft.wiki/w/Argument_types#minecraft:greedy_string).
 ## Behaviour
 This command has a 1 minute cooldown.
 <!-- #endregion main -->

@@ -21,6 +21,6 @@ coowner ..
 ### Arguments
 #### `(add|remove) <target>`
 - The player to grant or revoke the co-owner role.
-- A [player](https://minecraft.wiki/w/Argument_types#game_profile).
+- A [player](https://minecraft.wiki/w/Argument_types#minecraft:game_profile).
 
 <!-- #endregion main -->

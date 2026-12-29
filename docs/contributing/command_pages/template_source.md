@@ -40,17 +40,17 @@ my-command (foo|bar) ..
 ### Arguments
 #### `baz <name>`
 - Description of the argument.
-- A [quotable phrase string](https://minecraft.wiki/w/Argument_types#brigadier:string). Supports <ExternalLink name="minimessage" label="MiniMessage formatting"/>.
+- A [quotable phrase string](https://minecraft.wiki/w/Argument_types#minecraft:quoted_string). Supports <ExternalLink name="minimessage" label="MiniMessage formatting"/>.
 #### `fizz [<player>]`
 - Description of the argument.
-- A [multiple players selector](https://minecraft.wiki/w/Argument_types#entity). Optional
+- A [multiple players selector](https://minecraft.wiki/w/Argument_types#minecraft:entity). Optional
 - If omitted, selects the executor of the command.
 #### `boo <location>`
 - Description of the argument.
-- A [block position](https://minecraft.wiki/w/Argument_types#block_pos).
+- A [block position](https://minecraft.wiki/w/Argument_types#minecraft:block_pos).
 #### `(add|remove) <entity>`
 - Description of the argument.
-- A [single entity selector](https://minecraft.wiki/w/Argument_types#entity). Optional
+- A [single entity selector](https://minecraft.wiki/w/Argument_types#minecraft:entity). Optional
 #### `[toggle]`
 - Optional. When included, toggles something else.
 <!-- #endregion main -->

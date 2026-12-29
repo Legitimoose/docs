@@ -18,7 +18,7 @@ reply <message>
 ### Arguments
 #### `<message>`
 - The message to send.
-- A [greedy string](https://minecraft.wiki/w/Argument_types#brigadier:string).
+- A [greedy string](https://minecraft.wiki/w/Argument_types#minecraft:greedy_string).
 <!-- #endregion main -->
 
 ## Behaviour
