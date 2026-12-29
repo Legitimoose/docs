@@ -42,7 +42,7 @@ visibility @a hide @r
 visibility @r hide @e[type=minecraft:warden,limit=1]
 ```
 
-- Showing all entities for all players.
+- Showing all hidden entities for all players.
 ```mcfunction
-visibility @a hide @e
+visibility @a show @e
 ```
