@@ -6,6 +6,9 @@ footer: true
 
 pageClass: legitihome
 
+linkPreviewOverrides:
+  override_tags: true
+
 head:
   - ['meta', { property: "og:title", content: "Legitimoose.com" }]
   - ['meta', { property: "og:description", content: "A Minecraft server for building and sharing minigames, with a browser-based code editor." }]
@@ -14,7 +17,7 @@ head:
   - ['meta', { property: "og:type", content: "article" }]
   - ['meta', { property: "theme-color", content: "#ebe30d" }]
   - ['meta', { property: "twitter:card", content: "summary_large_image" }]
-  - ['link', { rel: "discord:component-embed", type: "application/json", href: "https://docs.legitimoose.com/home_discord_embed.json" }]
+  - ['link', { rel: "discord:component-embed", type: "application/json", href: "https://docs.legitimoose.com/home/discord_embed.generated.json" }]
 ---
 
 <script setup>

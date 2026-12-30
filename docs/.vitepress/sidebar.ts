@@ -182,6 +182,7 @@ export const Sidebar = {
     items: [
       { text: 'General Editing',   link: '/general_editing' },
       { text: 'Custom Components',   link: '/custom_components' },
+      { text: 'Link Previews',   link: '/link_previews' },
       { 
         text: 'Command Pages', 
         link: '/command_pages/',

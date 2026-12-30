@@ -1,7 +1,9 @@
 //noinspection ALL
 import { defineConfig, HeadConfig } from 'vitepress'
 import { parseHTML } from 'linkedom'
-import { LegitimooseThemeConfig } from './theme/index.js'
+import { ButtonBuilder, ContainerBuilder, SectionBuilder, SeparatorBuilder, TextDisplayBuilder, ThumbnailBuilder } from '@discordjs/builders'
+import { ButtonStyle, ThumbnailSize } from 'discord-api-types/v10'
+import { LegitimooseThemeConfig, LinkPreviewFrontmatterOverrides } from './theme/index.js'
 import mcfunctionTmLanguage from './theme/mcfunction.tmLanguage.json' with { type: "json" };
 import NavBar from './navbar.js'
 import Sidebar from './sidebar.js'
@@ -92,93 +94,95 @@ export default defineConfig<LegitimooseThemeConfig>({
     
     // Build discord link preview script tag
     // Build open graph tags for fallback and other sites
-    const path = page.slice(0, -(".md".length))
-
-    // Don't build discord previews and og tags for home page
-    if (path == "index") {
+    const overrides: LinkPreviewFrontmatterOverrides = pageData.frontmatter?.linkPreviewOverrides ?? {}
+    // Stop building tags if the page overrides it.
+    if (overrides.override_tags) {
       return tags
     }
 
-    const pageUrl = new URL(path, siteConfig.sitemap?.hostname).href
     const { document } = parseHTML(content)
-    const title = pageData.title
-    const isCodeTitle = document.querySelector(".VPContent h1 > code") !== null
-    const firstParagraph = document.querySelector(".VPContent p")?.textContent
+    const path = page.slice(0, -(".md".length))
+    const pageUrl = new URL(path, siteConfig.sitemap?.hostname).href
+
+    const title = overrides.title || pageData.title
+    const isCodeTitle = overrides.title === undefined && document.querySelector(".VPContent h1 > code") !== null
+
+    const firstParagraph = overrides.description ?? document.querySelector(".VPContent p")?.textContent
+
     const firstImage: HTMLImageElement | null = document.querySelector(".VPContent img")
+    const thumbnailURL = 
+      overrides.thumbnail?.url ||
+      firstImage?.src ||
+      "assets/favicon.png"
+      
+    const thumbnailAlt = 
+      overrides.thumbnail?.alt ||
+      (firstImage && (firstImage.alt || "Page thumbnail")) ||
+      "Legitimoose Logo"
+
+    const thumbnailSize = overrides.thumbnail || firstImage ? ThumbnailSize.LargeResponsive : ThumbnailSize.Medium
 
     // accent color picked randomly from legitimoose logo colors lol - @trplnr
     const ACCENT_COLORS = [0x29779b, 0x6cbd2b, 0x82501b, 0xebe30d]
     const pickedAccentColor = ACCENT_COLORS[Math.floor(Math.random() * ACCENT_COLORS.length)]
 
-    const sectionComponent = {
-      type: 9,
-      components: [] as Record<string, any>[],
-      accessory: {
-        type: 11,
-        media: { url: new URL("assets/favicon.png", siteConfig.sitemap?.hostname).href },
-        description: "Legitimoose Logo",
-        size: 3
-      }
-    }
+    // Main embed
+    const containerComponent = new ContainerBuilder()
+      .setAccentColor(pickedAccentColor)
+
+    const FOOTER_COMPONENT = new SectionBuilder()
+      .addTextDisplayComponents(new TextDisplayBuilder({ content: "-# Legitimoose.com Documentation" }))
+      .setButtonAccessory(
+        new ButtonBuilder()
+          .setStyle(ButtonStyle.Link)
+          .setLabel('Visit page')
+          .setURL(pageUrl)
+      )
+
+    const pageContentsComponent = new SectionBuilder()
+      .setThumbnailAccessory(
+        new ThumbnailBuilder()
+          .setURL(new URL(thumbnailURL, siteConfig.sitemap?.hostname).href)
+          .setDescription(thumbnailAlt)
+          .setSize(thumbnailSize)
+      )
 
     const renderedTitle = isCodeTitle ? `\`${title}\`` : title
-    sectionComponent.components.push({ type: 10, content: `# [${renderedTitle}](${pageUrl})` })
+    pageContentsComponent.addTextDisplayComponents(new TextDisplayBuilder({ 
+      content: `# [${renderedTitle}](${pageUrl})` 
+    }))
 
     if (firstParagraph) {
-      // discord embed
       if (path == "404") {
-        sectionComponent.components.push({ type: 10, content: "This page doesn't exist." })
-      } else {
-        sectionComponent.components.push({ type: 10, content: firstParagraph })
+        pageContentsComponent.addTextDisplayComponents(new TextDisplayBuilder({ 
+          content: `This page doesn't exist.` 
+        }))
+        tags.push(['meta', { property: "og:description", content: "This page doesn't exist." }])
+        return
       }
 
-      // og
+      pageContentsComponent.addTextDisplayComponents(new TextDisplayBuilder({ 
+        content: firstParagraph
+      }))
       tags.push(['meta', { property: "og:description", content: firstParagraph }])
     }
 
-    if (firstImage !== null) {
-      const imgUrl = new URL(firstImage.src, siteConfig.sitemap?.hostname).href;
-      const altText = firstImage.alt ? "Page thumbnail" : firstImage.alt
-
-      // discord embed
-      sectionComponent.accessory.media.url = imgUrl
-      sectionComponent.accessory.description = altText
-      sectionComponent.accessory.size = 0
-
-      // og
-      tags.push(['meta', { property: "og:image", content: imgUrl }])
-    }
-
-    const discordPayload = {
-      component: {
-        type: 17,
-        accent_color: pickedAccentColor,
-        components: [sectionComponent, {
-          type: 14
-        }, {
-          type: 9,
-          components: [{
-            type: 10, content: `-# Legitimoose.com Documentation`
-          }],
-          accessory: {
-            type: 2,
-            style: 5,
-            label: "Visit page",
-            url: pageUrl
-          }
-        }] as Record<string, any>[]
-      }
-    }
+    containerComponent.addSectionComponents(pageContentsComponent)
+    containerComponent.addSeparatorComponents(new SeparatorBuilder())
+    containerComponent.addSectionComponents(FOOTER_COMPONENT)
 
     tags.push(
       [
         'script',
         { id: "discord:component-embed", type: "application/json" },
-        JSON.stringify(discordPayload)
+        JSON.stringify({
+          component: containerComponent.toJSON()
+        })
       ],
       ['meta', { property: "og:title", content: title }],
       ['meta', { property: "og:url", content: pageUrl }],
       ['meta', { property: "og:type", content: "article" }],
+      ['meta', { property: "og:image", content: thumbnailURL }],
       ['meta', { property: "theme-color", content: `#${pickedAccentColor.toString(16)}` }],
       ['meta', { property: "twitter:card", content: "summary_large_image" }],
     )

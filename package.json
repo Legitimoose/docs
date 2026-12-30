@@ -17,6 +17,8 @@
   "license": "ISC",
   "packageManager": "pnpm@10.33.3",
   "devDependencies": {
+    "@discordjs/builders": "^1.16.0",
+    "discord-api-types": "^0.38.65",
     "linkedom": "^0.18.15",
     "vitepress": "2.0.0-alpha.20",
     "vue": "^3.5.43"
