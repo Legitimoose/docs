@@ -2,13 +2,6 @@
 title: FAQs
 aside: false
 editLink: false
-
-linkPreviewOverrides:
-  title: FAQQQQ
-  description: we legit and we moose, lets legitimoose
-  thumbnail:
-    url: https://docs.legitimoose.com/assets/images/banner_image.webp
-    
 ---
 
 # Frequently Asked Questions
