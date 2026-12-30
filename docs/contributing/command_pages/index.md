@@ -22,16 +22,16 @@ Each command page follows this layout:
 - An image if necessary.
 - An info block containing additional info such as:
   * Whether this can be used inside a data pack.
-  * If the features of this command is documented inside another page like [`/worldsettings`](/commands/worldsettings).
+  * If the features of this command are documented inside another page like [`/worldsettings`](/commands/worldsettings).
   * The lowest world role needed to use this command.
   * The lowest rank needed to use this command.
-    * Specify if its an individual player or if everyone in the world can use it if the owner of the world has that rank.
+    * Specify if it's an individual player or if everyone in the world can use it if the owner of the world has that rank.
 - **`h3` Aliases**
 - A dotted list of the command aliases.
 - **`h2` Syntax**
 - An MCFunction code block containing the syntax of the command.
 - **`h2 or h3` Arguments**
-- The arguments of this command. If this section is short enough, use a heading 3, but if its long enough like in [`/http`](/commands/http), use a heading 2.
+- The arguments of this command. If this section is short enough, use a heading 3, but if it's long enough like in [`/http`](/commands/http), use a heading 2.
 - **`h2` Behaviour**
 - Specifies how the command behaves in different situations, how it errors, etc.
 - **`h2` Examples**
@@ -128,7 +128,7 @@ The description of an argument should be a dotted list with the following:
 This section does not have a strict format to it. Just please make sure that it is easy to follow by using easy to read sentences, formatting, and adding proper headings to section things into chunks.
 
 ### Writing Examples
-Use a dotted list of descriptions and code blocks or groups to section thing off and keep things tidy. For example:
+Use a dotted list of descriptions and code blocks or groups to section things off and keep things tidy. For example:
 ```md
 ## Examples
 - A descriptive description for this example

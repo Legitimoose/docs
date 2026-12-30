@@ -21,8 +21,8 @@ message <player> <message>
 ### Arguments
 #### `<player>`
 - The receiver of the message.
-- A [player username](https://minecraft.wiki/w/Argument_types#game_profile).
+- A [player username](https://minecraft.wiki/w/Argument_types#minecraft:game_profile).
 #### `<message>`
 - The message to send.
-- A [greedy string](https://minecraft.wiki/w/Argument_types#brigadier:string).
+- A [greedy string](https://minecraft.wiki/w/Argument_types#minecraft:greedy_string).
 <!-- #endregion main -->

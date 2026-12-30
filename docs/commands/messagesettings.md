@@ -21,6 +21,6 @@ messagesettings (announcements) [<boolean>]
 ### Arguments
 #### `[<boolean>]`
 - Sets the value of the message setting.
-- A [boolean](https://minecraft.wiki/w/Argument_types#brigadier:bool).
+- A [boolean](https://minecraft.wiki/w/Argument_types#minecraft:bool).
 - If omitted, toggles the setting between true and false instead.
 <!-- #endregion main -->

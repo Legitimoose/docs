@@ -24,10 +24,10 @@ playerlist <players> (header|footer) ..
 ### Arguments
 #### `<players>` 
 - The players who will see the updated playerlist text.
-- A [multiple players selector](https://minecraft.wiki/w/Argument_types#entity).
+- A [multiple players selector](https://minecraft.wiki/w/Argument_types#minecraft:entity).
 #### `<value>` 
 - The text to set.
-- A [greedy phrase string](https://minecraft.wiki/w/Argument_types#brigadier:string). Supports <ExternalLink name="minimessage" label="MiniMessage formatting"/>.
+- A [greedy phrase string](https://minecraft.wiki/w/Argument_types#minecraft:greedy_string). Supports <ExternalLink name="minimessage" label="MiniMessage formatting"/>.
 <!-- #endregion main  -->
 
 ## Examples

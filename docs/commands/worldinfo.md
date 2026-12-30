@@ -17,5 +17,5 @@ worldinfo [<uuid>] [<debug>]
 - Only optional when the player is already inside a world. When omitted, this will print the info of the current world the player is in.
 #### `[<debug>]`
 - Whether to print extra debug information.
-- A [boolean](https://minecraft.wiki/w/Argument_types#brigadier:bool). Optional.
+- A [boolean](https://minecraft.wiki/w/Argument_types#minecraft:bool). Optional.
 <!-- #endregion main -->

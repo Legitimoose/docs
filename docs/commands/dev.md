@@ -21,6 +21,6 @@ dev ..
 ### Arguments
 #### `(add|remove) <target>`
 - The player to grant or revoke the developer role.
-- A [player](https://minecraft.wiki/w/Argument_types#game_profile).
+- A [player](https://minecraft.wiki/w/Argument_types#minecraft:game_profile).
 
 <!-- #endregion main -->
