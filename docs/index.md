@@ -17,7 +17,7 @@ head:
   - ['meta', { property: "og:type", content: "article" }]
   - ['meta', { property: "theme-color", content: "#ebe30d" }]
   - ['meta', { property: "twitter:card", content: "summary_large_image" }]
-  - ['link', { rel: "discord:component-embed", type: "application/json", href: "https://discord-link-previews.docs-27u.pages.dev/home/discord_embed.generated.json" }]
+  - ['link', { rel: "discord:component-embed", type: "application/json", href: "https://docs.legitimoose.com/home/discord_embed.generated.json" }]
 ---
 
 <script setup>
