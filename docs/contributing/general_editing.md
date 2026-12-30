@@ -2,7 +2,7 @@
 
 The Legitimoose.com documentation was made to make the server more accessible for people to easily learn all of its mechanics bundled in one easy to access site. To make sure our documentation is always kept easy to use and read, editors should follow these rules.
 
-If an editor makes a pull request where our community and docs managers deem it as breaking the rules, we will ask you to revise it or otherwise, reject it.
+If our community and docs managers decide that your pull request breaks the rules, we will ask you to revise it. If you don't, we will reject it.
 
 ## When writing:
 

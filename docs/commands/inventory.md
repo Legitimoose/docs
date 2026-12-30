@@ -40,7 +40,7 @@ inventory <targets> ..
 - A [single player entity](https://minecraft.wiki/w/Argument_types#minecraft:entity).
 #### `[<title>]` 
 - The title shown in the inventory screen. Optional.
-- A [greedy phrase string](https://minecraft.wiki/w/Argument_types#minecraft:greedy_string). Supports [MiniMessage Formatting](https://docs.papermc.io/adventure/minimessage/format/) Optional.
+- A [greedy phrase string](https://minecraft.wiki/w/Argument_types#minecraft:greedy_string). Supports [MiniMessage Formatting](https://docs.papermc.io/adventure/minimessage/format/). Optional.
 <!-- #endregion main  -->
 
 ## Examples

@@ -4,7 +4,7 @@ There are several components that are ready to be used in pages. Use them when a
 
 These components are registered globally on the whole site so you do not need to import them in a page one by one.
 
-Feel free to make a pull request adding new components that editors may use! Make sure they have a clear purpose and general instead of very specific to a single page.
+Feel free to make a pull request adding new components that editors may use! Make sure they have a clear purpose and are general instead of very specific to a single page.
 
 ## General Components
 ### `Copyable`
@@ -21,7 +21,7 @@ We have several links defined in our config to ensure multiple pages are consist
 - Example: <ExternalLink name="discord" label="Discord Server" /> (`<ExternalLink name="discord" label="Discord Server" />`)
 
 ## Rank Components
-These are components stylized to look like the actual ranks in the server, along with it redirecting to the store ranks site.
+These are components stylized to look like the actual ranks in the server, which also redirect to the store ranks site.
 
 - `<AM />` <AM />
 - `<FM />` <FM />
