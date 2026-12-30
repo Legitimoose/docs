@@ -37,7 +37,7 @@ For moderation reasons, this feature is locked to <AM /> owned worlds and above 
 ::: details What custom functionality does Legitimoose.com have?
 The server adds custom commands and features for datapacks and building, some of which depend on rank. Higher ranks also include the features of lower ones.
 
-With <FM /> (<ExternalLink name="store_ranks" label="Full Moose"/>) and above:
+With <FM /> and above:
 - [`/inventory`](/commands/inventory.md): force players to open inventory GUIs.
 - [`/playerlist`](/commands/playerlist.md): display text on the player list.
 - [Extended Vanilla Behavior](/development/extended_vanilla_behavior.md): edit player data such as `Motion`, `Health` and `abilities` with `/data`, and mount players on entities (or entities on players) with `/ride`. Enable it in [World Settings](/management/world_settings.md).
