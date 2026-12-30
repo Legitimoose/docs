@@ -32,6 +32,6 @@ resourcepack ..
 ### Arguments
 #### `set <hash> <url>`
 - Sets the resource pack of the world.
-- `<hash>` - The sha256 hash of the resource pack file. A [quotable phrase string](https://minecraft.wiki/w/Argument_types#brigadier:string).
-- `<url>` - The url of the resource pack file. A [greedy phrase string](https://minecraft.wiki/w/Argument_types#brigadier:string).
+- `<hash>` - The SHA-1 hash of the resource pack file. A [quotable phrase string](https://minecraft.wiki/w/Argument_types#minecraft:quoted_string).
+- `<url>` - The url of the resource pack file. A [greedy phrase string](https://minecraft.wiki/w/Argument_types#minecraft:greedy_string).
 <!-- #endregion main -->

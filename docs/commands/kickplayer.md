@@ -18,8 +18,8 @@ kickplayer <target> [<reason>]
 ### Arguments
 #### `<target>`
 - The player(s) to kick.
-- A [player](https://minecraft.wiki/w/Argument_types#game_profile).
+- A [player](https://minecraft.wiki/w/Argument_types#minecraft:game_profile).
 ### `[<reason>]`
 - The reason for the punishment.
-- A [greedy phrase string](https://minecraft.wiki/w/Argument_types#brigadier:string). Supports [MiniMessage Formatting](https://docs.papermc.io/adventure/minimessage/format/) (See above).
+- A [greedy phrase string](https://minecraft.wiki/w/Argument_types#minecraft:greedy_string). Supports [MiniMessage Formatting](https://docs.papermc.io/adventure/minimessage/format/) (See above).
 <!-- #endregion main -->

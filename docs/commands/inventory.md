@@ -28,19 +28,19 @@ inventory <targets> ..
 ### Arguments
 #### `<targets>`
 - The players who will be shown the inventory.
-- A [multiple players selector](https://minecraft.wiki/w/Argument_types#entity).
+- A [multiple players selector](https://minecraft.wiki/w/Argument_types#minecraft:entity).
 #### `block <location>` 
 - The position of the block whose inventory will be opened. 
-- A [block position](https://minecraft.wiki/w/Argument_types#block_pos).
+- A [block position](https://minecraft.wiki/w/Argument_types#minecraft:block_pos).
 #### `entity <entity>` 
 - The entity whose inventory will be opened. 
-- A [single entity](https://minecraft.wiki/w/Argument_types#entity).
+- A [single entity](https://minecraft.wiki/w/Argument_types#minecraft:entity).
 #### `enderchest <targetPlayer>` 
 - The player whose ender chest will be opened. 
-- A [single player entity](https://minecraft.wiki/w/Argument_types#entity).
+- A [single player entity](https://minecraft.wiki/w/Argument_types#minecraft:entity).
 #### `[<title>]` 
 - The title shown in the inventory screen. Optional.
-- A [greedy phrase string](https://minecraft.wiki/w/Argument_types#brigadier:string). Supports [MiniMessage Formatting](https://docs.papermc.io/adventure/minimessage/format/). Optional.
+- A [greedy phrase string](https://minecraft.wiki/w/Argument_types#minecraft:greedy_string). Supports [MiniMessage Formatting](https://docs.papermc.io/adventure/minimessage/format/). Optional.
 <!-- #endregion main  -->
 
 ## Examples

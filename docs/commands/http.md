@@ -32,34 +32,34 @@ http ..
 ### `http body ..`
 #### `.. value <value>`
 - The body of the HTTP request as a string.
-- A [quotable phrase string](https://minecraft.wiki/w/Argument_types#brigadier:string).
+- A [quotable phrase string](https://minecraft.wiki/w/Argument_types#minecraft:quoted_string).
 #### `.. storage <storage_namespace> <storage_path>`
 - The namespace and path of a storage to be set as the body of the HTTP request. If given a non-string object, it will encode the NBT data as JSON (This does not change the headers, though.).
-- `<storage_namespace>` - A [resource location](https://minecraft.wiki/w/Argument_types#resource_location).
-- `<storage_path>` - An [NBT path](https://minecraft.wiki/w/Argument_types#nbt_path). Accepts `{}` for the root element.
+- `<storage_namespace>` - A [resource location](https://minecraft.wiki/w/Argument_types#minecraft:resource_location).
+- `<storage_path>` - An [NBT path](https://minecraft.wiki/w/Argument_types#minecraft:nbt_path). Accepts `{}` for the root element.
 
 ### `http headers ..`
 #### `.. value <value>`
 - The headers of the HTTP request as an NBT compound. Only string values are kept.
-- An [NBT compound tag](https://minecraft.wiki/w/Argument_types#nbt_compound_tag).
+- An [NBT compound tag](https://minecraft.wiki/w/Argument_types#minecraft:nbt_compound_tag).
 #### `.. storage <storage_namespace> <storage_path>`
 - The namespace and path of a storage to be set as headers of the HTTP request. Only string values are kept.
-- `<storage_namespace>` - A [resource location](https://minecraft.wiki/w/Argument_types#resource_location).
-- `<storage_path>` - An [NBT path](https://minecraft.wiki/w/Argument_types#nbt_path). Accepts `{}` for the root element.
+- `<storage_namespace>` - A [resource location](https://minecraft.wiki/w/Argument_types#minecraft:resource_location).
+- `<storage_path>` - An [NBT path](https://minecraft.wiki/w/Argument_types#minecraft:nbt_path). Accepts `{}` for the root element.
 
 ### `http callback <function>`
 - Function(s) to call when the request has been fulfilled. (called with server context, like `/schedule`)
-- A [function](https://minecraft.wiki/w/Argument_types#function). 
+- A [function](https://minecraft.wiki/w/Argument_types#minecraft:function). 
 
 ### `http store <storage_namespace> <storage_path>`
 - The namespace and path of a storage where the response data will be stored.
-- `<storage_namespace>` - A [resource location](https://minecraft.wiki/w/Argument_types#resource_location).
-- `<storage_path>` - An [NBT path](https://minecraft.wiki/w/Argument_types#nbt_path). Accepts `{}` for the root element.
+- `<storage_namespace>` - A [resource location](https://minecraft.wiki/w/Argument_types#minecraft:resource_location).
+- `<storage_path>` - An [NBT path](https://minecraft.wiki/w/Argument_types#minecraft:nbt_path). Accepts `{}` for the root element.
 
 ### `http send <url> [<method>]`
 - Sends the HTTP request to the specified URL.
-- `<url>` - A [quotable phrase string](https://minecraft.wiki/w/Argument_types#brigadier:string).
-- `[<method>]` - A [single word string](https://minecraft.wiki/w/Argument_types#brigadier:string). Optional. Defaults to `POST` if there is a body, otherwise `GET`.
+- `<url>` - A [quotable phrase string](https://minecraft.wiki/w/Argument_types#minecraft:quoted_string).
+- `[<method>]` - A [single word string](https://minecraft.wiki/w/Argument_types#minecraft:word). Optional. Defaults to `POST` if there is a body, otherwise `GET`.
 
 <!-- #endregion main  -->
 
