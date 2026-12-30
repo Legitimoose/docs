@@ -26,6 +26,13 @@ export interface LegitimooseThemeConfig extends DefaultThemeConfig.Config {
   }
 }
 
+export type LinkPreviewFrontmatterOverrides = {
+  title?: string,
+  description?: string,
+  thumbnail?: { url: string, alt: string },
+  override_tags?: boolean
+}
+
 export default {
   extends: DefaultTheme,
 
