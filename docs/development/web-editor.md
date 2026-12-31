@@ -2,7 +2,7 @@
 
 Every world comes with a web-based VSCode editor that can be used to edit your datapack files directly from your browser. It also includes a few extensions geared towards Datapack editing.
 
-![VSCode editor](/home/images/code_editor.jpg)
+![VSCode editor](/home/images/code_editor.avif)
 
 ## Accessing the Editor
 
