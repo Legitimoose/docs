@@ -3,7 +3,7 @@ import FeatureCard from './FeatureCard.vue'
 
 import lobbyImage from './images/lobby.jpg'
 import worldBrowserImage from './images/world_browser.jpg'
-import codeEditorImage from './images/code_editor.jpg'
+import codeEditorImage from './images/code_editor.avif'
 </script>
 
 <template>
